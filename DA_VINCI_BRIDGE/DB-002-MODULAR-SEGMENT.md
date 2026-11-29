@@ -1,134 +1,134 @@
-# DB-002 — Modular Segment Bridge
+# DB-002 — Puente de segmentos modulares
 
-**Status:** RECONSTRUCTION; main proof verified. Alternative-mechanism search open.  
-**Target:** In every sequence of \(n\geq1\) integers, some nonempty consecutive segment has sum divisible by \(n\).
+**Estado:** RECONSTRUCCIÓN; demostración principal verificada. Sigue abierta la búsqueda de mecanismos alternativos.  
+**Objetivo:** en toda secuencia de (n\geq1) enteros existe algún segmento consecutivo no vacío cuya suma es divisible por (n).
 
-## 1. Exact statement
+## 1. Enunciado exacto
 
-For every integer \(n\geq1\) and every sequence \(a_1,\ldots,a_n\in\mathbb Z\), there exist indices \(1\leq r\leq s\leq n\) such that
+Para todo entero (n\geq1) y toda secuencia (a_1,\ldots,a_n\in\mathbb Z), existen índices (1\leq r\leq s\leq n) tales que
 
 \[
 n\mid\sum_{k=r}^{s}a_k.
 \]
 
-The sequence has exactly \(n\) terms in this formulation. A sequence with more than \(n\) terms also satisfies the conclusion by applying the theorem to any chosen block of its first \(n\) terms. The statement is not true for arbitrary shorter sequences.
+En esta formulación la secuencia tiene exactamente (n) términos. Una secuencia con más de (n) términos también satisface la conclusión al aplicar el teorema a cualquier bloque elegido de sus primeros (n) términos. El enunciado no es válido para secuencias arbitrariamente más cortas.
 
-## 2. Trunks and connectors
+## 2. Troncos y conectores
 
-### P1 — Finite counting / pigeonhole principle
+### P1 — Conteo finito / principio del palomar
 
-If more objects are assigned to fewer categories, at least two objects occupy the same category.
+Si se asignan más objetos que categorías, al menos dos objetos quedan en la misma categoría.
 
-### P2 — Congruence and divisibility
+### P2 — Congruencia y divisibilidad
 
-For integers \(x,y,n\), with \(n\geq1\),
+Para enteros (x,y,n), con (n\geq1),
 
 \[
 x\equiv y\pmod n\quad\Longleftrightarrow\quad n\mid(x-y).
 \]
 
-### P3 — Prefix-sum difference identity
+### P3 — Identidad de diferencia de sumas prefijas
 
-Define
+Definimos
 
 \[
 S_0=0,\qquad S_j=\sum_{k=1}^{j}a_k.
 \]
 
-For \(0\leq i<j\leq n\),
+Para (0\leq i<j\leq n),
 
 \[
 S_j-S_i=\sum_{k=i+1}^{j}a_k.
 \]
 
-This is a connector between the accumulated representation and the original sequence. It is an identity, not an existence principle.
+Este es un conector entre la representación acumulada y la secuencia original. Es una identidad, no un principio de existencia.
 
-## 3. Assembly A: split cases
+## 3. Ensamblaje A: separar casos
 
-Consider \(S_1,\ldots,S_n\) modulo \(n\).
+Consideremos (S_1,\ldots,S_n) módulo (n).
 
-- If some \(S_j\equiv0\pmod n\), the prefix \(a_1,\ldots,a_j\) is a required segment.
-- Otherwise all \(n\) residues lie among the \(n-1\) nonzero residue classes. By P1, two coincide: \(S_i\equiv S_j\pmod n\) for some \(1\leq i<j\leq n\).
-- By P2 and P3, \(n\mid S_j-S_i=\sum_{k=i+1}^{j}a_k\). Since \(i<j\), this segment is nonempty.
+- Si algún (S_j\equiv0\pmod n), el prefijo (a_1,\ldots,a_j) es el segmento requerido.
+- De lo contrario, los (n) residuos pertenecen a las (n-1) clases no nulas. Por P1, dos coinciden: (S_i\equiv S_j\pmod n) para ciertos (1\leq i<j\leq n).
+- Por P2 y P3, (n\mid S_j-S_i=\sum_{k=i+1}^{j}a_k). Como (i<j), el segmento no está vacío.
 
-## 4. Assembly B: include the initial sum
+## 4. Ensamblaje B: incluir la suma inicial
 
-Consider \(S_0,S_1,\ldots,S_n\). There are \(n+1\) values and only \(n\) residue classes modulo \(n\). Therefore two have the same residue, so there are \(0\leq i<j\leq n\) with \(S_i\equiv S_j\pmod n\). P2 and P3 give the required nonempty segment.
+Consideremos (S_0,S_1,\ldots,S_n). Hay (n+1) valores y solo (n) clases de residuos módulo (n). Por tanto, dos tienen el mismo residuo y existen (0\leq i<j\leq n) tales que (S_i\equiv S_j\pmod n). P2 y P3 dan el segmento no vacío requerido.
 
-Assembly B is more compact. It does not eliminate the pigeonhole principle; it packages the zero-residue and repeated-nonzero-residue cases into one count.
+El ensamblaje B es más compacto. No elimina el principio del palomar; reúne los casos de residuo cero y de repetición de residuos no nulos en un solo conteo.
 
-## 5. Dependency clarification
+## 5. Aclaración de dependencias
 
-P2 and P3 play distinct roles but are not wholly unrelated in their mathematical foundations. Congruence is defined through divisibility of a difference, while P3 identifies that difference with a consecutive segment sum. Keep the roles distinct without claiming absolute logical independence.
+P2 y P3 cumplen funciones distintas, pero sus fundamentos matemáticos no son completamente ajenos. La congruencia se define mediante la divisibilidad de una diferencia, mientras que P3 identifica esa diferencia con la suma de un segmento consecutivo. Mantener separados sus papeles no exige afirmar independencia lógica absoluta.
 
-## 6. Substitution audit
+## 6. Auditoría de sustitución
 
-A proposed replacement for P1 must identify exactly what guarantees indices \(i<j\) with equal residues, under the applicable hypotheses.
+Una sustitución propuesta para P1 debe identificar exactamente qué garantiza índices (i<j) con residuos iguales, bajo las hipótesis aplicables.
 
-Audit questions:
+Preguntas de auditoría:
 
-1. What does the candidate assert, and under which assumptions?
-2. Does it guarantee a repeated residue among the relevant prefix sums?
-3. Does the guarantee hold for every \(n\) and every integer sequence in scope?
-4. Does it use finite counting directly or under another name?
-5. If not, what independent structural property supplies the guarantee?
-6. Does the resulting congruence still yield a nonempty segment through P2 and P3?
+1. ¿Qué afirma el candidato y bajo qué supuestos?
+2. ¿Garantiza un residuo repetido entre las sumas prefijas pertinentes?
+3. ¿La garantía vale para todo (n) y toda secuencia de enteros del alcance?
+4. ¿Utiliza conteo finito directamente o con otro nombre?
+5. Si no, ¿qué propiedad estructural independiente proporciona la garantía?
+6. ¿La congruencia resultante sigue produciendo un segmento no vacío mediante P2 y P3?
 
-Classification:
-- INVALID: does not guarantee the required pair or violates its hypotheses.
-- REFORMULATION: same counting guarantee in different language.
-- ALTERNATIVE ORGANIZATION: different proof layout, same underlying guarantee.
-- GENUINE MECHANISM CANDIDATE: a separately proved property guarantees the pair without relying on the same finite-counting argument. This label is provisional until audited.
+Clasificación:
+- **INVÁLIDO:** no garantiza el par requerido o incumple sus hipótesis.
+- **REFORMULACIÓN:** expresa la misma garantía de conteo con otro lenguaje.
+- **ORGANIZACIÓN ALTERNATIVA:** cambia la disposición de la demostración, pero conserva la garantía subyacente.
+- **CANDIDATO A MECANISMO GENUINO:** una propiedad demostrada por separado garantiza el par sin depender del mismo argumento de conteo finito. La etiqueta es provisional hasta completar la auditoría.
 
-## 7. Candidate mechanisms examined
+## 7. Mecanismos candidatos examinados
 
-### Group language: \(\mathbb Z/n\mathbb Z\)
+### Lenguaje de grupos: \(\mathbb Z/n\mathbb Z\)
 
-Prefix sums can be viewed as elements of the finite additive group \(\mathbb Z/n\mathbb Z\). If two prefix sums coincide, their difference is the identity element. However, guaranteeing a repeated element among \(n+1\) prefix sums in a group of order \(n\) is still the finite-counting argument. This is a useful algebraic organization, not an independent replacement.
+Las sumas prefijas pueden verse como elementos del grupo aditivo finito \(\mathbb Z/n\mathbb Z\). Si dos sumas prefijas coinciden, su diferencia es el elemento identidad. Sin embargo, garantizar un elemento repetido entre (n+1) sumas prefijas en un grupo de orden (n) sigue siendo el argumento de conteo finito. Es una organización algebraica útil, no una sustitución independiente.
 
-### Difference cocycle
+### Cociclo de diferencias
 
-For \(D_{ij}=S_j-S_i\), where \(i<j<k\),
+Para (D_{ij}=S_j-S_i), donde (i<j<k),
 
 \[
 D_{ij}+D_{jk}=D_{ik}.
 \]
 
-The identity is valid over the integers and after reduction modulo any positive modulus. It organizes and propagates relations but does not, by itself, force any \(D_{ij}\equiv0\pmod n\).
+La identidad es válida sobre los enteros y después de reducir módulo cualquier módulo positivo. Organiza y propaga relaciones, pero por sí sola no fuerza que algún (D_{ij}\equiv0\pmod n).
 
-A weighted identity also considered was
+También se consideró la identidad ponderada
 
 \[
 \sum_{0\leq i<j\leq n}D_{ij}
 =\sum_{k=1}^{n}k(n+1-k)a_k.
 \]
 
-This identity is valid, but a sum of terms being divisible by \(n\) does not imply that one of its terms is divisible by \(n\).
+La identidad es válida, pero que una suma de términos sea divisible por (n) no implica que alguno de sus términos lo sea.
 
-### Reflection of intervals
+### Reflexión de intervalos
 
-For interval coordinates \(0\leq i<j\leq n\), define
+Para coordenadas de intervalo (0\leq i<j\leq n), definimos
 
 \[
 \rho(i,j)=(n-j,n-i).
 \]
 
-This is well-defined and satisfies \(\rho^2(i,j)=(i,j)\). It reflects the interval of terms \(a_{i+1},\ldots,a_j\) to \(a_{n-j+1},\ldots,a_{n-i}\). For arbitrary sequences, their sums need not agree. If the sequence is palindromic, the reflected intervals do have equal sums.
+Está bien definida y satisface \(\rho^2(i,j)=(i,j)\). Refleja el intervalo de términos (a_{i+1},\ldots,a_j) en (a_{n-j+1},\ldots,a_{n-i}). Para secuencias arbitrarias, sus sumas no necesariamente coinciden. Si la secuencia es palindrómica, los intervalos reflejados sí tienen sumas iguales.
 
-The involution alone does not guarantee a fixed interval or a zero residue.
+La involución por sí sola no garantiza un intervalo fijo ni un residuo cero.
 
-### Induction on the modulus
+### Inducción sobre el módulo
 
-The direct theorem for modulus \(m\) does not automatically imply the case \(m+1\), because the modulus changes. A proposed stronger induction statement must contain genuinely additional information and a valid transition; it cannot simply restate the target as its induction hypothesis.
+El teorema directo para módulo (m) no implica automáticamente el caso (m+1), porque cambia el módulo. Una afirmación de inducción más fuerte debe contener información realmente adicional y una transición válida; no puede limitarse a repetir el objetivo como hipótesis inductiva.
 
-## 8. Current result
+## 8. Resultado actual
 
-**Main theorem:** proved by Assemblies A and B.  
-**Alternative to finite counting:** not found.  
-**Useful methodological result:** changing the representation can simplify an argument without changing its underlying existence mechanism.  
-**Novel theorem claimed:** No.  
-**Novel proof claimed:** No.
+**Teorema principal:** demostrado mediante los ensamblajes A y B.  
+**Alternativa al conteo finito:** no encontrada.  
+**Resultado metodológico útil:** cambiar la representación puede simplificar un argumento sin cambiar su mecanismo subyacente de existencia.  
+**¿Se afirma un teorema nuevo?:** No.  
+**¿Se afirma una demostración nueva?:** No.
 
-## 9. Open question
+## 9. Pregunta abierta
 
-Can a separately established algebraic or structural property force two prefix sums to coincide modulo \(n\) for every length-\(n\) integer sequence, without depending on the same finite-counting argument? Any candidate must be proved and audited for hidden counting.
+¿Puede una propiedad algebraica o estructural demostrada por separado forzar que dos sumas prefijas coincidan módulo (n) para toda secuencia de enteros de longitud (n), sin depender del mismo argumento de conteo finito? Todo candidato debe demostrarse y auditarse para detectar conteo oculto.
