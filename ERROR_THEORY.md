@@ -1,41 +1,47 @@
-# Toward a Theory of Error
+# Hacia una teoría del error
 
-**Status:** conceptual framework; formal theory not yet established.
+**Estado:** marco conceptual; todavía no se ha establecido una teoría formal.
 
-## 1. Why make error central?
-Many workflows optimize performance by minimizing deviations from a target. This project asks what structure can be learned by examining deviations themselves.
+## 1. ¿Por qué poner el error en el centro?
 
-The project does not assume that every error is informative, that error is always intrinsic to a system, or that conventional error analysis is inadequate. It seeks a broader framework in which the origin, relations, persistence, and transformations of discrepancies are primary research objects.
+Muchos procesos optimizan el rendimiento minimizando las desviaciones respecto de un objetivo. Este proyecto pregunta qué estructura puede aprenderse al examinar las propias desviaciones.
 
-## 2. Working definition
-An error is a difference between two explicitly specified objects of comparison, under a stated measurement and interpretation procedure.
+No se presupone que todo error sea informativo, que el error siempre sea intrínseco a un sistema ni que el análisis convencional del error sea inadecuado. Se busca un marco más amplio en el que el origen, las relaciones, la persistencia y las transformaciones de las discrepancias sean objetos primarios de investigación.
 
-A general placeholder is:
+## 2. Definición de trabajo
 
-E := Compare(X, Y | C, M)
+Un error es una diferencia entre dos objetos de comparación especificados explícitamente, bajo un procedimiento declarado de medición e interpretación.
 
-X and Y are compared quantities or states; C represents comparison conditions; M represents measurement and interpretation. The comparison need not be subtraction. It may be numerical, temporal, structural, relational, or categorical.
+Una forma general provisional es:
 
-## 3. Candidate error classes
-1. Reference discrepancy: observation versus a declared reference.
-2. Predictive discrepancy: prediction versus subsequent observation.
-3. Inter-observer discrepancy: differences between observers or observation systems.
-4. Instrumental discrepancy: differences attributable to calibration, resolution, drift, or procedure.
-5. Model discrepancy: systematic structure not represented by a model.
-6. Relational discrepancy: change or incompatibility in relations among components.
-7. Temporal discrepancy: differences in timing, order, persistence, or transition.
-8. Scale discrepancy: changes in a proposed relation when the level of description changes.
+`E := Compare(X, Y | C, M)`
 
-These classes may overlap. Classification must be supported by evidence.
+X e Y son cantidades o estados comparados; C representa las condiciones de comparación; M representa la medición y la interpretación. La comparación no tiene que ser una resta. Puede ser numérica, temporal, estructural, relacional o categórica.
 
-## 4. Error is not automatically information
-A discrepancy becomes informative only when analysis shows reproducible or otherwise defensible structure relevant to a question. Candidate tests include dependence on controlled conditions, persistence across trials, predictive value on independent data, sensitivity to observer or instrument changes, and robustness against plausible confounders and alternative models.
+## 3. Clases candidatas de error
 
-## 5. Formalization agenda
-Develop a typed representation of comparison objects; an explicit comparison operator; provenance for reference, observer, instrument, and processing; a decomposition where identifiable; measures for persistence and structure; and criteria for distinguishing informative discrepancy from noise and artifact.
+1. Discrepancia respecto de una referencia: observación frente a referencia declarada.
+2. Discrepancia predictiva: predicción frente a observación posterior.
+3. Discrepancia entre observadores: diferencias entre observadores o sistemas de observación.
+4. Discrepancia instrumental: diferencias atribuibles a calibración, resolución, deriva o procedimiento.
+5. Discrepancia del modelo: estructura sistemática que el modelo no representa.
+6. Discrepancia relacional: cambio o incompatibilidad en las relaciones entre componentes.
+7. Discrepancia temporal: diferencias de tiempo, orden, persistencia o transición.
+8. Discrepancia de escala: cambios en una relación propuesta al cambiar el nivel de descripción.
 
-## 6. Open questions
-- Can error be defined without a reference, or does every error require explicit comparison?
-- Which discrepancies are properties of a system, and which are properties of a relation between system and observer?
-- Can two domains share an error transformation while having different physical observables?
-- What information is required to distinguish error, failure, uncertainty, and novelty?
+Estas clases pueden superponerse. La clasificación debe respaldarse con evidencia.
+
+## 4. El error no es automáticamente información
+
+Una discrepancia se vuelve informativa solo cuando el análisis muestra una estructura reproducible o defendible, pertinente para una pregunta. Entre las pruebas candidatas están la dependencia de condiciones controladas, la persistencia entre ensayos, el valor predictivo en datos independientes, la sensibilidad a cambios de observador o instrumento y la robustez frente a factores de confusión plausibles y modelos alternativos.
+
+## 5. Agenda de formalización
+
+Desarrollar una representación tipada de los objetos de comparación; un operador de comparación explícito; procedencia de la referencia, observador, instrumento y procesamiento; una descomposición cuando sea identificable; medidas de persistencia y estructura; y criterios para distinguir discrepancias informativas de ruido y artefactos.
+
+## 6. Preguntas abiertas
+
+- ¿Puede definirse el error sin una referencia, o todo error requiere una comparación explícita?
+- ¿Qué discrepancias son propiedades de un sistema y cuáles son propiedades de la relación entre sistema y observador?
+- ¿Pueden dos dominios compartir una transformación del error aunque tengan observables físicos distintos?
+- ¿Qué información se necesita para distinguir error, fallo, incertidumbre y novedad?
