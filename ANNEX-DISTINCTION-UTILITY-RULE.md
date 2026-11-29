@@ -1,46 +1,46 @@
-# Error Mathematics — Annex: Transversal Rule for Conceptual Distinctions
+# Matemáticas del error: anexo sobre la regla transversal de utilidad de las distinciones conceptuales
 
-**Type:** regla metodológica transversal (adoptada)
-**Status:** ADOPTED 2026-11-25 (por Luis Burciaga)
-**Date:** 2026-11-25 (America/Tijuana)
-**Parent documents:** `README.md`, `PRINCIPLES.md` (P3, P4, P8, P10), `ERROR_THEORY.md` — no parent document modified by this annex.
-**Repo HEAD at adoption:** `e6a5516950709f6efe52f934455970cdf237b40b`
-**Proposed by:** Luis Burciaga
+**Tipo:** regla metodológica transversal (adoptada)  
+**Estado:** ADOPTADA el 2026-11-25 (por Luis Burciaga)  
+**Fecha:** 2026-11-25 (America/Tijuana)  
+**Documentos principales:** `README.md`, `PRINCIPLES.md` (P3, P4, P8, P10), `ERROR_THEORY.md`. Este anexo no modifica los documentos principales.  
+**HEAD del repositorio al adoptarse:** `e6a5516950709f6efe52f934455970cdf237b40b`  
+**Propuesta por:** Luis Burciaga
 
-## Rule
+## Regla
 
 > Cada distinción conceptual debe justificar su utilidad mediante una consecuencia observable, matemática o experimental que permita diferenciarla de las alternativas.
 
-A distinction that cannot be differentiated from its alternatives by any such consequence does not yet earn its place in the working vocabulary, however elegant its definition.
+Una distinción que no pueda diferenciarse de sus alternativas mediante alguna consecuencia de ese tipo todavía no merece incorporarse al vocabulario de trabajo, por elegante que sea su definición.
 
-This is stricter than coherence of vocabulary. The program does not need to demonstrate that its vocabulary is coherent; it needs to demonstrate that the vocabulary allows distinguishing phenomena that would otherwise remain confused.
+Esto exige más que coherencia terminológica. El programa no necesita demostrar únicamente que su vocabulario es coherente; debe demostrar que permite distinguir fenómenos que de otro modo permanecerían confundidos.
 
-## Relation to existing principles
+## Relación con los principios existentes
 
-- P3 already separates error, failure, and uncertainty; this rule adds the test for whether that separation does explanatory work.
-- P4 already requires invariance to name its transformation class; this rule adds the test for whether the claimed invariance survives a change of measurement conditions, and if not, its domain must be delimited or the claim rejected.
-- P8 already forbids forced cross-domain equivalence; this rule adds the test for Da Vinci Bridge connectors: a correspondence must be demonstrated, not asserted by analogy.
-- P10 already separates exploration from confirmation; this rule applies the same discipline to the vocabulary itself.
+- P3 ya separa error, fallo e incertidumbre; esta regla añade la prueba de si esa separación realiza un trabajo explicativo.
+- P4 ya exige nombrar la clase de transformaciones para una invariancia; esta regla añade la prueba de si la invariancia declarada sobrevive a cambios en las condiciones de medición. Si no, debe delimitarse su dominio o rechazarse la afirmación.
+- P8 ya prohíbe imponer equivalencias entre dominios; esta regla añade una prueba para los conectores de Da Vinci Bridge: la correspondencia debe demostrarse, no afirmarse por analogía.
+- P10 ya separa exploración y confirmación; esta regla aplica la misma disciplina al propio vocabulario.
 
-## Operational tests
+## Pruebas operativas
 
-1. **ERROR vs FAILURE:** If the two always produce the same classification, the distinction adds no explanatory capacity. A useful distinction requires cases that separate them — error without failure, and failure without error — as already anticipated in P3.
-2. **INVARIANCE:** If a supposed invariance disappears when measurement conditions change, delimit its domain or reject it. State what changes, what remains, and within which limits (P4).
-3. **RELATIONAL_TRANSFORMATION:** If it does not allow anticipating observations distinct from those already predicted by a conventional model, it does not yet add explanatory power.
-4. **Da Vinci Bridge:** If a bridge needs analogies to connect two mathematical structures but cannot demonstrate their correspondences — trunks independently justified, connectors explicit, compatibility conditions stated — the bridge is not built.
+1. **ERROR frente a FALLO:** si ambos siempre producen la misma clasificación, la distinción no añade capacidad explicativa. Una distinción útil requiere casos que los separen: error sin fallo y fallo sin error, como ya anticipa P3.
+2. **INVARIANCIA:** si una supuesta invariancia desaparece al cambiar las condiciones de medición, delimitar su dominio o rechazarla. Indicar qué cambia, qué permanece y dentro de qué límites (P4).
+3. **TRANSFORMACIÓN RELACIONAL:** si no permite anticipar observaciones distintas de las que ya predice un modelo convencional, todavía no añade poder explicativo.
+4. **Da Vinci Bridge:** si un puente necesita analogías para conectar dos estructuras matemáticas, pero no puede demostrar sus correspondencias (troncos justificados de manera independiente, conectores explícitos y condiciones de compatibilidad declaradas), el puente no está construido.
 
-## Scope: MIOD-001
+## Alcance: MIOD-001
 
-MIOD-001 must not carry the obligation to validate the whole program. It is a particular experiment.
+MIOD-001 no debe cargar con la obligación de validar todo el programa. Es un experimento particular.
 
-It can provide evidence, limit a hypothesis, or refute one, without that confirming or destroying the other lines automatically. Local evidence has local scope; any wider consequence must be argued explicitly, not inherited by association.
+Puede aportar evidencia, delimitar una hipótesis o refutarla, sin confirmar ni destruir automáticamente las demás líneas de investigación. La evidencia local tiene alcance local; cualquier consecuencia más amplia debe argumentarse explícitamente, no heredarse por asociación.
 
-## Next step (unchanged)
+## Siguiente paso (sin cambios)
 
-Operationalize what "reorganización" means in the water system — observable, threshold, persistence, recovery, and what counts as a new organization versus a transient pattern — before confirmatory trials (protocol §5, §7). That is where the conceptual framework first confronts the physical world.
+Operacionalizar qué significa «reorganización» en el sistema de agua: observables, umbral, persistencia, recuperación y qué cuenta como una nueva organización frente a un patrón transitorio, antes de los ensayos confirmatorios (protocolo §5 y §7). Allí es donde el marco conceptual se enfrenta por primera vez al mundo físico.
 
-## Separation of evidence
+## Separación de evidencia
 
-- Vocabulary coherence is not evidence.
-- A distinction is not a result.
-- A negative result is evidence (README commitment 5; P6), including a distinction that fails its utility test.
+- La coherencia del vocabulario no es evidencia.
+- Una distinción no es un resultado.
+- Un resultado negativo es evidencia (compromiso 5 del README; P6), incluida una distinción que no supera la prueba de utilidad.
