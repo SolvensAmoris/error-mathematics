@@ -1,90 +1,86 @@
-# MIOD-001 — Measurement uncertainty by channel
+# MIOD-001 — Incertidumbre de medición por canal
 
-**Status:** methodological working note; DRAFT / NOT PREREGISTERED  
-**Scope:** uncertainty estimation for each directly recorded measurement channel.  
-**Parent protocol:** `EXPERIMENTS/MIOD-001-WATER/protocol.md` v0.1. This note does not modify that protocol.
+**Estado:** nota metodológica de trabajo; BORRADOR / NO PREREGISTRADA  
+**Alcance:** estimación de incertidumbre para cada canal de medición registrado directamente.  
+**Protocolo principal:** `EXPERIMENTS/MIOD-001-WATER/protocol.md` v0.1. Esta nota no modifica dicho protocolo.
 
-## 1. Purpose
+## 1. Propósito
 
-Estimate and report the uncertainty associated with each channel without inventing sensor specifications or treating uncertainty as a known measurement error. No numerical budget can be completed until the apparatus, sensors, calibration records, acquisition settings, and measurement procedures are identified.
+Estimar e informar la incertidumbre asociada a cada canal sin inventar especificaciones de sensores ni tratar la incertidumbre como si fuera un error de medición conocido. No puede completarse ningún presupuesto numérico hasta identificar el aparato, los sensores, los registros de calibración, los ajustes de adquisición y los procedimientos de medición.
 
-Type A and Type B describe methods of evaluating uncertainty components. They are not synonyms for random and systematic effects, and should not be called “Type A errors” or “Type B errors.”
+Tipo A y Tipo B describen métodos para evaluar componentes de incertidumbre. No son sinónimos de efectos aleatorios y sistemáticos, y no deben llamarse «errores Tipo A» o «errores Tipo B».
 
-## 2. Define the measurement result first
+## 2. Definir primero el resultado de medición
 
-For each channel, specify:
+Para cada canal, especificar:
+- mensurando y definición operacional;
+- unidad, fabricante/modelo/número de serie del sensor, ubicación y orientación;
+- rango de adquisición, resolución, frecuencia de muestreo, ancho de banda/tiempo de respuesta y ajustes de exposición cuando corresponda;
+- estado de calibración, corrección aplicada, certificado y vigencia;
+- si el resultado informado es una lectura individual, una media de un intervalo declarado, un parámetro ajustado u otra cantidad derivada.
 
-- measurand and operational definition;
-- unit, sensor make/model/serial number, location and orientation;
-- acquisition range, resolution, sampling rate, bandwidth/response time and exposure settings where applicable;
-- calibration status, correction applied, certificate and validity;
-- whether the reported result is an individual reading, a mean over a stated interval, a fitted parameter, or another derived quantity.
+No combinar lecturas que correspondan a mensurandos distintos o condiciones materialmente diferentes.
 
-Do not combine readings that refer to different measurands or materially different conditions.
+## 3. Evaluación Tipo A: repetibilidad observada
 
-## 3. Type A evaluation: observed repeatability
+Bajo una condición estable definida, recopilar observaciones repetidas mediante un procedimiento documentado. Para n observaciones independientes x_i, calcular la desviación estándar muestral s.
 
-Under a defined stable condition, collect repeated observations using a documented procedure. For $n$ independent observations $x_i$, calculate the sample standard deviation $s$.
+- Para la dispersión de una lectura individual, informar s como componente de repetibilidad observada.
+- Para la incertidumbre de la media aritmética, usar u_A=s/√n, solo cuando las observaciones sean razonablemente independientes y representen la misma condición de medición.
+- En series temporales, no asumir que muestras adyacentes son independientes. Examinar deriva y autocorrelación; estimar la información efectiva o utilizar un método de series temporales/ensayos por bloques adecuado al diseño de adquisición. Aumentar el número de muestras no reduce automáticamente la incertidumbre en 1/√n.
+- Separar la variación de señal dentro de una ejecución de la repetibilidad entre ejecuciones. Responden preguntas distintas.
 
-- For the dispersion of an individual reading, report $s$ as the observed repeatability component.
-- For the uncertainty of the arithmetic mean, use $u_A=s/\sqrt{n}$, only when the observations are reasonably independent and represent the same measurement condition.
-- For time-series samples, do not assume adjacent samples are independent. Inspect drift and autocorrelation; estimate effective information or use a time-series/blocked-trial method appropriate to the acquisition design. Increasing the sample count does not automatically reduce uncertainty by $1/\sqrt{n}$.
-- Separate within-run signal variation from between-run repeatability. They answer different questions.
+Registrar n, intervalo de muestreo, número de ejecuciones, periodo de estabilización, media, s y el método utilizado para tratar dependencia o deriva.
 
-Record $n$, sampling interval, run count, stabilization period, mean, $s$, and the method used to handle dependence or drift.
+## 4. Evaluación Tipo B: información del instrumento y del método
 
-## 4. Type B evaluation: instrument and method information
+Construir un presupuesto de componentes a partir de evidencia disponible, como certificados de calibración, especificaciones del fabricante, patrones de referencia, resolución y límites ambientales documentados. Convertir cada contribución en incertidumbre estándar utilizando la distribución y la información de cobertura realmente suministradas.
 
-Build a component budget from available evidence, such as calibration certificates, manufacturer specifications, reference standards, resolution, and documented environmental limits. Convert each contribution to a standard uncertainty using the distribution and coverage information actually supplied.
+Ejemplos:
 
-Examples:
+- **Resolución digital:** si el incremento de pantalla es r y el error de redondeo se modela razonablemente como uniforme en [-r/2,r/2], entonces u_res=r/√12. Declarar el supuesto de cuantización uniforme.
+- **Especificación acotada:** si una fuente solo da un límite ±a, no asumir automáticamente una distribución uniforme. Si se justifica equiprobabilidad dentro de los límites y no existe información mejor, u=a/√3. Si la fuente proporciona incertidumbre expandida, intervalo de confianza, desviación estándar o factor de cobertura, interpretarla según corresponda; no aplicar la conversión rectangular sin criterio.
+- **Calibración:** utilizar la incertidumbre, factor de cobertura, trazabilidad y corrección requerida que indique el certificado. No contabilizar nuevamente la misma contribución de calibración dentro de una especificación del fabricante.
 
-- **Digital resolution:** if the display increment is $r$, and rounding error is reasonably modeled as uniform over $[-r/2,r/2]$, then $u_{res}=r/\sqrt{12}$. State the uniform-quantization assumption.
-- **Bounded specification:** if a source gives only a limit $\pm a$, do not automatically assume a uniform distribution. If equal probability within the limits is justified and no better information exists, $u=a/\sqrt{3}$. If the source instead gives an expanded uncertainty, confidence interval, standard deviation, or coverage factor, interpret it accordingly; do not apply the rectangular conversion blindly.
-- **Calibration:** use the certificate's stated uncertainty, coverage factor, traceability information and any required correction. Do not count the same calibration contribution again under a manufacturer specification.
+Considerar efectos pertinentes para cada canal: deriva del sensor, linealidad, histéresis, repetibilidad, sensibilidad a temperatura, posicionamiento, incertidumbre temporal/reloj base, ancho de banda, tiempo de respuesta, exposición de cámara, calibración de píxeles, segmentación e influencias ambientales. Incluir solo efectos relevantes para el mensurando y el método.
 
-Consider relevant channel-specific effects: sensor drift, linearity, hysteresis, repeatability, temperature sensitivity, positioning, timing/base-clock uncertainty, bandwidth, response time, camera exposure, pixel calibration, segmentation, and environmental influences. Include only effects relevant to the measurand and method.
+## 5. Combinar contribuciones
 
-## 5. Combine contributions
+Expresar todos los componentes como incertidumbres estándar en las unidades del mensurando o propagarlos mediante un modelo de medición explícito. Para componentes independientes:
 
-Express all components as standard uncertainties in the measurand's units, or propagate them through an explicit measurement model. For independent components:
+`u_c=√(u_1²+u_2²+⋯+u_m²)`
 
-$$
-u_c = \sqrt{u_1^2 + u_2^2 + \cdots + u_m^2}
-$$
+Si los componentes están correlacionados, incluir términos de covarianza mediante la ley de propagación de incertidumbre; no utilizar la suma cuadrática como si fueran independientes. Aplicar correcciones conocidas relevantes antes de informar el resultado e incluir la incertidumbre asociada a esas correcciones.
 
-If components are correlated, include covariance terms using the law of propagation of uncertainty; do not use root-sum-of-squares as if they were independent. Apply significant known corrections before reporting the result, and include uncertainty associated with those corrections.
+Para una cantidad derivada y=f(x_1,…,x_m), documentar la función y los coeficientes de sensibilidad. Usar un método de propagación adecuado; la fórmula de covarianza de primer orden solo es apropiada cuando la aproximación resulta suficiente.
 
-For a derived quantity $y=f(x_1,\ldots,x_m)$, document the function and sensitivity coefficients. Use a suitable propagation method; the first-order covariance formula is appropriate only when its approximation is adequate.
+## 6. Informe
 
-## 6. Reporting
+Para cada canal y mensurando informado, conservar:
+- estimación y unidad;
+- indicación de si es lectura individual, estadístico por ejecución o media;
+- cada componente de incertidumbre, fuente, método de evaluación (Tipo A/Tipo B), supuesto de distribución y conversión;
+- tratamiento de covarianza/dependencia;
+- incertidumbre estándar combinada u_c;
+- incertidumbre expandida U=k u_c, solo si se informa, junto con k, grados de libertad/método y declaración de cobertura justificados;
+- corrección de calibración, fecha, certificados, identificadores de instrumentos y referencia a los datos originales.
 
-For every channel and every reported measurand, retain:
+No etiquetar x±u_c como intervalo de confianza del 95 % por defecto. La incertidumbre estándar combinada no es automáticamente un intervalo del 95 %; la cobertura depende de la distribución, los grados de libertad y el método.
 
-- estimate and unit;
-- whether it is an individual reading, run-level statistic, or mean;
-- each uncertainty component, source, evaluation method (Type A/Type B), distribution assumption and conversion;
-- covariance/dependence treatment;
-- combined standard uncertainty $u_c$;
-- expanded uncertainty $U=k u_c$, only if reported, with $k$, degrees of freedom/method and coverage statement justified;
-- calibration correction, date, certificate, instrument identifiers and raw-data reference.
+Mantener las lecturas originales sin redondear. Redondear solo para presentación, de manera coherente con la incertidumbre informada.
 
-Do not label $x\pm u_c$ a 95% confidence interval by default. A combined standard uncertainty is not automatically a 95% interval; coverage depends on the distribution, degrees of freedom and method used.
+## 7. Puerta de decisión MIOD-001
 
-Keep raw readings unrounded. Round only for presentation, consistently with the reported uncertainty.
+Ningún canal recibe un valor numérico de incertidumbre en esta nota hasta identificar su sensor y configuración de adquisición. Si no se dispone de información de calibración o especificaciones, marcar ese componente como **DESCONOCIDO / NO CUANTIFICADO**, en lugar de asignarle un número conveniente.
 
-## 7. MIOD-001 decision gate
+Antes de utilizar un canal para afirmar un cambio estructural o relacional, establecer que la diferencia observada se distingue de la variabilidad de línea base y de la incertidumbre de medición del canal bajo el mismo procedimiento de análisis. Esto por sí solo no demuestra reorganización ni causalidad.
 
-No channel receives a numerical uncertainty value in this note until its sensor and acquisition configuration are identified. If calibration or specification information is unavailable, mark that component **UNKNOWN / NOT QUANTIFIED** rather than assigning a convenient number.
+Si el aparato no puede resolver la diferencia propuesta con precisión suficiente, informar que MIOD-001 actualmente no puede probar esa distinción. No reinterpretar una medición no resuelta como evidencia de ausencia.
 
-Before using a channel to claim a structural or relational change, establish that the observed difference is distinguishable from baseline variability and the channel's measurement uncertainty under the same analysis procedure. This alone does not establish reorganization or causality.
+## 8. Referencias
 
-If the apparatus cannot resolve the proposed difference with adequate precision, report that MIOD-001 cannot currently test that distinction. Do not reinterpret an unresolved measurement as evidence of absence.
-
-## 8. References
-
-- NIST Technical Note 1297, §2, classification of uncertainty components: https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-2-classification-components-uncertainty
-- NIST TN 1297, §3, Type A evaluation: https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-3-type-evaluation-standard-uncertainty
-- NIST TN 1297, §4, Type B evaluation: https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-4-type-b-evaluation-standard-uncertainty
-- NIST TN 1297, §5, combined standard uncertainty: https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-5-combined-standard-uncertainty
-- NIST TN 1297, Appendix A, propagation and covariance: https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-appendix-law-propagation-uncertainty
+- Nota Técnica NIST 1297, §2, clasificación de componentes de incertidumbre: https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-2-classification-components-uncertainty
+- NIST TN 1297, §3, evaluación Tipo A: https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-3-type-evaluation-standard-uncertainty
+- NIST TN 1297, §4, evaluación Tipo B: https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-4-type-b-evaluation-standard-uncertainty
+- NIST TN 1297, §5, incertidumbre estándar combinada: https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-5-combined-standard-uncertainty
+- NIST TN 1297, apéndice A, propagación y covarianza: https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-appendix-law-propagation-uncertainty
