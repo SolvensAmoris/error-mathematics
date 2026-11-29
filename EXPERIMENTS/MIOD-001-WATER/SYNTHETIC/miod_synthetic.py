@@ -14,7 +14,7 @@ def pearson(x,y):
 
 def dcor(x,y):
  x=np.asarray(x,float).ravel(); y=np.asarray(y,float).ravel()
- if x.size!=y.size or x.size<2 or not np.isfinite(x).all() or not np.isfinite(y).all(): raise ValueError("finite se requieren vectores de igual longitud y tamaño >=2")
+ if x.size!=y.size or x.size<2 or not np.isfinite(x).all() or not np.isfinite(y).all(): raise ValueError("se requieren vectores finitos de igual longitud y tamaño >=2")
  a=np.abs(x[:,None]-x[None,:]); b=np.abs(y[:,None]-y[None,:])
  a-=a.mean(0,keepdims=True); a-=a.mean(1,keepdims=True); a+=a.mean()
  b-=b.mean(0,keepdims=True); b-=b.mean(1,keepdims=True); b+=b.mean()
