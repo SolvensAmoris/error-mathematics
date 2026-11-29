@@ -1,38 +1,38 @@
-# Research Principles and Method
+# Principios y método de investigación
 
-## P1. Discrepancy before dismissal
-Do not discard a discrepancy before recording it and investigating plausible sources. This does not mean treating every anomaly as meaningful.
+## P1. Examinar la discrepancia antes de descartarla
+No descartar una discrepancia antes de registrarla e investigar sus fuentes plausibles. Esto no significa tratar toda anomalía como significativa.
 
-## P2. Explicit comparison
-Every error measure must specify the compared quantities, reference or expectation, coordinate system and units, time window and sampling method, uncertainty and calibration, and rules for missing or excluded observations.
+## P2. Comparación explícita
+Toda medida de error debe especificar las cantidades comparadas, la referencia o expectativa, el sistema de coordenadas y las unidades, la ventana temporal y el método de muestreo, la incertidumbre y calibración, y las reglas para observaciones ausentes o excluidas.
 
-## P3. Separate error, failure, and uncertainty
-- Error: difference relative to a defined reference or comparison.
-- Failure: violation of a defined requirement or loss of a specified capability or relation.
-- Uncertainty: characterized limitation in knowledge of a measurement or result.
+## P3. Separar error, fallo e incertidumbre
+- **Error:** diferencia respecto de una referencia o comparación definida.
+- **Fallo:** incumplimiento de un requisito definido o pérdida de una capacidad o relación especificada.
+- **Incertidumbre:** limitación caracterizada del conocimiento sobre una medición o resultado.
 
-A failure can occur without measurement error. A measurement can have uncertainty without system failure.
+Puede ocurrir un fallo sin error de medición. Una medición puede tener incertidumbre sin que el sistema falle.
 
-## P4. Invariance must name its transformation class
-State what changes, what is held fixed, what property or relation should remain, and the tolerance or uncertainty.
+## P4. La invariancia debe nombrar su clase de transformaciones
+Indicar qué cambia, qué se mantiene fijo, qué propiedad o relación debería permanecer y cuál es la tolerancia o incertidumbre.
 
-## P5. Observer and instrument accountability
-Record instrument identity, configuration, calibration, placement, sampling, processing, and observer-dependent choices. Estimate measurement-induced perturbation where relevant.
+## P5. Responsabilidad del observador y del instrumento
+Registrar identidad, configuración, calibración, ubicación, muestreo, procesamiento y decisiones dependientes del observador. Cuando corresponda, estimar la perturbación inducida por la medición.
 
-## P6. Symmetric testing
-Define in advance what supports, limits, or contradicts a hypothesis. Report results that do not support it.
+## P6. Pruebas simétricas
+Definir de antemano qué respalda, limita o contradice una hipótesis. Informar también los resultados que no la respaldan.
 
-## P7. Replication and robustness
-Distinguish repeatability under the same setup from reproducibility under changed operators, instruments, locations, or implementations.
+## P7. Replicación y robustez
+Distinguir la repetibilidad bajo el mismo montaje de la reproducibilidad al cambiar operadores, instrumentos, ubicaciones o implementaciones.
 
-## P8. No forced cross-domain equivalence
-Cross-domain comparison requires an explicit mapping between operationally defined variables and transformations. Similar language or visual appearance is insufficient.
+## P8. No imponer equivalencias entre dominios
+La comparación entre dominios requiere un mapeo explícito entre variables y transformaciones definidas operacionalmente. Un lenguaje parecido o una apariencia visual similar no son suficientes.
 
-## P9. Preserve the record
-Retain raw data, metadata, code, protocol versions, exclusions, failed runs, and reasons for revisions. Never silently overwrite an earlier hypothesis or result.
+## P9. Conservar el registro
+Retener datos originales, metadatos, código, versiones del protocolo, exclusiones, ejecuciones fallidas y motivos de revisión. Nunca sobrescribir silenciosamente una hipótesis o resultado anterior.
 
-## P10. Separate exploration from confirmation
-Exploratory analysis may generate hypotheses. Confirmatory analysis tests hypotheses using criteria fixed before examining the relevant outcomes.
+## P10. Separar exploración de confirmación
+El análisis exploratorio puede generar hipótesis. El análisis confirmatorio las prueba mediante criterios fijados antes de examinar los resultados pertinentes.
 
-## P11. Independently proven mathematical trunks
-For a Da Vinci Bridge argument, each trunk must be an established mathematical result with its own proof, stated domain, hypotheses, and limitations. The target conclusion must not be used to justify a trunk. The assembly must expose its constructions, connectors, compatibility conditions, and final inference. See [Da Vinci Bridge Principle](DAVINCI_BRIDGE_PRINCIPLE.md). This is a research method, not a claim that a new theorem has already been obtained.
+## P11. Troncos matemáticos demostrados de manera independiente
+En un argumento Da Vinci Bridge, cada tronco debe ser un resultado matemático establecido, con demostración propia, dominio, hipótesis y limitaciones declarados. La conclusión objetivo no debe utilizarse para justificar un tronco. El ensamblaje debe mostrar sus construcciones, conectores, condiciones de compatibilidad e inferencia final. Véase [Principio Da Vinci Bridge](DAVINCI_BRIDGE_PRINCIPLE.md). Este es un método de investigación, no una afirmación de que ya se obtuvo un teorema nuevo.

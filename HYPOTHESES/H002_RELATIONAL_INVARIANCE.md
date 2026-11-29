@@ -1,22 +1,22 @@
-# H002 — Relational Invariance Across Distinct Systems
+# H002 — Invariancia relacional entre sistemas distintos
 
-**Status:** PROPOSED  
-**Version:** 0.1
+**Estado:** PROPUESTA  
+**Versión:** 0.1
 
-## Statement
-Two physically distinct systems may exhibit a common, nontrivial mathematical relation describing how specified relations transform under interaction, even when their physical forms and observables differ.
+## Enunciado
+Dos sistemas físicamente distintos pueden presentar una relación matemática común y no trivial que describa cómo se transforman determinadas relaciones durante la interacción, incluso cuando sus formas físicas y observables difieren.
 
-## Scope
-This hypothesis does not assert that all interacting systems share one law. It requires a precise mapping between operationally defined variables in each domain.
+## Alcance
+Esta hipótesis no afirma que todos los sistemas interactuantes compartan una ley. Requiere un mapeo preciso entre variables definidas operacionalmente en cada dominio.
 
-## Predictions
-A candidate common relation should be defined before cross-domain comparison, generate discriminating predictions in each domain, remain robust within declared uncertainty and conditions, and withstand plausible alternative descriptions.
+## Predicciones
+Una relación común candidata debe definirse antes de la comparación entre dominios, generar predicciones discriminantes en cada dominio, mantenerse robusta dentro de la incertidumbre y las condiciones declaradas, y resistir descripciones alternativas plausibles.
 
-## Competing explanations
-Superficial analogy; overly flexible mappings; shared generic dynamics with no distinctive predictive value; domain-specific mechanisms that only appear equivalent under coarse measurement.
+## Explicaciones en competencia
+Analogía superficial; mapeos demasiado flexibles; dinámica genérica compartida sin valor predictivo distintivo; mecanismos específicos de cada dominio que solo parecen equivalentes bajo mediciones demasiado gruesas.
 
-## Rejection or limitation
-Reject the proposed cross-domain equivalence if the mapping cannot be operationalized, fails independent tests, or has no predictive advantage over trivial or domain-specific descriptions.
+## Rechazo o limitación
+Rechazar la equivalencia propuesta entre dominios si el mapeo no puede operacionalizarse, falla en pruebas independientes o carece de ventaja predictiva frente a descripciones triviales o específicas de cada dominio.
 
-## Evidence
-No confirmatory evidence registered yet.
+## Evidencia
+Todavía no se ha registrado evidencia confirmatoria.

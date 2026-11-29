@@ -1,58 +1,65 @@
-# Error Mathematics
+# Matemáticas del error
 
-Research into error, invariance, failure, observation, and relational transformation.
+Investigación sobre el error, la invariancia, el fallo, la observación y las transformaciones relacionales.
 
-**Status:** foundational research program. Concepts and hypotheses are provisional.
+**Estado:** programa de investigación fundacional. Los conceptos y las hipótesis son provisionales.
 
-## Purpose
-Investigate whether error, discrepancy, and failure can serve as primary objects of mathematical and scientific inquiry rather than being treated only as defects to eliminate.
+## Propósito
 
-The project asks whether transformations in physically different systems can be described through common relational structures without requiring the phenomena themselves to resemble one another.
+Investigar si el error, la discrepancia y el fallo pueden tratarse como objetos primarios de investigación matemática y científica, en lugar de considerarse únicamente defectos que deben eliminarse.
 
-A second methodological track, **Da Vinci Bridge**, investigates whether independently proven mathematical results can be assembled into valid conclusions that none of the selected results supplies alone.
+El proyecto pregunta si las transformaciones de sistemas físicamente distintos pueden describirse mediante estructuras relacionales comunes, sin exigir que los fenómenos se parezcan entre sí.
 
-## Foundational commitments
-1. Do not discard a discrepancy before examining its origin, structure, persistence, and dependence on observation conditions.
-2. Invariance is a question, not an assumption. State what changes, what remains, and within which limits.
-3. Failure is not synonymous with error. A system can fail relative to a requirement; a model can err while the system behaves normally.
-4. Observer and instrument are part of measurement conditions and must be characterized.
-5. Negative results are evidence. Hypotheses may be delimited, revised, or rejected.
-6. Do not force universality. A common mathematical relation must be demonstrated.
-7. A mathematical trunk must be independently justified before it is used in an assembly. A valid assembly does not by itself establish novelty.
+Una segunda línea metodológica, **Da Vinci Bridge**, estudia si resultados matemáticos demostrados de manera independiente pueden ensamblarse para obtener conclusiones válidas que ninguno de los resultados seleccionados proporciona por sí solo.
 
-## Working vocabulary
-- Error: a structured difference between specified references, expectations, observations, or model outputs.
-- Failure: violation of a specified requirement or loss of a defined capability or relation.
-- Invariant: a property or relation preserved under a specified class of transformations.
-- Discrepancy: an observed difference whose source or significance has not yet been classified.
-- Relational transformation: change in relations among components or systems under specified interaction conditions.
-- Mathematical trunk: an independently proven theorem, lemma, identity, principle, or property with explicit conditions.
-- Connector: an identity or valid inference that transfers information between mathematical representations.
-- Assembly: the arrangement of trunks, constructions, and connectors used to derive a target conclusion.
+## Compromisos fundacionales
 
-These are working definitions, not claims that all error or failure has one universal form.
+1. No descartar una discrepancia antes de examinar su origen, estructura, persistencia y dependencia de las condiciones de observación.
+2. La invariancia es una pregunta, no un supuesto. Indicar qué cambia, qué permanece y dentro de qué límites.
+3. El fallo no es sinónimo de error. Un sistema puede incumplir un requisito; un modelo puede equivocarse mientras el sistema funciona normalmente.
+4. El observador y el instrumento forman parte de las condiciones de medición y deben caracterizarse.
+5. Los resultados negativos son evidencia. Las hipótesis pueden delimitarse, revisarse o rechazarse.
+6. No imponer universalidad. Una relación matemática común debe demostrarse.
+7. Un tronco matemático debe justificarse de manera independiente antes de utilizarse en un ensamblaje. Un ensamblaje válido no demuestra por sí mismo novedad.
 
-## Initial research tracks
-- **MIOD-001 (working label):** organization changes in a water system under controlled vibration. MIOD is provisional and is not an established mathematical theory.
-- **Da Vinci Bridge:** mathematical trunk assembly, with pilot cases DB-001 through DB-004.
+## Vocabulario de trabajo
 
-## Repository map
-- FOUNDATIONS.md: founding research statement.
-- PRINCIPLES.md: methodological principles.
-- ERROR_THEORY.md: working taxonomy and formalization agenda.
-- INVARIANCE.md: operational treatment of invariance.
-- RELATIONAL_TRANSFORMATIONS.md: candidate relational description.
-- DA_VINCI_BRIDGE_PRINCIPLE.md: the mathematical trunk-assembly principle.
-- DA_VINCI_BRIDGE_METHOD.md: operational method and audit requirements.
-- DA_VINCI_BRIDGE/: case records, proofs, substitutions, counterexamples, and open questions.
-- HYPOTHESES/: explicit, falsifiable research hypotheses.
-- EXPERIMENTS/: protocols, data schemas, analysis, and results.
-- MATHEMATICAL_MODEL/: formal definitions and candidate models.
-- EVIDENCE/: evidence register and provenance.
-- FAILED_HYPOTHESES/: rejected, unsupported, or superseded hypotheses.
-- CHANGELOG.md: dated record of changes.
+- **Error:** diferencia estructurada entre referencias, expectativas, observaciones o salidas de modelo especificadas.
+- **Fallo:** incumplimiento de un requisito especificado o pérdida de una capacidad o relación definida.
+- **Invariante:** propiedad o relación preservada bajo una clase especificada de transformaciones.
+- **Discrepancia:** diferencia observada cuyo origen o significado aún no se ha clasificado.
+- **Transformación relacional:** cambio en las relaciones entre componentes o sistemas bajo condiciones de interacción especificadas.
+- **Tronco matemático:** teorema, lema, identidad, principio o propiedad demostrados de manera independiente y con condiciones explícitas.
+- **Conector:** identidad o inferencia válida que transfiere información entre representaciones matemáticas.
+- **Ensamblaje:** disposición de troncos, construcciones y conectores utilizada para derivar una conclusión objetivo.
 
-## Research integrity
-A hypothesis is not evidence. A simulation is not a physical observation. Correlation does not by itself establish causation. A measurement is conditional on instrument, calibration, procedure, and model. Preserve raw observations and record exclusions and deviations.
+Estas son definiciones de trabajo; no afirman que todo error o fallo tenga una única forma universal.
 
-No new universal law has been established. Formal definitions, operational measures, preregistered criteria, and reproducible results are pending. DB-001 and DB-002 reconstruct known theorems; DB-003 records a valid orbit consequence and a counterexample to a stronger conjecture; DB-004 records a known finite-group extension of the modular prefix-sum argument and identifies the role of inverses. No mathematical novelty is claimed.
+## Líneas iniciales de investigación
+
+- **MIOD-001 (nombre de trabajo):** cambios de organización en un sistema de agua sometido a vibración controlada. MIOD es provisional y no constituye una teoría matemática establecida.
+- **Da Vinci Bridge:** ensamblaje de troncos matemáticos, con los casos piloto DB-001 a DB-004.
+
+## Mapa del repositorio
+
+- `FOUNDATIONS.md`: declaración fundacional de investigación.
+- `PRINCIPLES.md`: principios metodológicos.
+- `ERROR_THEORY.md`: taxonomía de trabajo y agenda de formalización.
+- `INVARIANCE.md`: tratamiento operativo de la invariancia.
+- `RELATIONAL_TRANSFORMATIONS.md`: descripción relacional candidata.
+- `DAVINCI_BRIDGE_PRINCIPLE.md`: principio de ensamblaje de troncos matemáticos.
+- `DA_VINCI_BRIDGE_METHOD.md`: método operativo y requisitos de auditoría.
+- `ANNEX-DISTINCTION-UTILITY-RULE.md`: regla transversal para evaluar la utilidad de las distinciones conceptuales.
+- `DA_VINCI_BRIDGE/`: registros de casos, demostraciones, sustituciones, contraejemplos y preguntas abiertas.
+- `HYPOTHESES/`: hipótesis explícitas y refutables.
+- `EXPERIMENTS/`: protocolos, esquemas de datos, análisis y resultados.
+- `MATHEMATICAL_MODEL/`: definiciones formales y modelos candidatos.
+- `EVIDENCE/`: registro de evidencia y procedencia.
+- `FAILED_HYPOTHESES/`: hipótesis rechazadas, no respaldadas o reemplazadas.
+- `CHANGELOG.md`: registro fechado de cambios.
+
+## Integridad de la investigación
+
+Una hipótesis no es evidencia. Una simulación no es una observación física. La correlación por sí sola no demuestra causalidad. Una medición está condicionada por el instrumento, la calibración, el procedimiento y el modelo. Conservar las observaciones originales y registrar exclusiones y desviaciones.
+
+No se ha establecido ninguna nueva ley universal. Las definiciones formales, las medidas operativas, los criterios preregistrados y los resultados reproducibles siguen pendientes. DB-001 y DB-002 reconstruyen teoremas conocidos; DB-003 registra una consecuencia válida sobre órbitas y un contraejemplo a una conjetura más fuerte; DB-004 registra una extensión conocida a grupos finitos del argumento de suma prefija modular e identifica el papel de los inversos. No se afirma novedad matemática.

@@ -1,7 +1,7 @@
-# Failed and Superseded Hypotheses
+# Hipótesis fallidas y reemplazadas
 
-This directory preserves hypotheses that were rejected, unsupported, contradicted, or superseded.
+Este directorio conserva hipótesis que fueron rechazadas, no respaldadas, contradichas o reemplazadas.
 
-For every entry, record the original statement and version, reason for testing, evidence and protocol, what failed and what did not, alternative explanations, whether the failure concerns hypothesis, measurement, apparatus, or analysis, and follow-up questions.
+Para cada entrada, registrar el enunciado y la versión originales, el motivo de la prueba, la evidencia y el protocolo, qué falló y qué no, las explicaciones alternativas, si el fallo corresponde a la hipótesis, la medición, el aparato o el análisis, y las preguntas de seguimiento.
 
-Do not rewrite historical hypotheses to make them appear successful. Negative results and methodological failures are part of the research record.
+No reescribir hipótesis históricas para hacerlas parecer exitosas. Los resultados negativos y los fallos metodológicos forman parte del registro de investigación.

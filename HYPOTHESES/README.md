@@ -1,19 +1,19 @@
-# Hypothesis Register
+# Registro de hipótesis
 
-Each hypothesis receives a stable identifier and a versioned record.
+Cada hipótesis recibe un identificador estable y un registro versionado.
 
-Required fields:
-- statement;
-- motivation;
-- operational definitions;
-- domain and scope;
-- predicted observations;
-- competing explanations;
-- measurement procedure;
-- preregistered acceptance and rejection criteria;
-- current evidence;
-- status and revision history.
+Campos obligatorios:
+- enunciado;
+- motivación;
+- definiciones operativas;
+- dominio y alcance;
+- observaciones predichas;
+- explicaciones en competencia;
+- procedimiento de medición;
+- criterios preregistrados de aceptación y rechazo;
+- evidencia actual;
+- estado e historial de revisiones.
 
-Suggested statuses: PROPOSED, UNDER_TEST, SUPPORTED_WITHIN_SCOPE, INCONCLUSIVE, REJECTED, SUPERSEDED.
+Estados sugeridos: PROPUESTA, EN_PRUEBA, RESPALDADA_DENTRO_DEL_ALCANCE, INCONCLUSA, RECHAZADA, REEMPLAZADA.
 
-Do not delete rejected hypotheses. Link them to the evidence and follow-up hypotheses that resulted.
+No eliminar hipótesis rechazadas. Vincularlas con la evidencia y las hipótesis de seguimiento que hayan generado.

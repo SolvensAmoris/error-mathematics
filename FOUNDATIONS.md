@@ -1,45 +1,53 @@
-# Foundational Statement
+# Declaración fundacional
 
-## 1. Research object
-This project investigates error, failure, discrepancy, invariance, and transformation as central objects for describing systems and their interactions.
+## 1. Objeto de investigación
 
-The aim is not merely to improve the accuracy of an existing model. It is to investigate whether the structure of discrepancies can reveal relations that a model focused only on expected or functional behavior does not represent.
+Este proyecto investiga el error, el fallo, la discrepancia, la invariancia y la transformación como objetos centrales para describir sistemas y sus interacciones.
 
-## 2. Central principle
-**We do not require phenomena to resemble one another. We investigate whether their transformations can be described by common mathematical relations.**
+El objetivo no es únicamente mejorar la precisión de un modelo existente. Se investiga si la estructura de las discrepancias puede revelar relaciones que un modelo centrado solo en el comportamiento esperado o funcional no representa.
 
-A relation is common only when it can be operationally defined, measured, compared, and shown to remain robust under stated conditions. The generic observation that two systems interact is insufficient.
+## 2. Principio central
 
-## 3. Foundational hypothesis
-Error may contain structural information that is not visible when inquiry focuses exclusively on expected behavior or successful function.
+**No exigimos que los fenómenos se parezcan. Investigamos si sus transformaciones pueden describirse mediante relaciones matemáticas comunes.**
 
-This is a research hypothesis, not an established universal principle. Some discrepancies will be informative; others will arise from noise, bias, confounding, instrument limitations, data processing, or an ill-posed comparison.
+Una relación solo es común cuando puede definirse operacionalmente, medirse, compararse y demostrarse robusta bajo condiciones declaradas. La observación genérica de que dos sistemas interactúan no es suficiente.
 
-## 4. Symmetry of evaluation
-Every hypothesis must admit at least two legitimate outcomes:
-- If the proposed relation appears robustly, specify the conditions and domain in which it holds.
-- If it does not appear, revise the hypothesis or reject it.
+## 3. Hipótesis fundacional
 
-Criteria must be specified before confirmatory analysis wherever feasible. They must not be changed after observing results merely to force acceptance.
+El error puede contener información estructural que no resulta visible cuando la investigación se concentra exclusivamente en el comportamiento esperado o en el funcionamiento exitoso.
 
-## 5. Measurement and observer
-The observation process is part of the experimental arrangement. A measured result may depend on the system, interaction, observer, instrument, calibration, sampling procedure, and interpretation model. These contributions may interact and may not be separable by simple addition.
+Esta es una hipótesis de investigación, no un principio universal establecido. Algunas discrepancias serán informativas; otras surgirán del ruido, sesgo, confusión, limitaciones instrumentales, procesamiento de datos o una comparación mal planteada.
 
-## 6. Initial experimental system
-The first proposed laboratory is a water system subjected to controlled mechanical vibration. Its purpose is to characterize how a defined perturbation changes measurable organization, and what remains, disappears, or emerges after the perturbation is removed.
+## 4. Simetría de evaluación
 
-The experiment requires safe apparatus, explicit controls, calibrated measurements, repeated trials, and a protocol written before confirmatory data collection.
+Toda hipótesis debe admitir al menos dos resultados legítimos:
+- Si la relación propuesta aparece de manera robusta, especificar las condiciones y el dominio en que se cumple.
+- Si no aparece, revisar la hipótesis o rechazarla.
 
-## 7. Integrity rules
-- A hypothesis is not evidence.
-- A simulation is not a physical observation.
-- Correlation does not establish causation by itself.
-- Absence of a detected effect is not automatically proof of absence.
-- A failed experiment may reveal a procedural or measurement limitation; it does not automatically falsify the underlying phenomenon.
-- Preserve negative results, deviations, raw data, and analysis decisions.
-- Do not claim universality from one system or a small number of examples.
+Siempre que sea viable, los criterios deben especificarse antes del análisis confirmatorio. No deben cambiarse después de observar los resultados únicamente para forzar la aceptación.
 
-## 8. Purpose
-Develop and test mathematical descriptions capable of investigating what remains invariant, what diverges, what fails, and what new relations emerge during interaction and transformation.
+## 5. Medición y observador
 
-The project begins as an open research program. Its mathematical novelty and scientific value must be earned through precise definitions, discriminating predictions, and reproducible tests.
+El proceso de observación forma parte del arreglo experimental. Un resultado medido puede depender del sistema, la interacción, el observador, el instrumento, la calibración, el procedimiento de muestreo y el modelo de interpretación. Estas contribuciones pueden interactuar y no necesariamente se separan mediante una simple suma.
+
+## 6. Sistema experimental inicial
+
+El primer laboratorio propuesto es un sistema de agua sometido a vibración mecánica controlada. Su propósito es caracterizar cómo una perturbación definida cambia la organización medible y qué permanece, desaparece o emerge después de retirar la perturbación.
+
+El experimento requiere un aparato seguro, controles explícitos, mediciones calibradas, ensayos repetidos y un protocolo redactado antes de recopilar datos confirmatorios.
+
+## 7. Reglas de integridad
+
+- Una hipótesis no es evidencia.
+- Una simulación no es una observación física.
+- La correlación por sí sola no demuestra causalidad.
+- La ausencia de un efecto detectado no prueba automáticamente su ausencia.
+- Un experimento fallido puede revelar una limitación del procedimiento o de la medición; no refuta automáticamente el fenómeno subyacente.
+- Conservar los resultados negativos, las desviaciones, los datos originales y las decisiones de análisis.
+- No afirmar universalidad a partir de un sistema o de unos pocos ejemplos.
+
+## 8. Propósito
+
+Desarrollar y probar descripciones matemáticas capaces de investigar qué permanece invariante, qué diverge, qué falla y qué nuevas relaciones emergen durante la interacción y la transformación.
+
+El proyecto comienza como un programa de investigación abierto. Su novedad matemática y valor científico deben ganarse mediante definiciones precisas, predicciones discriminantes y pruebas reproducibles.

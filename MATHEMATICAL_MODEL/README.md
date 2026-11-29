@@ -1,13 +1,13 @@
-# Mathematical Model Development
+# Desarrollo del modelo matemático
 
-This directory contains formal definitions, notation, derivations, candidate operators, and model comparisons.
+Este directorio contiene definiciones formales, notación, derivaciones, operadores candidatos y comparaciones de modelos.
 
-Rules:
-- distinguish definitions, assumptions, conjectures, lemmas, and demonstrated results;
-- identify the domain and units of every variable;
-- state the transformation class for every invariance claim;
-- state uncertainty and identifiability limits;
-- compare candidate models against baselines;
-- preserve prior versions when definitions change.
+Reglas:
+- distinguir definiciones, supuestos, conjeturas, lemas y resultados demostrados;
+- identificar el dominio y las unidades de cada variable;
+- declarar la clase de transformaciones para toda afirmación de invariancia;
+- indicar la incertidumbre y los límites de identificabilidad;
+- comparar los modelos candidatos con referencias;
+- conservar versiones anteriores cuando cambien las definiciones.
 
-A compact notation is not a mathematical result by itself. Formal claims require derivation, operational interpretation, and tests where empirical content is asserted.
+Una notación compacta no es por sí sola un resultado matemático. Las afirmaciones formales requieren derivación, interpretación operativa y pruebas cuando se afirme contenido empírico.
