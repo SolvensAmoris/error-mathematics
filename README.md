@@ -47,7 +47,7 @@ Estas son definiciones de trabajo; no afirman que todo error o fallo tenga una �
 - `ERROR_THEORY.md`: taxonomía de trabajo y agenda de formalización.
 - `INVARIANCE.md`: tratamiento operativo de la invariancia.
 - `RELATIONAL_TRANSFORMATIONS.md`: descripción relacional candidata.
-- `DA_VINCI_BRIDGE_PRINCIPLE.md`: principio de ensamblaje de troncos matemáticos.
+- `DAVINCI_BRIDGE_PRINCIPLE.md`: principio de ensamblaje de troncos matemáticos.
 - `DA_VINCI_BRIDGE_METHOD.md`: método operativo y requisitos de auditoría.
 - `ANNEX-DISTINCTION-UTILITY-RULE.md`: regla transversal para evaluar la utilidad de las distinciones conceptuales.
 - `DA_VINCI_BRIDGE/`: registros de casos, demostraciones, sustituciones, contraejemplos y preguntas abiertas.
