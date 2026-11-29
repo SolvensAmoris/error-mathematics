@@ -1,86 +1,86 @@
-# MIOD-001 — Annex: Comparative Methodological Criterion from the Sparse Reward Subsystem
+# MIOD-001 — Anexo: criterio metodológico comparativo del subsistema de recompensa escasa
 
-**Type:** criterio metodológico comparativo
-**Status:** HYPOTHESIS / PENDING
-**Date:** 2026-11-25 (America/Tijuana)
-**Parent protocol:** `EXPERIMENTS/MIOD-001-WATER/protocol.md` v0.1 — protocol unchanged by this annex.
-**Parent protocol SHA (file):** `fd5b203545a87af4f546cd946951df2a5ccfd3ba`
-**Parent HEAD at annex creation:** `4f69be0b484cc99d313557c251683b0a5f48f624`
-**Recorded by:** Luis Burciaga, via Zorra
+**Tipo:** criterio metodológico comparativo  
+**Estado:** HIPÓTESIS / PENDIENTE  
+**Fecha:** 2026-11-25 (America/Tijuana)  
+**Protocolo principal:** `EXPERIMENTS/MIOD-001-WATER/protocol.md` v0.1; este anexo no modifica el protocolo.  
+**SHA del archivo del protocolo principal:** `fd5b203545a87af4f546cd946951df2a5ccfd3ba`  
+**HEAD principal al crear el anexo:** `4f69be0b484cc99d313557c251683b0a5f48f624`  
+**Registrado por:** Luis Burciaga, mediante Zorra
 
-## External reference (only)
+## Referencia externa (únicamente)
 
-Xu, Guowei; Yuksekgonul, Mert; Zou, James. *Sparse Reward Subsystem in Large Language Models*. arXiv:2602.00986. v1 submitted 1 Feb 2026; v3 revised 4 Nov 2026; NeurIPS 2026.
-https://arxiv.org/abs/2602.00986
-Code: https://github.com/zou-group/reward_subsystem
+Xu, Guowei; Yuksekgonul, Mert; Zou, James. *Sparse Reward Subsystem in Large Language Models*. arXiv:2602.00986. v1 enviada el 1 de febrero de 2026; v3 revisada el 4 de noviembre de 2026; NeurIPS 2026.  
+https://arxiv.org/abs/2602.00986  
+Código: https://github.com/zou-group/reward_subsystem
 
-This annex cites the paper as an experimental strategy. It does not import its results as MIOD evidence.
+Este anexo cita el artículo como estrategia experimental. No incorpora sus resultados como evidencia de MIOD.
 
-## Rule
+## Regla
 
 ```
-STATISTICAL_SELECTION ≠ FUNCTIONAL_SELECTION
+SELECCIÓN_ESTADÍSTICA ≠ SELECCIÓN_FUNCIONAL
 ```
 
-Do not confuse statistical selection with functional selection.
+No confundir la selección estadística con la selección funcional.
 
-## What the paper does (external evidence only)
+## Qué hace el artículo (solo evidencia externa)
 
-1. **Probe:** identifies predictive dimensions in hidden states.
-2. **Pruning:** identifies a compact subset — less than 1% of neurons suffice to preserve value prediction (AUC).
-3. **Ablation:** tests functional dependence — zeroing the top 1% of value neurons in a single layer drops MATH500 accuracy far more than zeroing 1% at random.
-4. **Error signal:** dopamine neurons encode step-level TD / reward-prediction error, allowing study of posterior changes.
+1. **Sondeo:** identifica dimensiones predictivas en estados ocultos.
+2. **Poda:** identifica un subconjunto compacto; menos del 1 % de las neuronas basta para preservar la predicción de valor (AUC).
+3. **Ablación:** prueba dependencia funcional; poner a cero el 1 % superior de neuronas de valor en una sola capa reduce la precisión en MATH500 mucho más que poner a cero un 1 % aleatorio.
+4. **Señal de error:** las neuronas de dopamina codifican error TD / de predicción de recompensa por paso, lo que permite estudiar cambios posteriores.
 
-What the paper does **not** demonstrate: that an LLM is conscious of its errors. The authors state the value/dopamine terms are analogies in computational role — residual-stream coordinates selected through supervised probing — not biologically characterized cell types, and that intervention experiments are preliminary, with confounds (e.g. probe stability, large activation magnitudes) remaining.
+Lo que el artículo **no** demuestra: que un LLM sea consciente de sus errores. Los autores señalan que los términos valor/dopamina son analogías de función computacional, coordenadas del flujo residual seleccionadas mediante sondeo supervisado, no tipos celulares caracterizados biológicamente. También indican que los experimentos de intervención son preliminares y que persisten factores de confusión (por ejemplo, estabilidad del sondeo y magnitudes grandes de activación).
 
-## Comparative hypothesis (MIOD-001)
+## Hipótesis comparativa (MIOD-001)
 
-This is a comparative hypothesis, **not** a MIOD result. No physical data have been collected or analyzed under protocol v0.1 at the date of this annex.
+Esta es una hipótesis comparativa, **no** un resultado de MIOD. A la fecha de este anexo no se han recopilado ni analizado datos físicos bajo el protocolo v0.1.
 
-Investigate whether MIOD-001 and the paper describe two aspects of a more general phenomenon: selection of information and functional transformation produced by error. Do not assert that MIOD and the paper say the same thing.
+Investigar si MIOD-001 y el artículo describen dos aspectos de un fenómeno más general: selección de información y transformación funcional producida por el error. No afirmar que MIOD y el artículo dicen lo mismo.
 
-Three levels to keep distinct in MIOD-001:
+Mantener separados tres niveles en MIOD-001:
 
-- **Available information:** present / decodable in the system.
-- **Selected information:** retained under a defined selection criterion.
-- **Behaviour-modifying information:** a change that alters subsequent organization or behaviour of the system.
+- **Información disponible:** presente / decodificable en el sistema.
+- **Información seleccionada:** retenida bajo un criterio de selección definido.
+- **Información que modifica la conducta:** cambio que altera la organización o conducta posterior del sistema.
 
-## Two independent questions
+## Dos preguntas independientes
 
-**Q1 — Selection:** What component is necessary to produce or maintain the reorganization?
+**P1 — Selección:** ¿Qué componente es necesario para producir o mantener la reorganización?
 
-**Q2 — Discrepancy:** Does the difference between the expected state and the observed state predict a posterior transformation?
+**P2 — Discrepancia:** ¿La diferencia entre el estado esperado y el observado predice una transformación posterior?
 
-## Additional question (MIOD-specific)
+## Pregunta adicional (específica de MIOD)
 
-**Q3 — Fate of a modification:** What determines whether a modification of the system is conserved, discarded, or incorporated into a new organization?
+**P3 — Destino de una modificación:** ¿Qué determina si una modificación del sistema se conserva, se descarta o se incorpora a una nueva organización?
 
-Q3 is not answered by the paper. It requires longitudinal follow-up: observation after perturbation removal, recovery period, and repeat trials (protocol §4, §5, §7), distinguishing discard, conservation, and incorporation as separate outcomes.
+El artículo no responde P3. Requiere seguimiento longitudinal: observación después de retirar la perturbación, periodo de recuperación y ensayos repetidos (protocolo §4, §5 y §7), distinguiendo descarte, conservación e incorporación como resultados separados.
 
-## Controls required before claiming necessity
+## Controles necesarios antes de afirmar necesidad
 
-Before a suppression result can be read as necessity, all of the following are required:
+Antes de interpretar un resultado de supresión como necesidad, se requieren todos los siguientes:
 
-1. **Equivalent random ablation/suppression:** a suppression of the same magnitude, applied to randomly chosen components, does not produce the same loss.
-2. **Non-predictive component control:** suppressing a component that is not predictive / not selected does not produce the same loss.
-3. **Reversibility:** the effect reverses (or is shown not to reverse, with that outcome recorded) when the suppression is removed, where reversibility is applicable to the intervention used.
-4. **Baseline functions intact:** functions basal to the system are checked and remain intact under the intervention.
+1. **Ablación/supresión aleatoria equivalente:** una supresión de la misma magnitud, aplicada a componentes elegidos al azar, no produce la misma pérdida.
+2. **Control de componentes no predictivos:** suprimir un componente no predictivo / no seleccionado no produce la misma pérdida.
+3. **Reversibilidad:** el efecto se revierte (o se demuestra que no se revierte, registrando ese resultado) al retirar la supresión, cuando la reversibilidad sea aplicable a la intervención.
+4. **Funciones basales intactas:** comprobar que las funciones basales del sistema permanecen intactas durante la intervención.
 
-## Explicit warning
+## Advertencia explícita
 
 > La pérdida de una función tras una supresión no demuestra necesidad específica si la intervención también deteriora las funciones basales del sistema.
 
-Loss after suppression is not, by itself, evidence of specific necessity.
+La pérdida tras una supresión no constituye, por sí sola, evidencia de necesidad específica.
 
-## Separation of evidence
+## Separación de evidencia
 
-- Evidence from Xu et al. is external evidence about LLMs.
-- Evidence from MIOD-001 is experimental evidence about water under controlled vibration.
-- Do not mix the two. No claim in this annex counts as MIOD experimental evidence.
-- Do not adapt the experiment to the result expected to be found.
+- La evidencia de Xu et al. es evidencia externa sobre LLM.
+- La evidencia de MIOD-001 es evidencia experimental sobre agua bajo vibración controlada.
+- No mezclar ambas. Ninguna afirmación de este anexo cuenta como evidencia experimental de MIOD.
+- No adaptar el experimento al resultado que se espera encontrar.
 
-## Order of work
+## Orden de trabajo
 
-1. Close the operational definitions of MIOD-001 first (protocol §3 variables, §5 observables, §7 analysis plan, including primary outcome, exclusion criteria, and acceptance / limitation / rejection criteria).
-2. Then execute experiments.
-3. Record this annex's hypothesis as HYPOTHESIS / PENDING until tested under those closed definitions.
+1. Cerrar primero las definiciones operativas de MIOD-001 (variables del protocolo §3, observables §5 y plan de análisis §7, incluidos resultado primario, criterios de exclusión y criterios de aceptación / limitación / rechazo).
+2. Después ejecutar los experimentos.
+3. Mantener la hipótesis de este anexo como HIPÓTESIS / PENDIENTE hasta probarla bajo esas definiciones cerradas.
