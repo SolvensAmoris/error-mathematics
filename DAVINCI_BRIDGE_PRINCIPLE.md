@@ -1,76 +1,74 @@
-# Da Vinci Bridge Principle: Mathematical Trunk Assembly
+# Principio Da Vinci Bridge: ensamblaje de troncos matemáticos
 
-**Status:** Adopted research method; operational details remain under test.  
-**Scope:** Mathematical proof construction from independently established results.
+**Estado:** método de investigación adoptado; los detalles operativos siguen en evaluación.  
+**Alcance:** construcción de demostraciones matemáticas a partir de resultados establecidos de manera independiente.
 
-## 1. Principle
+## 1. Principio
 
-A mathematical trunk is a result that already stands on its own: a theorem, lemma, identity, principle, or property with a valid proof and explicit conditions. It is not an unfinished task, software module, contract, or dependency placeholder.
+Un tronco matemático es un resultado que ya se sostiene por sí mismo: un teorema, lema, identidad, principio o propiedad con demostración válida y condiciones explícitas. No es una tarea inconclusa, módulo de software, contrato ni marcador de dependencia.
 
-The Da Vinci Bridge investigates whether independently justified trunks can be assembled, under compatible conditions, into a conclusion that none of them supplies alone.
+Da Vinci Bridge investiga si troncos justificados de manera independiente pueden ensamblarse, bajo condiciones compatibles, para obtener una conclusión que ninguno proporciona por sí solo.
 
-**The discovery is in the assembly, not necessarily in inventing the trunks.**
+**El descubrimiento está en el ensamblaje, no necesariamente en inventar los troncos.**
 
-## 2. Schematic form
+## 2. Forma esquemática
 
-\[
-(P_1\land P_2\land\cdots\land P_r)\land C\Longrightarrow H,
-\]
+`(P_1 ∧ P_2 ∧ ⋯ ∧ P_r) ∧ C ⇒ H`
 
-where each \(P_i\) is an independently established result, \(C\) contains the compatibility conditions and target-specific construction, and \(H\) is the conclusion. This is a schema only; every actual proof must state its quantifiers, domains, hypotheses, definitions, and inference steps.
+donde cada P_i es un resultado establecido de manera independiente, C contiene las condiciones de compatibilidad y la construcción específica del objetivo, y H es la conclusión. Esto es solo un esquema; toda demostración real debe declarar cuantificadores, dominios, hipótesis, definiciones y pasos de inferencia.
 
-## 3. Independence
+## 3. Independencia
 
-Each trunk must have a proof that does not assume the target \(H\), an equivalent unproved reformulation of \(H\), or a result whose justification depends on \(H\).
+Cada tronco debe tener una demostración que no suponga H, una reformulación equivalente no demostrada de H ni un resultado cuya justificación dependa de H.
 
-Trunks may have their own prerequisites. Those prerequisites and the conditions under which each trunk applies must be documented. Independence from the target is not the same as having no mathematical relationships with other results.
+Los troncos pueden tener prerrequisitos propios. Estos prerrequisitos y las condiciones de aplicación de cada tronco deben documentarse. La independencia respecto del objetivo no significa ausencia de relaciones matemáticas con otros resultados.
 
-## 4. Keep the roles distinct
+## 4. Mantener separados los papeles
 
-- **Trunk:** an independently justified mathematical result.
-- **Construction:** an object introduced for the target argument.
-- **Connector:** an identity or valid inference that transfers information between representations.
-- **Compatibility condition:** a condition needed to apply a trunk.
-- **Assembly:** the arrangement of trunks, constructions, and connectors.
-- **Target:** the conclusion derived by the complete argument.
+- **Tronco:** resultado matemático justificado de manera independiente.
+- **Construcción:** objeto introducido para el argumento objetivo.
+- **Conector:** identidad o inferencia válida que transfiere información entre representaciones.
+- **Condición de compatibilidad:** condición necesaria para aplicar un tronco.
+- **Ensamblaje:** disposición de troncos, construcciones y conectores.
+- **Objetivo:** conclusión derivada del argumento completo.
 
-Do not promote a target-specific construction to a proven trunk merely because it is useful.
+No convertir una construcción específica del objetivo en un tronco demostrado solo porque resulte útil.
 
-## 5. Required audits
+## 5. Auditorías requeridas
 
-For every case:
-1. State the target precisely.
-2. Record each trunk's exact statement, domain, hypotheses, proof, source, and limitations.
-3. Verify compatibility before applying it.
-4. expose every connector and construction.
-5. Check for circularity.
-6. Remove each trunk in turn and identify which inference fails.
-7. Search for substitutions and decide whether they change the mechanism or merely rephrase it.
-8. Record counterexamples, failed attempts, and unresolved questions.
+Para cada caso:
+1. Enunciar el objetivo con precisión.
+2. Registrar el enunciado exacto, dominio, hipótesis, demostración, fuente y limitaciones de cada tronco.
+3. Verificar la compatibilidad antes de aplicarlo.
+4. Exponer cada conector y construcción.
+5. Comprobar la ausencia de circularidad.
+6. Retirar cada tronco por turno e identificar qué inferencia falla.
+7. Buscar sustituciones y decidir si cambian el mecanismo o solo lo reformulan.
+8. Registrar contraejemplos, intentos fallidos y preguntas pendientes.
 
-Removal analysis is relative to the chosen proof architecture. It does not establish absolute logical necessity or minimality.
+El análisis de eliminación es relativo a la arquitectura de demostración elegida. No establece necesidad lógica absoluta ni minimalidad.
 
-## 6. Outcome labels
+## 6. Etiquetas de resultado
 
-- **RECONSTRUCTION:** a known result and proof are reorganized into explicit trunks.
-- **NEW_ASSEMBLY:** established trunks are connected through a distinct arrangement or representation.
-- **NEW_DERIVATION:** a valid derivation differs from the selected reference proof; novelty still requires literature review.
-- **NEW_RESULT_CANDIDATE:** the target itself may be new; this requires literature review and independent expert scrutiny.
-- **FAILED_ASSEMBLY:** compatibility or inference fails.
-- **INCONCLUSIVE:** evidence does not settle the classification.
+- **RECONSTRUCCIÓN:** un resultado y una demostración conocidos se reorganizan en troncos explícitos.
+- **ENSAMBLAJE_NUEVO:** troncos establecidos se conectan mediante una disposición o representación distinta.
+- **DERIVACIÓN_NUEVA:** una derivación válida difiere de la demostración de referencia seleccionada; la novedad aún requiere revisión bibliográfica.
+- **CANDIDATO_A_RESULTADO_NUEVO:** el objetivo podría ser nuevo; requiere revisión bibliográfica y escrutinio experto independiente.
+- **ENSAMBLAJE_FALLIDO:** falla la compatibilidad o la inferencia.
+- **INCONCLUSO:** la evidencia no permite resolver la clasificación.
 
-An unfamiliar arrangement is not proof of mathematical novelty.
+Una disposición desconocida no demuestra novedad matemática.
 
-## 7. Historical image
+## 7. Referencia histórica
 
-The visual reference is Leonardo da Vinci's reciprocal interlocking-post bridge represented in his late-fifteenth-century notebooks. It is not his separate 1502 proposal for a large single-arch bridge across the Golden Horn.
+La referencia visual es el puente de postes entrelazados de Leonardo da Vinci, representado en sus cuadernos de finales del siglo XV. No es su propuesta separada de 1502 para un gran puente de un solo arco sobre el Cuerno de Oro.
 
-The bridge is an analogy for how independently sound elements may support a larger structure. It does not imply that logical proof operates through physical compression or friction.
+El puente es una analogía de cómo elementos sólidos por separado pueden sostener una estructura mayor. No implica que la demostración lógica opere mediante compresión física o fricción.
 
-## 8. Guiding statement
+## 8. Enunciado rector
 
-A trunk is not a task pending. It is a truth already supported by its own proof. The research lies in discovering whether independently established results can be assembled into a valid new consequence.
+Un tronco no es una tarea pendiente. Es una verdad respaldada por su propia demostración. La investigación consiste en descubrir si resultados establecidos de manera independiente pueden ensamblarse en una consecuencia válida nueva.
 
-**No monoliths: mathematical results with their own proofs, assembled through explicit reasoning.**
+**Sin monolitos: resultados matemáticos con demostraciones propias, ensamblados mediante razonamiento explícito.**
 
-See [Da Vinci Bridge: Mathematical Trunk Assembly](DA_VINCI_BRIDGE_METHOD.md) and the case records in [DA_VINCI_BRIDGE/](DA_VINCI_BRIDGE/).
+Véase [Da Vinci Bridge: ensamblaje de troncos matemáticos](DA_VINCI_BRIDGE_METHOD.md) y los registros de casos en [DA_VINCI_BRIDGE/](DA_VINCI_BRIDGE/).
