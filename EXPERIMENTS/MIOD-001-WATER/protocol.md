@@ -1,52 +1,52 @@
-# MIOD-001 — Water Under Controlled Vibration
+# MIOD-001 — Agua bajo vibración controlada
 
-**Status:** protocol design draft; not a completed experiment.  
-**Version:** 0.1
+**Estado:** borrador de diseño del protocolo; no es un experimento completado.  
+**Versión:** 0.1
 
-## 1. Research question
-How does a controlled mechanical perturbation change measurable organization in a bounded water system, and which measured relations persist, disappear, or emerge after the perturbation is removed?
+## 1. Pregunta de investigación
+¿Cómo cambia una perturbación mecánica controlada la organización medible de un sistema de agua delimitado, y qué relaciones medidas persisten, desaparecen o emergen después de retirar la perturbación?
 
-## 2. Safety and scope
-Use a small, stable container and low-energy vibration apparatus designed for tabletop experiments. Keep electrical equipment isolated from water. Do not use improvised mains-powered equipment near water. Avoid glass containers under mechanical stress. Secure the apparatus against slipping or tipping. Stop if the container, transducer, or support becomes unstable.
+## 2. Seguridad y alcance
+Usar un recipiente pequeño y estable, y un aparato de vibración de baja energía diseñado para experimentos de mesa. Mantener el equipo eléctrico aislado del agua. No utilizar equipos improvisados conectados a la red eléctrica cerca del agua. Evitar recipientes de vidrio sometidos a tensión mecánica. Asegurar el aparato para que no se deslice ni vuelque. Detener el ensayo si el recipiente, transductor o soporte se vuelve inestable.
 
-This protocol is a design outline, not a substitute for equipment instructions or a risk assessment.
+Este protocolo es un esquema de diseño, no sustituye las instrucciones del equipo ni una evaluación de riesgos.
 
-## 3. Variables to define before data collection
-Container geometry and material; water volume and temperature; vibration source and mechanical coupling; measured frequency and amplitude at the container or water interface; sensor and camera positions; environmental vibration and airflow; sampling rate, exposure, lighting, and image-processing settings; trial duration and recovery period.
+## 3. Variables que deben definirse antes de recopilar datos
+Geometría y material del recipiente; volumen y temperatura del agua; fuente de vibración y acoplamiento mecánico; frecuencia y amplitud medidas en el recipiente o la interfaz del agua; posiciones de sensores y cámara; vibración ambiental y flujo de aire; frecuencia de muestreo, exposición, iluminación y ajustes de procesamiento de imagen; duración del ensayo y periodo de recuperación.
 
-Do not use a loudspeaker volume setting as a proxy for mechanical vibration delivered to the container. Measure the relevant input at or near the system.
+No usar el ajuste de volumen de un altavoz como sustituto de la vibración mecánica transmitida al recipiente. Medir la entrada pertinente en el sistema o cerca de él.
 
-## 4. Conditions
-At minimum, design:
-1. baseline with no applied vibration;
-2. sham condition with apparatus present but no applied vibration;
-3. controlled vibration at specified settings;
-4. perturbation removal and recovery observation.
+## 4. Condiciones
+Como mínimo, diseñar:
+1. línea base sin vibración aplicada;
+2. condición simulada con el aparato presente, pero sin vibración aplicada;
+3. vibración controlada con ajustes especificados;
+4. retirada de la perturbación y observación de recuperación.
 
-Randomize trial order where feasible. Repeat conditions. Use a fixed protocol and preserve all trials, including failed or unusable runs with reasons.
+Aleatorizar el orden de los ensayos cuando sea viable. Repetir las condiciones. Utilizar un protocolo fijo y conservar todos los ensayos, incluidos los fallidos o inutilizables, con sus motivos.
 
-## 5. Candidate observables
-Choose a small set before confirmatory collection:
-- surface displacement over time;
-- dominant oscillation frequencies;
-- spatial correlation or coherence across selected surface regions;
-- persistence and recovery time after perturbation removal;
-- repeatability of measured patterns across trials.
+## 5. Observables candidatos
+Elegir un conjunto pequeño antes de la recopilación confirmatoria:
+- desplazamiento de la superficie a lo largo del tiempo;
+- frecuencias de oscilación dominantes;
+- correlación espacial o coherencia entre regiones seleccionadas de la superficie;
+- persistencia y tiempo de recuperación tras retirar la perturbación;
+- repetibilidad de patrones medidos entre ensayos.
 
-A visual pattern alone is insufficient. Specify image calibration, segmentation, and analysis before interpreting results.
+Un patrón visual por sí solo no es suficiente. Especificar la calibración de imagen, segmentación y análisis antes de interpretar los resultados.
 
-## 6. Controls and confounders
-Consider ambient vibration, table resonance, container resonance, transducer heating, water temperature, evaporation, air movement, camera motion, lighting variation, and changes in coupling.
+## 6. Controles y factores de confusión
+Considerar vibración ambiental, resonancia de la mesa, resonancia del recipiente, calentamiento del transductor, temperatura del agua, evaporación, movimiento del aire, movimiento de la cámara, variación de iluminación y cambios en el acoplamiento.
 
-## 7. Analysis plan
-Separate exploratory from confirmatory analysis. Define the primary outcome, exclusion criteria, uncertainty estimation, baseline comparison, competing models, and acceptance, limitation, and rejection criteria.
+## 7. Plan de análisis
+Separar el análisis exploratorio del confirmatorio. Definir el resultado principal, criterios de exclusión, estimación de incertidumbre, comparación con la línea base, modelos en competencia y criterios de aceptación, limitación y rechazo.
 
-Do not select a preferred frequency or metric after inspecting results and then report it as a preregistered prediction.
+No seleccionar una frecuencia o métrica preferida después de inspeccionar los resultados y reportarla luego como predicción preregistrada.
 
-## 8. Data and provenance
-For each run, record a unique trial ID, date/time, operator, apparatus identifiers, calibration, condition, input measurements, environmental conditions, raw-file hashes, deviations, and analysis version.
+## 8. Datos y procedencia
+Para cada ejecución, registrar un identificador único de ensayo, fecha/hora, operador, identificadores del aparato, calibración, condición, mediciones de entrada, condiciones ambientales, hashes de archivos originales, desviaciones y versión del análisis.
 
-Keep raw recordings immutable. Store derived data and code separately.
+Mantener inmutables las grabaciones originales. Almacenar por separado los datos derivados y el código.
 
-## 9. Current status
-No physical data have been collected or analyzed under this protocol. Variables and acceptance criteria remain to be finalized before confirmatory trials.
+## 9. Estado actual
+No se han recopilado ni analizado datos físicos bajo este protocolo. Las variables y los criterios de aceptación deben finalizarse antes de los ensayos confirmatorios.
