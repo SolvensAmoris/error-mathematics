@@ -1,34 +1,40 @@
-# Relational Transformations
+# Transformaciones relacionales
 
-**Status:** provisional notation and research program.
+**Estado:** notación provisional y programa de investigación.
 
-## 1. Motivation
-The project investigates whether a useful mathematical description can begin with changes in relations among systems rather than assuming that each system must first be represented by a fixed object or shape.
+## 1. Motivación
 
-This is not a rejection of existing mathematics. Existing tools may be used as instruments, baselines, and controls. The question is whether a new formal structure is needed to represent aspects they do not capture adequately.
+El proyecto investiga si una descripción matemática útil puede comenzar con cambios en las relaciones entre sistemas, en lugar de asumir que cada sistema debe representarse primero como un objeto o una forma fija.
 
-## 2. Minimal interaction description
-(A_state, B_state, coupling, conditions) -> observed relational transformation
+Esto no es un rechazo de la matemática existente. Las herramientas actuales pueden utilizarse como instrumentos, referencias y controles. La pregunta es si se necesita una estructura formal nueva para representar aspectos que las herramientas disponibles no capturan adecuadamente.
 
-A_state is the characterized state of the perturbing or interacting system. B_state is the characterized state of the receiving or coupled system. Coupling describes operationally how systems influence one another. Conditions include relevant environmental and measurement conditions. The relational transformation is a measured change in specified relations.
+## 2. Descripción mínima de interacción
 
-The labels A and B do not imply that all interactions are one-way. Reciprocal coupling may require a different representation.
+`(A_state, B_state, coupling, conditions) -> observed relational transformation`
 
-## 3. Candidate operator
-T(A, B, C) -> Delta_R
+A_state es el estado caracterizado del sistema perturbador o interactuante. B_state es el estado caracterizado del sistema receptor o acoplado. coupling describe operacionalmente cómo se influyen los sistemas. conditions incluye condiciones ambientales y de medición pertinentes. La transformación relacional es un cambio medido en relaciones declaradas.
 
-T is a placeholder for a transformation rule; Delta_R denotes a measured change in a declared relational description. Neither is yet a defined mathematical operator.
+Las etiquetas A y B no implican que todas las interacciones sean unidireccionales. El acoplamiento recíproco puede requerir otra representación.
 
-## 4. Required formal work
-- Define what counts as a system and its boundary.
-- Define state descriptors without assuming they are complete.
-- Define coupling in domain-specific operational terms.
-- Specify how relations are represented and compared.
-- Distinguish direct effects, indirect effects, and measurement effects.
-- Determine whether a common operator can be mapped across domains without losing discriminating power.
+## 3. Operador candidato
 
-## 5. Candidate questions
-Which relations persist under perturbation? Which break, and under what conditions? Which emerge only after interaction? Does the receiving system return to its initial organization after perturbation removal? Can different systems share a transformation rule despite different physical observables?
+`T(A, B, C) -> Delta_R`
 
-## 6. Caution
-“Interaction changes systems” is too general to function as a scientific law. The research must identify a nontrivial, measurable relation that makes predictions and can fail.
+T es un marcador provisional de una regla de transformación; Delta_R denota un cambio medido en una descripción relacional declarada. Ninguno constituye todavía un operador matemático definido.
+
+## 4. Trabajo formal requerido
+
+- Definir qué cuenta como sistema y como límite del sistema.
+- Definir descriptores de estado sin asumir que son completos.
+- Definir el acoplamiento en términos operativos propios de cada dominio.
+- Especificar cómo se representan y comparan las relaciones.
+- Distinguir efectos directos, indirectos y de medición.
+- Determinar si un operador común puede mapearse entre dominios sin perder capacidad discriminante.
+
+## 5. Preguntas candidatas
+
+¿Qué relaciones persisten bajo una perturbación? ¿Cuáles se rompen y bajo qué condiciones? ¿Cuáles emergen solo después de la interacción? ¿El sistema receptor vuelve a su organización inicial al retirar la perturbación? ¿Pueden sistemas distintos compartir una regla de transformación pese a tener observables físicos diferentes?
+
+## 6. Precaución
+
+«La interacción cambia los sistemas» es demasiado general para funcionar como ley científica. La investigación debe identificar una relación no trivial y medible que produzca predicciones y pueda fallar.
