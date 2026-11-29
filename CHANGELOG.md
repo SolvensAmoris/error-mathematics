@@ -1,42 +1,41 @@
-# Changelog
+# Registro de cambios
 
-## 2026-11-25 — MIOD-001 synthetic indicator pilot
-- Added `EXPERIMENTS/MIOD-001-WATER/SYNTHETIC/` with a reproducible NumPy implementation of Pearson correlation and biased sample distance correlation, synthetic generators C0-C6, same-DGP null calibration, held-out evaluation, confusion metrics, and unit tests.
-- Corrected C6 to compare two distinct even nonlinear mechanisms, X² and X⁴, whose population Pearson correlations with symmetric X are zero; dCor is evaluated rather than assumed to distinguish them.
-- Calibrated thresholds from independent same-generating-process sample pairs and reserved separate seed streams for evaluation.
-- Completed pilot: n=250, 200 calibration and 200 evaluation replicates per condition, seed 20261125; 7 unit tests passed. Cnull FPR=4%; C6 detection: Pearson 4%, dCor 31%.
-- Recorded pilot metrics and interpretation limits in SYNTHETIC/pilot_summary.json. The larger n=500/1,000-replicate run exceeded the available execution window and was not included.
-- Synthetic indicator evaluation only. No validation of water physics; MIOD-001 physical protocol v0.1 remains unchanged.
+## 2026-11-25 — Piloto de indicadores sintéticos MIOD-001
+- Se añadió `EXPERIMENTS/MIOD-001-WATER/SYNTHETIC/` con una implementación reproducible en NumPy de correlación de Pearson y distancia-correlación muestral sesgada, generadores sintéticos C0-C6, calibración nula con el mismo proceso generador de datos (DGP), evaluación con datos reservados, métricas de confusión y pruebas unitarias.
+- Se corrigió C6 para comparar dos mecanismos no lineales pares distintos, X² y X⁴, cuyas correlaciones de Pearson poblacionales con X simétrica son cero; la dCor se evalúa, no se presupone que los distinga.
+- Se calibraron umbrales con pares de muestras independientes del mismo proceso generador y se reservaron flujos de semillas separados para la evaluación.
+- Piloto completado: n=250, 200 réplicas de calibración y 200 de evaluación por condición, semilla 20261125; 7 pruebas unitarias aprobadas. FPR de Cnull=4%; detección de C6: Pearson 4%, dCor 31%.
+- Se registraron métricas e interpretación en `SYNTHETIC/pilot_summary.json`. La ejecución más grande (n=500 y 1,000 réplicas) excedió la ventana de ejecución disponible y no se incluyó.
+- Evaluación únicamente de indicadores sintéticos. No valida la física del agua; el protocolo físico MIOD-001 v0.1 permanece sin cambios.
 
-## 2026-11-25 — MIOD-001 measurement uncertainty
-- Added `EXPERIMENTS/MIOD-001-WATER/MEASUREMENT_UNCERTAINTY.md`, a draft method note for evaluating and reporting uncertainty by directly measured channel.
-- Distinguished Type A and Type B evaluation methods; clarified individual-reading dispersion versus uncertainty of a mean.
-- Added cautions for autocorrelation in time-series data, conditional resolution/specification models, calibration contributions, covariance, and uncertainty propagation.
-- Left all numerical uncertainty budgets pending identification of the apparatus, sensors, acquisition settings, and calibration evidence.
-- Marked the note DRAFT / NOT PREREGISTERED. The MIOD-001 v0.1 parent protocol remains unchanged.
+## 2026-11-25 — Incertidumbre de medición MIOD-001
+- Se añadió `EXPERIMENTS/MIOD-001-WATER/MEASUREMENT_UNCERTAINTY.md`, una nota metodológica preliminar para evaluar e informar incertidumbre por canal medido directamente.
+- Se distinguieron los métodos de evaluación Tipo A y Tipo B; se aclaró la dispersión de lecturas individuales frente a la incertidumbre de una media.
+- Se añadieron precauciones sobre autocorrelación en series temporales, modelos condicionales de resolución/especificación, contribuciones de calibración, covarianza y propagación de incertidumbre.
+- Los presupuestos numéricos de incertidumbre quedan pendientes de identificar el aparato, sensores, ajustes de adquisición y evidencia de calibración.
+- La nota se marcó BORRADOR / NO PREREGISTRADA. El protocolo principal MIOD-001 v0.1 permanece sin cambios.
 
-## 2026-11-23 — Da Vinci Bridge research track
-- Added DB-004, the finite-group prefix-return theorem: a sequence of |G| elements in a finite group G contains a nonempty consecutive block whose ordered product is the identity.
-- Verified the argument for non-abelian groups; the proof uses prefix products, finite counting, associativity, and inverses, but not commutativity.
-- Connected DB-004 to DB-002 by identifying the cyclic group Z/nZ as the additive special case.
-- Added a finite-monoid counterexample showing that prefix-product repetition alone is insufficient without inverses.
-- Recorded sharpness of the uniform length bound using a generator repeated m-1 times in C_m.
-- Located a direct published antecedent in Alford, Granville, and Pomerance, Section 2; classified DB-004 as structural generalization/reconstruction, not a new theorem.
-- No independent replacement for finite counting and no mathematical novelty are claimed.
+## 2026-11-23 — Línea de investigación Da Vinci Bridge
+- Se añadió DB-004, el teorema de retorno de prefijos en grupos finitos: una secuencia de |G| elementos de un grupo finito G contiene un bloque consecutivo no vacío cuyo producto ordenado es la identidad.
+- Se verificó el argumento para grupos no abelianos; la demostración usa productos de prefijos, conteo finito, asociatividad e inversos, pero no conmutatividad.
+- Se conectó DB-004 con DB-002 al identificar el grupo cíclico Z/nZ como caso aditivo particular.
+- Se añadió un contraejemplo en un monoide finito que muestra que la repetición de productos de prefijos no basta sin inversos.
+- Se registró la precisión de la cota uniforme de longitud mediante un generador repetido m−1 veces en C_m.
+- Se localizó un antecedente publicado directo en Alford, Granville y Pomerance, sección 2; DB-004 se clasificó como generalización estructural/reconstrucción, no como teorema nuevo.
+- No se afirma novedad matemática ni un reemplazo independiente del conteo finito.
 
-## 2026-11-23 — Da Vinci Bridge research track (initial pilots)
-- Added the mathematical trunk-assembly method and corrected the Da Vinci Bridge principle to reflect the intended research concept: independently proven results assembled under explicit compatibility conditions.
-- Recorded DB-001, a structured reconstruction of Euclid's proof of infinitely many primes, including trunk roles and removal audit. No novelty is claimed.
-- Recorded DB-002, the modular consecutive-segment theorem, both prefix-sum proof variants, and audits of counting, group language, difference cocycles, induction, reflection, and substitution candidates.
-- Opened DB-003 on palindromic segment symmetry. Proved the interval-reflection lemma and orbit consequence; refuted the conjecture that a centered divisible segment must always exist using the counterexample (1,2,1) modulo 3.
-- Distinguished established results, constructions, connectors, derived consequences, counterexamples, and open research questions.
-- No new theorem or independent replacement for finite counting is claimed.
+## 2026-11-23 — Línea de investigación Da Vinci Bridge (pilotos iniciales)
+- Se añadió el método de ensamblaje de troncos matemáticos y se corrigió el principio Da Vinci Bridge para reflejar el concepto de investigación previsto: resultados demostrados de manera independiente, ensamblados bajo condiciones explícitas de compatibilidad.
+- Se registró DB-001, una reconstrucción estructurada de la demostración de Euclides de la infinitud de los primos, incluidos los papeles de los troncos y la auditoría de eliminación. No se afirma novedad.
+- Se registró DB-002, el teorema de segmentos consecutivos modulares, ambas variantes de demostración mediante sumas prefijas y auditorías de conteo, lenguaje de grupos, cociclos de diferencias, inducción, reflexión y candidatos de sustitución.
+- Se abrió DB-003 sobre simetría de segmentos palindrómicos. Se demostró el lema de reflexión de intervalos y una consecuencia sobre órbitas; se refutó la conjetura de que siempre existe un segmento centrado divisible mediante el contraejemplo (1,2,1) módulo 3.
+- Se distinguieron resultados establecidos, construcciones, conectores, consecuencias derivadas, contraejemplos y preguntas abiertas.
+- No se afirma un teorema nuevo ni un reemplazo independiente del conteo finito.
 
-## 2026-11-23 — Initial foundation
-- Established the repository as a research program centered on error, invariance, failure, observation, and relational transformation.
-- Added foundational statement and research principles.
-- Added provisional error, invariance, and relational-transformation notes.
-- Registered three proposed hypotheses: structured error, cross-system relational invariance, and observer dependence.
-- Added the MIOD-001 water-vibration protocol design draft.
-- Explicitly marked mathematical structures and hypotheses as provisional; no confirmatory evidence is claimed.
-
+## 2026-11-23 — Fundamentos iniciales
+- Se estableció el repositorio como programa de investigación centrado en el error, la invariancia, el fallo, la observación y la transformación relacional.
+- Se añadieron la declaración fundacional y los principios de investigación.
+- Se añadieron notas provisionales sobre error, invariancia y transformación relacional.
+- Se registraron tres hipótesis propuestas: error estructurado, invariancia relacional entre sistemas y dependencia del observador.
+- Se añadió el borrador de diseño del protocolo de vibración del agua MIOD-001.
+- Se marcaron explícitamente como provisionales las estructuras matemáticas y las hipótesis; no se afirma evidencia confirmatoria.
