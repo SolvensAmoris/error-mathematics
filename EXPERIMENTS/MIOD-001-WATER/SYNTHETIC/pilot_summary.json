@@ -1,5 +1,5 @@
 {
- "status":"SYNTHETIC_INDICATOR_EVALUATION_ONLY",
+ "status":"SOLO_EVALUACION_DE_INDICADORES_SINTETICOS",
  "parameters":{"n":250,"evaluation_replicates":200,"calibration_replicates":200,"seed":20261125},
  "thresholds":{
   "C3":{"pearson":0.0423393993443294,"dcor":0.04969899636422748},
@@ -16,5 +16,5 @@
  "classifier_metrics":{
   "pearson":{"TP":408,"FN":192,"FP":8,"TN":192,"FPR":0.04,"FNR":0.32,"FDR":0.019230769230769232},
   "dcor":{"TP":462,"FN":138,"FP":8,"TN":192,"FPR":0.04,"FNR":0.23,"FDR":0.01702127659574468}},
- "interpretation":"C3 excluded from confusion metrics; FDR depends on synthetic prevalence. No physical water inference."
+ "interpretation":"C3 se excluye de las métricas de confusión; la FDR depende de la prevalencia sintética. No se infiere nada sobre el agua física."
 }

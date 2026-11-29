@@ -1,83 +1,83 @@
-# DB-001 — Da Vinci Bridge: Euclid
+# DB-001 — Da Vinci Bridge: Euclides
 
-**Status:** RECONSTRUCTION; proof verified at elementary level.  
-**Target:** There are infinitely many prime numbers.  
-**Purpose:** Test the trunk-assembly method on a classical result. This is not a claim of a new theorem or a new proof.
+**Estado:** RECONSTRUCCIÓN; demostración verificada a nivel elemental.  
+**Objetivo:** existen infinitos números primos.  
+**Propósito:** probar el método de ensamblaje de troncos con un resultado clásico. No se afirma un teorema nuevo ni una demostración nueva.
 
-## 1. Target statement
+## 1. Enunciado objetivo
 
-There is no finite list containing all prime numbers.
+No existe una lista finita que contenga todos los números primos.
 
-Assume for contradiction that all primes are \(p_1,\ldots,p_k\). Define
+Supongamos, para obtener una contradicción, que todos los primos son (p_1,\ldots,p_k). Definimos
 
 \[
 M=\prod_{r=1}^{k}p_r,\qquad N=M+1.
 \]
 
-Since \(N>1\), it has a prime divisor \(q\). By the assumed completeness of the list, \(q=p_i\) for some \(i\). Thus \(q\mid M\) and \(q\mid N\), so \(q\mid(N-M)=1\), impossible because a prime is greater than one. Therefore no finite list contains all primes.
+Como (N>1), tiene un divisor primo (q). Por la supuesta completitud de la lista, (q=p_i) para algún (i). Entonces (q\mid M) y (q\mid N), de modo que (q\mid(N-M)=1), lo cual es imposible porque un primo es mayor que uno. Por tanto, no existe una lista finita que contenga todos los primos.
 
-## 2. Trunk register
+## 2. Registro de troncos
 
-### P1 — Prime-divisor existence
+### P1 — Existencia de un divisor primo
 
-For every integer \(N>1\), there exists a prime \(q\) such that \(q\mid N\).
+Para todo entero (N>1), existe un primo (q) tal que (q\mid N).
 
-This is a standard elementary theorem of integer arithmetic. It does not assume infinitely many primes. One proof chooses the least divisor of \(N\) greater than one and shows it must be prime.
+Es un teorema elemental estándar de la aritmética de enteros. No supone que existan infinitos primos. Una demostración elige el menor divisor de (N) mayor que uno y muestra que debe ser primo.
 
-### P2 — Divisibility of a product
+### P2 — Divisibilidad de un producto
 
-If \(q\) is one of the factors of \(M=p_1p_2\cdots p_k\), then \(q\mid M\).
+Si (q) es uno de los factores de (M=p_1p_2\cdots p_k), entonces (q\mid M).
 
-This follows directly from the definition of divisibility: \(M=q\cdot u\) for the product \(u\) of the remaining factors.
+Esto se sigue directamente de la definición de divisibilidad: (M=q\cdot u), donde (u) es el producto de los factores restantes.
 
-### P3 — Difference closure
+### P3 — Cerradura de la divisibilidad respecto de la resta
 
-If \(q\mid x\) and \(q\mid y\), then \(q\mid(x-y)\).
+Si (q\mid x) y (q\mid y), entonces (q\mid(x-y)).
 
-If \(x=qu\) and \(y=qv\), then \(x-y=q(u-v)\).
+Si (x=qu) y (y=qv), entonces (x-y=q(u-v)).
 
-### P4 — A prime cannot divide one
+### P4 — Un primo no divide a uno
 
-If \(q\) is prime, then \(q>1\), so \(q\nmid1\).
+Si (q) es primo, entonces (q>1), por lo que (q\nmid1).
 
-Each trunk is justified independently of the target conclusion.
+Cada tronco se justifica independientemente de la conclusión objetivo.
 
-## 3. Assembly
+## 3. Ensamblaje
 
-1. Assume a finite complete list of primes \(p_1,\ldots,p_k\).
-2. Construct \(N=p_1\cdots p_k+1\).
-3. Apply P1 to obtain a prime divisor \(q\mid N\).
-4. By completeness of the assumed list, \(q=p_i\) for some \(i\).
-5. Apply P2 to obtain \(q\mid p_1\cdots p_k\).
-6. Apply P3 to obtain \(q\mid1\).
-7. P4 gives a contradiction.
+1. Supongamos una lista finita completa de primos (p_1,\ldots,p_k).
+2. Construyamos (N=p_1\cdots p_k+1).
+3. Apliquemos P1 para obtener un divisor primo (q\mid N).
+4. Por la completitud de la lista supuesta, (q=p_i) para algún (i).
+5. Apliquemos P2 para obtener (q\mid p_1\cdots p_k).
+6. Apliquemos P3 para obtener (q\mid1).
+7. P4 produce una contradicción.
 
-Hence there are infinitely many primes.
+Por tanto, existen infinitos primos.
 
-## 4. Structural roles
+## 4. Funciones estructurales
 
-| Trunk | Role in this assembly |
+| Tronco | Función en este ensamblaje |
 |---|---|
-| P1 | Existence of a prime divisor of the constructed integer |
-| P2 | Connects the selected divisor to the assumed finite product |
-| P3 | Transfers divisibility to the difference equal to one |
-| P4 | Closes the contradiction |
+| P1 | Existencia de un divisor primo del entero construido |
+| P2 | Conecta el divisor elegido con el producto finito supuesto |
+| P3 | Transfiere la divisibilidad a la diferencia igual a uno |
+| P4 | Cierra la contradicción |
 
-These roles describe this proof architecture; they do not imply that every trunk is indispensable in every possible proof.
+Estas funciones describen esta arquitectura de demostración; no implican que cada tronco sea indispensable en toda demostración posible.
 
-## 5. Removal audit
+## 5. Auditoría de eliminación
 
-- **Remove P1:** no prime divisor \(q\) is obtained from \(N\); the displayed route cannot start.
-- **Remove P2:** no justification connects \(q\) to the product; the list assumption cannot be used to obtain \(q\mid M\).
-- **Remove P3:** the two divisibility statements are not combined into \(q\mid1\) by the recorded route.
-- **Remove P4:** the contradiction is not explicitly closed.
+- **Eliminar P1:** no se obtiene un divisor primo (q) de (N); la ruta expuesta no puede comenzar.
+- **Eliminar P2:** no hay justificación para conectar (q) con el producto; no puede usarse la hipótesis de la lista para obtener (q\mid M).
+- **Eliminar P3:** la ruta registrada no combina las dos afirmaciones de divisibilidad para concluir (q\mid1).
+- **Eliminar P4:** la contradicción no queda cerrada explícitamente.
 
-This is a local proof-architecture audit, not a claim that the corresponding facts are logically independent of all other elementary arithmetic results.
+Esta es una auditoría local de la arquitectura de la demostración, no una afirmación de independencia lógica absoluta respecto de todos los resultados de aritmética elemental.
 
-## 6. Methodological result
+## 6. Resultado metodológico
 
-DB-001 demonstrates that a classical proof can be decomposed into independently justified mathematical trunks, a target-specific construction, and explicit connectors. The decisive construction is \(N=M+1\). The trunks supply established arithmetic force; the construction arranges them so that their combined consequence contradicts the finite-list assumption.
+DB-001 demuestra que una demostración clásica puede descomponerse en troncos matemáticos justificados de manera independiente, una construcción específica del objetivo y conectores explícitos. La construcción decisiva es (N=M+1). Los troncos aportan fuerza aritmética establecida; la construcción los organiza para que su consecuencia conjunta contradiga la hipótesis de una lista finita.
 
-**Classification:** RECONSTRUCTION.  
-**Novel theorem claimed:** No.  
-**New mathematical proof claimed:** No.
+**Clasificación:** RECONSTRUCCIÓN.  
+**¿Se afirma un teorema nuevo?:** No.  
+**¿Se afirma una demostración matemática nueva?:** No.

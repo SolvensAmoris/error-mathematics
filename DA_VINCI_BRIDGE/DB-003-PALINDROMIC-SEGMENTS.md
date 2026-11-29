@@ -1,114 +1,110 @@
-# DB-003 — Palindromic Segment Symmetry
+# DB-003 — Simetría de segmentos palindrómicos
 
-**Status:** EXPLORATORY; one stronger conjecture refuted; one orbit consequence proved.  
-**Research question:** What additional structure does a palindromic sequence contribute to the modular-segment theorem?
+**Estado:** EXPLORATORIO; se refutó una conjetura más fuerte y se demostró una consecuencia sobre órbitas.  
+**Pregunta de investigación:** ¿Qué estructura adicional aporta una secuencia palindrómica al teorema de segmentos modulares?
 
-## 1. Scope and definitions
+## 1. Alcance y definiciones
 
-Fix \(n\geq1\) and a palindromic integer sequence
+Fijemos (n\geq1) y una secuencia palindrómica de enteros
 
 \[
 a_k=a_{n+1-k}\qquad(1\leq k\leq n).
 \]
 
-Represent a nonempty consecutive segment by indices \((i,j)\), where \(0\leq i<j\leq n\), corresponding to terms \(a_{i+1},\ldots,a_j\). Its sum is
+Representamos un segmento consecutivo no vacío mediante índices ((i,j)), donde (0\leq i<j\leq n), correspondientes a los términos (a_{i+1},\ldots,a_j). Su suma es
 
 \[
 D_{ij}=\sum_{k=i+1}^{j}a_k.
 \]
 
-Define reflection
+Definimos la reflexión
 
 \[
 \rho(i,j)=(n-j,n-i).
 \]
 
-## 2. Reflection lemma
+## 2. Lema de reflexión
 
-For every valid interval, \(\rho(i,j)\) is valid and \(\rho^2(i,j)=(i,j)\).
+Para todo intervalo válido, (ho(i,j)) también es válido y \(\rho^2(i,j)=(i,j)\).
 
-The reflected interval contains terms \(a_{n-j+1},\ldots,a_{n-i}\). Since the sequence is palindromic, termwise reflection gives
+El intervalo reflejado contiene los términos (a_{n-j+1},\ldots,a_{n-i}). Como la secuencia es palindrómica, la reflexión término a término da
 
 \[
 D_{n-j,n-i}=D_{ij}.
 \]
 
-Therefore reflection preserves segment sums and, in particular, preserves the property \(n\mid D_{ij}\).
+Por tanto, la reflexión conserva las sumas de segmentos y, en particular, conserva la propiedad (n\mid D_{ij}).
 
-## 3. Fixed intervals
+## 3. Intervalos fijos
 
-A segment is fixed by reflection exactly when
+Un segmento es fijo bajo la reflexión exactamente cuando
 
 \[
 (i,j)=(n-j,n-i),
 \]
 
-equivalently,
+lo que equivale a (i+j=n).
 
-\[
-i+j=n.
-\]
+Estos son precisamente los intervalos simétricos respecto del centro de la secuencia.
 
-These are precisely the intervals symmetric about the center of the sequence.
+La involución divide el conjunto de intervalos cuyas sumas son divisibles por (n) en:
+- órbitas unitarias, que corresponden a intervalos centrados;
+- órbitas de dos elementos, formadas por dos intervalos reflejados distintos con sumas iguales.
 
-The involution partitions the set of intervals whose sums are divisible by \(n\) into:
-- singleton orbits, which are centered intervals;
-- two-element orbits, consisting of two distinct reflected intervals with equal sums.
+Esta es una descomposición en órbitas. Por sí sola no garantiza que exista un intervalo fijo.
 
-This is an orbit decomposition. It does not by itself guarantee that a fixed interval exists.
+## 4. Una conjetura más fuerte, refutada
 
-## 4. A tempting stronger conjecture, refuted
+**Conjetura C1:** toda secuencia palindrómica de longitud (n) contiene un segmento centrado no vacío cuya suma es divisible por (n).
 
-**Conjecture C1:** Every palindromic sequence of length \(n\) contains a centered nonempty segment whose sum is divisible by \(n\).
+Contraejemplo: tomemos (n=3) y la secuencia ((1,2,1)). Los intervalos centrados son:
+- el término central, cuya suma es (2);
+- la secuencia completa, cuya suma es (4).
 
-Counterexample: take \(n=3\) and sequence \((1,2,1)\). The centered intervals are:
-- the middle singleton, with sum \(2\);
-- the full sequence, with sum \(4\).
+Ninguna suma es divisible por (3). Por tanto, C1 es falsa.
 
-Neither sum is divisible by \(3\). Thus C1 is false.
+El teorema general de segmentos modulares sigue siendo válido: los dos segmentos fuera del centro ((1,2)) y ((2,3)) tienen suma (3), y la reflexión los intercambia.
 
-The general modular-segment theorem still holds: the two off-center segments \((1,2)\) and \((2,3)\) both have sum \(3\), and reflection exchanges them.
+## 5. Corolario de DB-002
 
-## 5. Corollary from DB-002
+Por DB-002, al menos un intervalo tiene suma divisible por (n). En una secuencia palindrómica, su intervalo reflejado también tiene suma divisible por (n).
 
-By DB-002, at least one interval has sum divisible by \(n\). In a palindromic sequence, its reflected interval also has sum divisible by \(n\).
+En consecuencia:
 
-Consequently:
+- existe al menos un intervalo centrado con suma divisible; o
+- existen al menos dos intervalos divisibles distintos, intercambiados por reflexión.
 
-- either at least one centered divisible interval exists;
-- or there are at least two distinct divisible intervals, exchanged by reflection.
-
-More precisely, if \(Q\) is the set of nonempty intervals whose sums are divisible by \(n\), then
+Más precisamente, si (Q) es el conjunto de intervalos no vacíos cuyas sumas son divisibles por (n), entonces
 
 \[
 |Q|\equiv |\operatorname{Fix}(\rho|_Q)|\pmod2.
 \]
 
-This follows because every non-fixed orbit has exactly two elements.
+Esto se sigue porque toda órbita que no es fija contiene exactamente dos elementos.
 
-This is a valid structural consequence, but it is derived from DB-002 plus the reflection lemma. It is not an independent proof of DB-002 and is not currently claimed as a new theorem.
+Es una consecuencia estructural válida, derivada de DB-002 y del lema de reflexión. No es una demostración independiente de DB-002 ni se afirma actualmente que sea un teorema nuevo.
 
-## 6. Audit and status
+## 6. Auditoría y estado
 
-- Index reflection is well-defined: VERIFIED.
-- Reflection is an involution: VERIFIED.
-- Palindromicity makes reflected interval sums equal: VERIFIED.
-- A centered divisible interval always exists: REFUTED by \((1,2,1)\) modulo 3.
-- At least one divisible interval exists: inherited from DB-002.
-- If no centered divisible interval exists, at least two distinct reflected solutions exist: VERIFIED.
-- Independent replacement for finite counting: NOT ESTABLISHED.
+- La reflexión de índices está bien definida: VERIFICADO.
+- La reflexión es una involución: VERIFICADO.
+- La propiedad palindrómica iguala las sumas de intervalos reflejados: VERIFICADO.
+- Siempre existe un intervalo centrado divisible: REFUTADO por ((1,2,1)) módulo 3.
+- Existe al menos un intervalo divisible: HEREDADO de DB-002.
+- Si no existe un intervalo centrado divisible, existen al menos dos soluciones reflejadas distintas: VERIFICADO.
+- Sustitución independiente del conteo finito: NO ESTABLECIDA.
 
-## 7. Next research questions
+## 7. Próximas preguntas de investigación
 
-1. Can the orbit structure yield useful lower bounds on the number of divisible intervals under additional, explicit conditions?
-2. Which restrictions on a palindrome force a centered divisible interval?
-3. Can a condition weaker than full palindromicity preserve enough interval-sum symmetry for a useful result?
-4. Can any such result be proved without merely importing DB-002's existence theorem?
-5. Are the resulting statements already known? A literature review is required before any novelty claim.
+1. ¿Puede la estructura de órbitas producir cotas inferiores útiles para el número de intervalos divisibles bajo condiciones adicionales?
+2. ¿Qué restricciones sobre un palíndromo fuerzan la existencia de un intervalo centrado divisible?
+3. ¿Puede una condición más débil que la palindromicidad conservar suficiente simetría de sumas para obtener un resultado útil?
+4. ¿Puede demostrarse alguno de esos resultados sin importar simplemente el teorema de existencia de DB-002?
+5. ¿Ya se conocen los resultados obtenidos? Se requiere una revisión bibliográfica antes de afirmar novedad.
 
-## 8. Methodological classification
+## 8. Clasificación metodológica
 
-**Result:** a valid orbit consequence and a counterexample to C1.  
-**Novel theorem claimed:** No.  
-**Independent existence mechanism:** No.  
-**Research status:** exploratory; continue only with precise conjectures and counterexample searches.
+**Resultado:** consecuencia válida sobre órbitas y contraejemplo a C1.  
+**¿Se afirma un teorema nuevo?:** No.  
+**¿Existe un mecanismo independiente de existencia?:** No.  
+**Estado de investigación:** exploratorio; continuar solo con conjeturas precisas y búsqueda de contraejemplos.

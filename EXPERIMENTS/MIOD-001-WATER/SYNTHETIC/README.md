@@ -25,6 +25,10 @@ Pearson r detecta únicamente asociación lineal. dCor muestral sesgada detecta 
 
 FPR=FP/(FP+TN); FNR=FN/(FN+TP); FDR=FP/(FP+TP). El agregado del clasificador utiliza Cnull como negativo y C4-C6 como positivos. C0-C2 son controles de invariancia algebraica, no ensayos independientes del clasificador. C3 se excluye de las métricas de confusión. FDR depende de la prevalencia de casos sintéticos y no es una estimación de campo.
 
+## Compatibilidad de nombres
+
+Se traducen la documentación y los mensajes dirigidos a quien ejecuta el módulo. Se conservan los nombres de funciones, variables, argumentos, claves del JSON/CSV y nombres de archivo en inglés cuando forman parte de la interfaz técnica o del esquema reproducible; cambiarlos podría romper scripts, pruebas o comparaciones históricas. Los valores descriptivos y la interpretación del piloto se presentan en español.
+
 ## Ejecución
 
 Requiere Python 3.10+ y NumPy 1.24+.

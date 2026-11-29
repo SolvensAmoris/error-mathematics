@@ -1,196 +1,195 @@
-# DB-004 — Finite-Group Prefix Return
+# DB-004 — Retorno de prefijos en grupos finitos
 
-**Status:** RECONSTRUCTION / STRUCTURAL GENERALIZATION; proof verified.  
-**Research question:** Does the modular consecutive-segment theorem depend essentially on integer arithmetic, or does it arise from a more general finite-group structure?
+**Estado:** RECONSTRUCCIÓN / GENERALIZACIÓN ESTRUCTURAL; demostración verificada.  
+**Pregunta de investigación:** ¿El teorema de segmentos consecutivos modulares depende esencialmente de la aritmética de enteros o surge de una estructura más general de grupos finitos?
 
-## 1. Target theorem
+## 1. Teorema objetivo
 
-Let \(G\) be a finite group with identity element \(e\) and order \(|G|=m\geq1\). For every ordered sequence
+Sea (G) un grupo finito con elemento identidad (e) y orden (|G|=m\geq1). Para toda secuencia ordenada
 
 \[
 g_1,g_2,\ldots,g_m\in G,
 \]
 
-there exist indices \(0\leq i<j\leq m\) such that
+existen índices (0\leq i<j\leq m) tales que
 
 \[
 g_{i+1}g_{i+2}\cdots g_j=e.
 \]
 
-The order of the factors is the order in the original sequence. No commutativity assumption is made.
+El orden de los factores es el mismo que en la secuencia original. No se supone conmutatividad.
 
-Equivalently: every sequence of \(m\) elements of a group of order \(m\) contains a nonempty consecutive block whose ordered product is the identity.
+En otras palabras: toda secuencia de (m) elementos de un grupo de orden (m) contiene un bloque consecutivo no vacío cuyo producto ordenado es la identidad.
 
-## 2. Trunk register
+## 2. Registro de troncos
 
-### P1 — Finite counting
+### P1 — Conteo finito
 
-A list of \(m+1\) elements drawn from a set of size \(m\) contains a repeated element.
+Una lista de (m+1) elementos elegidos de un conjunto de tamaño (m) contiene un elemento repetido.
 
-This is the finite pigeonhole principle.
+Este es el principio del palomar para conjuntos finitos.
 
-### P2 — Group inverse and cancellation
+### P2 — Inversos y cancelación en grupos
 
-For every \(x\in G\), there exists \(x^{-1}\in G\) with
+Para todo (x\in G), existe (x^{-1}\in G) tal que
 
 \[
 x^{-1}x=e.
 \]
 
-In particular, left multiplication by \(x^{-1}\) cancels a common left factor. This holds in every group, including non-abelian groups.
+En particular, la multiplicación por la izquierda por (x^{-1}) cancela un factor común a la izquierda. Esto vale en todo grupo, incluidos los no abelianos.
 
-### C1 — Ordered prefix-product decomposition
+### C1 — Descomposición ordenada de productos prefijos
 
-Define
+Definimos
 
 \[
 P_0=e,\qquad P_k=g_1g_2\cdots g_k\quad(1\leq k\leq m).
 \]
 
-Associativity gives, for \(0\leq i<j\leq m\),
+La asociatividad da, para (0\leq i<j\leq m),
 
 \[
 P_j=P_i(g_{i+1}g_{i+2}\cdots g_j).
 \]
 
-This is an identity connecting prefix products to a consecutive block. It does not itself guarantee that a suitable pair of prefixes exists.
+Esta identidad conecta los productos prefijos con un bloque consecutivo. Por sí sola no garantiza que exista un par de prefijos adecuado.
 
-## 3. Assembly
+## 3. Ensamblaje
 
-There are \(m+1\) prefix products
+Hay (m+1) productos prefijos
 
 \[
 P_0,P_1,\ldots,P_m
 \]
 
-and only \(m\) elements in \(G\). By P1, there exist \(0\leq i<j\leq m\) such that
+y solo (m) elementos en (G). Por P1, existen (0\leq i<j\leq m) tales que
 
 \[
 P_i=P_j.
 \]
 
-By C1,
+Por C1,
 
 \[
 P_i=P_i(g_{i+1}\cdots g_j).
 \]
 
-Left-multiply both sides by \(P_i^{-1}\), using P2:
+Multiplicamos ambos lados por (P_i^{-1}) a la izquierda, usando P2:
 
 \[
 e=g_{i+1}g_{i+2}\cdots g_j.
 \]
 
-Since \(i<j\), the block is nonempty. This proves the theorem.
+Como (i<j), el bloque no está vacío. Esto demuestra el teorema.
 
-The proof uses associativity and inverses, but never commutes or reorders factors. It is therefore valid for non-abelian groups.
+La demostración utiliza asociatividad e inversos, pero nunca conmuta ni reordena factores. Por tanto, es válida para grupos no abelianos.
 
-## 4. Relation to DB-002
+## 4. Relación con DB-002
 
-Take the additive cyclic group
+Tomemos el grupo cíclico aditivo
 
 \[
 G=\mathbb Z/n\mathbb Z,
 \]
 
-whose identity is \(0\), and let \(g_k\) be the residue class of \(a_k\). Group multiplication is then written as addition. The prefix products become prefix sums, and the identity block becomes
+cuya identidad es (0), y sea (g_k) la clase residual de (a_k). El producto del grupo se expresa entonces como suma. Los productos prefijos se convierten en sumas prefijas y el bloque identidad se convierte en
 
 \[
 a_{i+1}+\cdots+a_j\equiv0\pmod n.
 \]
 
-Thus DB-002 is the cyclic-group instance of DB-004. DB-004 extends the same prefix-return mechanism to arbitrary finite groups, including non-abelian ones.
+Así, DB-002 es el caso de grupo cíclico de DB-004. DB-004 extiende el mismo mecanismo de retorno de prefijos a grupos finitos arbitrarios, incluidos los no abelianos.
 
-This is a genuine increase in mathematical scope, but not a new theorem claim: the finite-group result and its prefix-product proof are already present in the literature cited below.
+Esto amplía genuinamente el alcance matemático, pero no constituye una afirmación de teorema nuevo: el resultado para grupos finitos y su demostración mediante productos prefijos ya aparecen en la literatura citada más adelante.
 
-## 5. Why non-commutativity is not an obstacle
+## 5. Por qué la no conmutatividad no es un obstáculo
 
-The key equation is
+La ecuación clave es
 
 \[
-P_j=P_iB,
-\qquad B=g_{i+1}\cdots g_j.
+P_j=P_iB,\qquad B=g_{i+1}\cdots g_j.
 \]
 
-From \(P_i=P_j\), we obtain \(P_i=P_iB\). Multiplication on the left by \(P_i^{-1}\) gives \(e=B\).
+De (P_i=P_j) obtenemos (P_i=P_iB). Multiplicar por (P_i^{-1}) a la izquierda da (e=B).
 
-No step changes the order of the factors in \(B\). Commutativity is unnecessary.
+Ningún paso cambia el orden de los factores de (B). La conmutatividad no es necesaria.
 
-## 6. Boundary test: remove inverses
+## 6. Prueba de frontera: eliminar los inversos
 
-The group hypothesis cannot simply be weakened to an arbitrary finite monoid.
+La hipótesis de grupo no puede debilitarse simplemente a un monoide finito arbitrario.
 
-Let
+Sea
 
 \[
 M=\{e,z\}
 \]
 
-with identity \(e\) and absorbing element \(z\), so
+con identidad (e) y elemento absorbente (z), de modo que
 
 \[
 ez=ze=z,\qquad z^2=z.
 \]
 
-This is a monoid of size two, but \(z\) has no inverse. Consider the length-two sequence \((z,z)\). Its nonempty consecutive block products are
+Es un monoide de tamaño dos, pero (z) no tiene inverso. Consideremos la secuencia de longitud dos ((z,z)). Los productos de sus bloques consecutivos no vacíos son
 
 \[
 z,\quad z,\quad z^2=z.
 \]
 
-None equals \(e\). Therefore the theorem fails for finite monoids in general.
+Ninguno es (e). Por tanto, el teorema falla para monoides finitos en general.
 
-The prefix products are \(P_0=e,P_1=z,P_2=z\). The repeated prefix products do not yield an identity block because the cancellation step is unavailable. This isolates the role of the group-inverse trunk.
+Los productos prefijos son (P_0=e,P_1=z,P_2=z). La repetición de prefijos no produce un bloque identidad porque no se puede efectuar la cancelación. Esto aísla el papel del tronco de inversos de grupo.
 
-## 7. Sharpness of the length bound
+## 7. Agudeza de la cota de longitud
 
-The bound \(m\) cannot be lowered uniformly for all groups of order \(m\).
+La cota (m) no puede reducirse uniformemente para todos los grupos de orden (m).
 
-In the cyclic group \(C_m\), choose a generator \(g\) and take the sequence of \(m-1\) copies
+En el grupo cíclico (C_m), elijamos un generador (g) y tomemos (m-1) copias de la secuencia
 
 \[
 (g,g,\ldots,g).
 \]
 
-Every nonempty consecutive block of length \(r\), with \(1\leq r\leq m-1\), has product \(g^r\neq e\). Hence \(m-1\) terms do not suffice in general, while the theorem proves that \(m\) terms do.
+Todo bloque consecutivo no vacío de longitud (r), con (1\leq r\leq m-1), tiene producto (g^r\neq e). Por tanto, (m-1) términos no bastan en general, mientras que el teorema demuestra que (m) términos sí bastan.
 
-For \(m=1\), the statement is immediate because the unique group element is the identity.
+Para (m=1), el enunciado es inmediato porque el único elemento del grupo es la identidad.
 
-## 8. Removal and substitution audit
+## 8. Auditoría de eliminación y sustitución
 
-- **Remove P1:** no repeated prefix product is guaranteed by the recorded argument.
-- **Remove P2:** a repeated prefix product need not yield an identity block in a structure without inverses; the two-element monoid above is a counterexample.
-- **Remove C1:** there is no explicit bridge from equality of prefixes to the product of the intervening block.
-- **Replace the group by a finite monoid:** invalid in general, as shown by \((z,z)\).
+- **Eliminar P1:** el argumento registrado ya no garantiza un producto prefijo repetido.
+- **Eliminar P2:** una repetición de productos prefijos no necesariamente produce un bloque identidad en una estructura sin inversos; el monoide de dos elementos anterior es un contraejemplo.
+- **Eliminar C1:** no hay un puente explícito entre la igualdad de prefijos y el producto del bloque intermedio.
+- **Sustituir el grupo por un monoide finito:** inválido en general, como muestra la secuencia ((z,z)).
 
-These are local audits of this proof architecture, not claims of absolute logical independence among all group axioms.
+Estas son auditorías locales de esta arquitectura de demostración, no afirmaciones de independencia absoluta entre todos los axiomas de grupo.
 
-## 9. Literature and novelty audit
+## 9. Revisión bibliográfica y de novedad
 
-A direct antecedent appears in Section 2, “Subsequence products representing the identity in a group,” of:
+Existe un antecedente directo en la sección 2, «Productos de subsecuencias que representan la identidad en un grupo», de:
 
-W. R. Alford, Andrew Granville, and Carl Pomerance, *There are infinitely many Carmichael numbers*, available at:
+W. R. Alford, Andrew Granville y Carl Pomerance, *There are infinitely many Carmichael numbers*, disponible en:
 
 https://dms.umontreal.ca/~andrew/PDF/carmichael.pdf
 
-That section states the finite-group result for a group of order \(m\) and gives the prefix-product collision argument. Its displayed proof obtains a consecutive block, even though it uses the broader word “subsequence.”
+Esa sección enuncia el resultado para un grupo de orden (m) y presenta el argumento de colisión de productos prefijos. La demostración expuesta obtiene un bloque consecutivo, aunque utiliza la palabra más amplia «subsecuencia».
 
-Accordingly:
+Por tanto:
 
-- **Known result:** YES.
-- **Proof mechanism:** prefix products + finite counting + group cancellation.
-- **Non-abelian scope:** YES; the argument does not use commutativity.
-- **Independent replacement for counting:** NO.
-- **New theorem claimed:** NO.
-- **Classification:** STRUCTURAL GENERALIZATION / RECONSTRUCTION.
+- **Resultado conocido:** SÍ.
+- **Mecanismo de demostración:** productos prefijos + conteo finito + cancelación de grupo.
+- **Alcance no abeliano:** SÍ; el argumento no usa conmutatividad.
+- **Sustitución independiente del conteo:** NO.
+- **¿Se afirma un teorema nuevo?:** NO.
+- **Clasificación:** GENERALIZACIÓN ESTRUCTURAL / RECONSTRUCCIÓN.
 
-The useful methodological outcome is the separation of two forces: finite counting creates a repeated state; group inverses convert that repetition into an identity block. The monoid counterexample shows that the second force is substantive, not decorative.
+El resultado metodológico útil es separar dos fuerzas: el conteo finito produce un estado repetido; los inversos del grupo convierten esa repetición en un bloque identidad. El contraejemplo de monoide muestra que la segunda fuerza es sustantiva, no decorativa.
 
-## 10. Next questions
+## 10. Preguntas siguientes
 
-1. For a finite monoid, which additional cancellation or regularity assumptions are sufficient to recover a prefix-return theorem?
-2. Can the group-inverse requirement be weakened to a condition on the particular prefix products generated by the sequence?
-3. For groups of order \(m\), can stronger conclusions be obtained when the sequence has more than \(m\) terms, such as multiple disjoint identity blocks or constraints on their lengths?
-4. Which of these questions are already settled in semigroup theory or zero-sum theory?
+1. Para un monoide finito, ¿qué condiciones adicionales de cancelación o regularidad bastan para recuperar un teorema de retorno de prefijos?
+2. ¿Puede debilitarse el requisito de inversos de grupo a una condición sobre los productos prefijos concretos generados por la secuencia?
+3. Para grupos de orden (m), ¿pueden obtenerse conclusiones más fuertes cuando la secuencia tiene más de (m) términos, como varios bloques identidad disjuntos o restricciones sobre sus longitudes?
+4. ¿Cuáles de estas preguntas ya están resueltas en teoría de semigrupos o teoría de sumas cero?
 
-Any continuation must distinguish consecutive blocks from arbitrary subsequences and preserve factor order in the non-abelian setting.
+Toda continuación debe distinguir bloques consecutivos de subsecuencias arbitrarias y conservar el orden de los factores en el caso no abeliano.
