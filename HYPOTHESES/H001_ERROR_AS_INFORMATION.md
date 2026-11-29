@@ -1,29 +1,29 @@
-# H001 — Structured Error May Contain Information
+# H001 — El error estructurado puede contener información
 
-**Status:** PROPOSED  
-**Version:** 0.1
+**Estado:** PROPUESTA  
+**Versión:** 0.1
 
-## Statement
-Under some specified conditions, discrepancies between expected and observed behavior contain reproducible structure that provides information not captured by a model focused only on expected or functional behavior.
+## Enunciado
+Bajo algunas condiciones especificadas, las discrepancias entre el comportamiento esperado y el observado contienen una estructura reproducible que aporta información no capturada por un modelo centrado únicamente en el comportamiento esperado o funcional.
 
-## Scope
-This is not a claim that all errors are informative, that all anomalies are real, or that error is always intrinsic to the system.
+## Alcance
+No se afirma que todos los errores sean informativos, que todas las anomalías sean reales ni que el error siempre sea intrínseco al sistema.
 
-## Operational interpretation
-1. Define the reference, prediction, or comparison.
-2. Record observations and measurement conditions.
-3. Calculate or classify discrepancy using a declared procedure.
-4. Test whether discrepancy structure depends on controlled variables.
-5. Evaluate whether it improves explanation or prediction on independent observations.
+## Interpretación operativa
+1. Definir la referencia, predicción o comparación.
+2. Registrar observaciones y condiciones de medición.
+3. Calcular o clasificar la discrepancia mediante un procedimiento declarado.
+4. Probar si la estructura de la discrepancia depende de variables controladas.
+5. Evaluar si mejora la explicación o predicción en observaciones independientes.
 
-## Predictions
-If supported in a given domain, some discrepancy patterns will recur under specified conditions, be distinguishable from measurement artifacts and plausible noise models, and provide explanatory or predictive information beyond the baseline model on independent data.
+## Predicciones
+Si se respalda en un dominio determinado, algunos patrones de discrepancia se repetirán bajo condiciones especificadas, podrán distinguirse de artefactos de medición y modelos plausibles de ruido, y aportarán información explicativa o predictiva más allá del modelo de referencia en datos independientes.
 
-## Competing explanations
-Random variation; instrument drift or calibration error; observer or selection bias; unmeasured confounding; data-processing artifacts; overfitting or post hoc pattern selection.
+## Explicaciones en competencia
+Variación aleatoria; deriva instrumental o error de calibración; sesgo del observador o de selección; factores de confusión no medidos; artefactos de procesamiento de datos; sobreajuste o selección de patrones posterior a los resultados.
 
-## Rejection or limitation
-The hypothesis is unsupported for a tested domain if apparent structure fails replication, disappears under appropriate controls, or provides no independent explanatory or predictive value beyond plausible alternatives.
+## Rechazo o limitación
+La hipótesis no está respaldada para un dominio probado si la estructura aparente no se replica, desaparece bajo controles apropiados o no aporta valor explicativo o predictivo independiente frente a alternativas plausibles.
 
-## Evidence
-No confirmatory evidence registered yet.
+## Evidencia
+Todavía no se ha registrado evidencia confirmatoria.
