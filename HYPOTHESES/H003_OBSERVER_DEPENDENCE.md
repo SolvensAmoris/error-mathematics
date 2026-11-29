@@ -1,22 +1,22 @@
-# H003 — Observation Conditions Contribute to Measured Discrepancy
+# H003 — Las condiciones de observación contribuyen a la discrepancia medida
 
-**Status:** PROPOSED  
-**Version:** 0.1
+**Estado:** PROPUESTA  
+**Versión:** 0.1
 
-## Statement
-For at least some systems, measured discrepancies depend in a measurable way on the observer, instrument, calibration, sampling, or processing procedure.
+## Enunciado
+En al menos algunos sistemas, las discrepancias medidas dependen de manera cuantificable del observador, instrumento, calibración, muestreo o procedimiento de procesamiento.
 
-## Scope
-This is not a claim that reality is created by observation. It is a testable claim that measurement outcomes can depend on the measurement arrangement.
+## Alcance
+No se afirma que la realidad sea creada por la observación. Se afirma, de forma comprobable, que los resultados de medición pueden depender del arreglo de medición.
 
-## Predictions
-Controlled changes in observation conditions may produce systematic differences in measured quantities or inferred relational structure. These differences should be characterizable through calibration, cross-instrument comparison, blinded analysis, or other appropriate controls.
+## Predicciones
+Los cambios controlados en las condiciones de observación pueden producir diferencias sistemáticas en las cantidades medidas o en la estructura relacional inferida. Estas diferencias deberían poder caracterizarse mediante calibración, comparación entre instrumentos, análisis ciego u otros controles adecuados.
 
-## Competing explanations
-Genuine changes in the physical system between measurements; environmental drift; non-equivalent sampling; software or processing defects; observer expectation or selection effects.
+## Explicaciones en competencia
+Cambios físicos genuinos en el sistema entre mediciones; deriva ambiental; muestreo no equivalente; defectos de software o procesamiento; expectativas del observador o efectos de selección.
 
-## Rejection or limitation
-The hypothesis is unsupported for a tested measurement if controlled observation changes do not produce detectable differences within the sensitivity and uncertainty of the procedure.
+## Rechazo o limitación
+La hipótesis no está respaldada para una medición probada si los cambios controlados en la observación no producen diferencias detectables dentro de la sensibilidad e incertidumbre del procedimiento.
 
-## Evidence
-No confirmatory evidence registered yet.
+## Evidencia
+Todavía no se ha registrado evidencia confirmatoria.
