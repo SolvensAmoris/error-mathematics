@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""MIOD-001 synthetic indicator evaluation. Synthetic data only, not water physics."""
+"""Evaluación de indicadores sintéticos MIOD-001. Solo datos sintéticos; no representa la física del agua."""
 import argparse,csv,json,math,platform
 from pathlib import Path
 import numpy as np
@@ -7,19 +7,19 @@ VERSION="0.1.0"; KEYS=("pearson","dcor"); TOL=1e-10
 
 def pearson(x,y):
  x=np.asarray(x,float).ravel(); y=np.asarray(y,float).ravel()
- if x.size!=y.size or x.size<2: raise ValueError("equal-length vectors of size >=2 required")
+ if x.size!=y.size or x.size<2: raise ValueError("se requieren vectores de igual longitud y tamaño >=2")
  sx,sy=np.std(x),np.std(y)
- if sx==0 or sy==0: raise ValueError("Pearson undefined for constant input")
+ if sx==0 or sy==0: raise ValueError("Pearson no está definido para una entrada constante")
  return float(np.mean((x-x.mean())*(y-y.mean()))/(sx*sy))
 
 def dcor(x,y):
  x=np.asarray(x,float).ravel(); y=np.asarray(y,float).ravel()
- if x.size!=y.size or x.size<2 or not np.isfinite(x).all() or not np.isfinite(y).all(): raise ValueError("finite equal-length vectors of size >=2 required")
+ if x.size!=y.size or x.size<2 or not np.isfinite(x).all() or not np.isfinite(y).all(): raise ValueError("finite se requieren vectores de igual longitud y tamaño >=2")
  a=np.abs(x[:,None]-x[None,:]); b=np.abs(y[:,None]-y[None,:])
  a-=a.mean(0,keepdims=True); a-=a.mean(1,keepdims=True); a+=a.mean()
  b-=b.mean(0,keepdims=True); b-=b.mean(1,keepdims=True); b+=b.mean()
  v=float(np.mean(a*b)); den=math.sqrt(float(np.mean(a*a))*float(np.mean(b*b)))
- if den<=0: raise ValueError("dCor undefined for constant input")
+ if den<=0: raise ValueError("dCor no está definida para una entrada constante")
  return float(math.sqrt(max(0.,v)/den))
 
 def measure(x,y): return {"pearson":pearson(x,y),"dcor":dcor(x,y)}
@@ -44,7 +44,7 @@ def calibrate(n,reps,seed,case):
  return {k:float(np.quantile(v,.95,method="higher")) for k,v in vals.items()}
 
 def evaluate(n=250,reps=200,cal_reps=200,seed=20261125):
- if n<20 or reps<1 or cal_reps<20: raise ValueError("n>=20, reps>=1, calibration reps>=20 required")
+ if n<20 or reps<1 or cal_reps<20: raise ValueError("se requiere n>=20, réplicas>=1 y al menos 20 réplicas de calibración")
  kids=np.random.SeedSequence(seed).spawn(10)
  cs=[int(s.generate_state(1)[0]) for s in kids[:4]]
  es=[int(s.generate_state(1)[0]) for s in kids[4:]]
@@ -83,8 +83,8 @@ def evaluate(n=250,reps=200,cal_reps=200,seed=20261125):
  for k in KEYS:
   tp=sum(r["truth_change"] is True and r[f"detected_{k}"] for r in labeled); fn=sum(r["truth_change"] is True and not r[f"detected_{k}"] for r in labeled)
   fp=sum(r["truth_change"] is False and r[f"detected_{k}"] for r in labeled); tn=sum(r["truth_change"] is False and not r[f"detected_{k}"] for r in labeled)
-  globalm[k]={"TP":tp,"FN":fn,"FP":fp,"TN":tn,"FPR":fp/(fp+tn),"FNR":fn/(fn+tp),"FDR":fp/(fp+tp),"warning":"FDR depends on synthetic prevalence, not a field estimate."}
- return {"status":"SYNTHETIC_INDICATOR_EVALUATION_ONLY","program_version":VERSION,"parameters":{"n":n,"evaluation_replicates":reps,"calibration_replicates":cal_reps,"seed":seed,"calibration_seed_streams":cs,"evaluation_seed_streams":es,"tolerance_exact_controls":TOL,"calibration_quantile":.95},"environment":{"python":platform.python_version(),"numpy":np.__version__},"thresholds":th,"results":results,"global_confusion_metrics":globalm,"interpretation":["Pearson detects linear association only.","Biased sample dCor detects broad dependence, not dependency identity.","C6 tests whether scalar dCor changes between two even nonlinear mechanisms.","Exact transformation and independent-resampling controls answer different questions.","No result is evidence of physical water reorganization."],"rows":rows}
+  globalm[k]={"TP":tp,"FN":fn,"FP":fp,"TN":tn,"FPR":fp/(fp+tn),"FNR":fn/(fn+tp),"FDR":fp/(fp+tp),"warning":"La FDR depende de la prevalencia sintética; no es una estimación de campo."}
+ return {"status":"SOLO_EVALUACION_DE_INDICADORES_SINTETICOS","program_version":VERSION,"parameters":{"n":n,"evaluation_replicates":reps,"calibration_replicates":cal_reps,"seed":seed,"calibration_seed_streams":cs,"evaluation_seed_streams":es,"tolerance_exact_controls":TOL,"calibration_quantile":.95},"environment":{"python":platform.python_version(),"numpy":np.__version__},"thresholds":th,"results":results,"global_confusion_metrics":globalm,"interpretation":["Pearson detecta únicamente asociación lineal.","La dCor muestral sesgada detecta dependencia amplia, no la identidad de la dependencia.","C6 prueba si la dCor escalar cambia entre dos mecanismos no lineales pares.","Los controles de transformación exacta y remuestreo independiente responden preguntas distintas.","Ningún resultado constituye evidencia de reorganización física del agua."],"rows":rows}
 
 def write_outputs(result,outdir):
  outdir=Path(outdir); outdir.mkdir(parents=True,exist_ok=True); payload=dict(result); rows=payload.pop("rows")
