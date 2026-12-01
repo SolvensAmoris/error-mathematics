@@ -1,4 +1,4 @@
-# Caso histórico de Alejandría — DAG v1.0
+# Caso histórico de Alejandría — DAG v1.0.1
 
 **Estado:** grafo epistemológico de trabajo; no representa causalidad física ni cronología exhaustiva.  
 **Hipótesis:** HYP-001. **Fuentes:** EVD-001.
@@ -29,14 +29,16 @@ flowchart TD
     RO20["Rohmann 2020, cap. 6.3"]
     SW["Swete 1914"]
     BA["Bagnall 2002"]
+    EM["Enmienda editorial moderna: 400.000 en Séneca"]
   end
   subgraph T["AFIRMACIONES TEXTUALES"]
     T1["Incendio de naves/instalaciones portuarias"]
-    T2["40.000 libros en Séneca"]
+    T2["40.000 libros: lectura manuscrita de Séneca"]
+    T2B["400.000: lectura enmendada, no manuscritos conservados"]
     T3["Almacenes de grano y libros; reserva de transmisión"]
     T4["Plutarco relaciona fuego y gran biblioteca"]
     T5["Bibliotecas de Ptolomeo exhibidas en Serapeo"]
-    T6["400.000 libros en edificios próximos"]
+    T6["400.000 libros en edificios próximos: Orosio"]
     T7["Armarios en templos vaciados en tiempo de Orosio"]
     T8["Orosio cuestiona otra biblioteca superviviente"]
     T9["700.000 volúmenes en tradición sobre Serapeo"]
@@ -75,6 +77,8 @@ flowchart TD
   O32 --> T8
   AM --> T9
   GE --> T9
+  O31 -. "base textual de la enmienda" .-> EM
+  EM -. "lectura editorial alternativa" .-> T2B
   T1 -.-> I1
   T2 -.-> I1
   T3 -.-> I2
@@ -102,11 +106,10 @@ flowchart TD
   H2 -.-> E5
   H3 -.-> E5
   H4 -.-> E6
-  SE -. dependencia editorial de la enmienda .-> T6
 ```
 
 ## Advertencia 40.000 / 400.000
-La última arista no significa que Orosio copie a Séneca. Registra que una lectura moderna de Séneca con 400.000 es una enmienda editorial basada en Orosio. La lectura manuscrita de Séneca es 40.000. No contar la cifra enmendada como corroboración independiente.
+La lectura manuscrita conservada de Séneca es *quadraginta milia* (40.000). La cifra de 400.000 aplicada a Séneca es una enmienda editorial moderna basada en Orosio 6.15.31, no una variante manuscrita conservada. Por ello, el grafo distingue el texto de Séneca, el texto de Orosio y la intervención editorial. No cuenta la cifra enmendada como corroboración independiente.
 
 ## Lectura
 El grafo no respalda una única «Biblioteca» que atraviesa intacta los siglos. Hay conjuntos de afirmaciones de alcance distinto: incendio portuario, libros en edificios próximos, bibliotecas de Ptolomeo exhibidas en el Serapeo, armarios vaciados en templos y cifras transmitidas por autores tardíos. El vínculo entre esos conjuntos depende de inferencias historiográficas.
@@ -118,5 +121,5 @@ La pregunta no se resuelve eligiendo entre «César» y «cristianos». Hay que 
 - Se incorpora Rohmann 2020, que complica la lectura Museo/Serapeo.
 - Se registra la tensión de Orosio 6.15.32 sin convertirla en refutación automática.
 - La reserva de Swete se marca como evaluación secundaria pendiente de cotejo exacto.
-- Se añade dependencia editorial Séneca 40.000 / enmienda moderna 400.000.
+- Se separa la lectura manuscrita de Séneca (40.000), Orosio (400.000) y la enmienda editorial moderna a Séneca.
 - Las hipótesis institucionales no se mezclan con lecturas alternativas de Amiano.
