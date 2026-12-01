@@ -1,5 +1,16 @@
 # Registro de cambios
 
+## 2026-11-30 — HYP-001: primer caso histórico, Biblioteca de Alejandría
+- Se abrió `HYP-001-ALEXANDRIA-LIBRARY-IDENTITY.md` como hipótesis histórica exploratoria y no confirmada sobre continuidad institucional, traslado material, colección sucesora y atribución retrospectiva.
+- Se creó `EVD-001-ALEXANDRIA-SOURCE-REGISTER.md` para separar testimonios primarios, interpretaciones secundarias, estados de cotejo y dependencias textuales.
+- Se añadió `docs/ALEXANDRIA-DAG-v1.md`, grafo epistemológico que separa fuentes, afirmaciones, interpretaciones, hipótesis y estados provisionales.
+- Se añadió `docs/ALEXANDRIA-SUBSTACK-DRAFT.md`, borrador editorial que mantiene explícitos los límites del expediente.
+- Se registró la distinción entre Orosio 6.15.31 (libros en edificios próximos durante la guerra de César) y 6.15.32 (armarios en templos vaciados en el tiempo de Orosio).
+- Se incorporó la observación de Rohmann 2020 sobre la lectura manuscrita de Séneca (40.000) y la enmienda moderna a 400.000 basada en Orosio; no se cuenta como corroboración independiente.
+- Se añadió la línea de Rohmann 2020 sobre la posible continuidad del Museion hasta 391, diferenciándola de la tesis desarrollada en 2022.
+- Se marcó la evaluación de Swete sobre Tertuliano como referencia pendiente de cotejo de página y contexto.
+- No se modificaron las definiciones fundacionales de Matemáticas del error ni se afirma que el marco sea una metodología histórica validada. HYP-001 permanece NO RESUELTA.
+
 ## 2026-11-25 — Piloto de indicadores sintéticos MIOD-001
 - Se añadió `EXPERIMENTS/MIOD-001-WATER/SYNTHETIC/` con una implementación reproducible en NumPy de correlación de Pearson y distancia-correlación muestral sesgada, generadores sintéticos C0-C6, calibración nula con el mismo proceso generador de datos (DGP), evaluación con datos reservados, métricas de confusión y pruebas unitarias.
 - Se corrigió C6 para comparar dos mecanismos no lineales pares distintos, X² y X⁴, cuyas correlaciones de Pearson poblacionales con X simétrica son cero; la dCor se evalúa, no se presupone que los distinga.

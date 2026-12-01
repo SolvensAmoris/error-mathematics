@@ -39,6 +39,7 @@ Estas son definiciones de trabajo; no afirman que todo error o fallo tenga una �
 
 - **MIOD-001 (nombre de trabajo):** cambios de organización en un sistema de agua sometido a vibración controlada. MIOD es provisional y no constituye una teoría matemática establecida.
 - **Da Vinci Bridge:** ensamblaje de troncos matemáticos, con los casos piloto DB-001 a DB-004.
+- **HYP-001 — Caso histórico de Alejandría:** análisis exploratorio de identidad institucional, traslado material, colecciones sucesoras y atribución retrospectiva. Es el primer caso histórico aplicado al marco; no afirma que el método constituya una teoría historiográfica validada.
 
 ## Mapa del repositorio
 
@@ -56,6 +57,8 @@ Estas son definiciones de trabajo; no afirman que todo error o fallo tenga una �
 - `MATHEMATICAL_MODEL/`: definiciones formales y modelos candidatos.
 - `EVIDENCE/`: registro de evidencia y procedencia.
 - `FAILED_HYPOTHESES/`: hipótesis rechazadas, no respaldadas o reemplazadas.
+- `docs/ALEXANDRIA-DAG-v1.md`: grafo epistemológico del caso histórico de Alejandría.
+- `docs/ALEXANDRIA-SUBSTACK-DRAFT.md`: borrador editorial derivado del expediente, sujeto a revisión de fuentes.
 - `CHANGELOG.md`: registro fechado de cambios.
 
 ## Integridad de la investigación
@@ -63,3 +66,5 @@ Estas son definiciones de trabajo; no afirman que todo error o fallo tenga una �
 Una hipótesis no es evidencia. Una simulación no es una observación física. La correlación por sí sola no demuestra causalidad. Una medición está condicionada por el instrumento, la calibración, el procedimiento y el modelo. Conservar las observaciones originales y registrar exclusiones y desviaciones.
 
 No se ha establecido ninguna nueva ley universal. Las definiciones formales, las medidas operativas, los criterios preregistrados y los resultados reproducibles siguen pendientes. DB-001 y DB-002 reconstruyen teoremas conocidos; DB-003 registra una consecuencia válida sobre órbitas y un contraejemplo a una conjetura más fuerte; DB-004 registra una extensión conocida a grupos finitos del argumento de suma prefija modular e identifica el papel de los inversos. No se afirma novedad matemática.
+
+El caso histórico HYP-001 es una aplicación exploratoria de disciplina comparativa y control de inferencias. No traslada automáticamente definiciones matemáticas al pasado ni convierte una analogía en prueba.
