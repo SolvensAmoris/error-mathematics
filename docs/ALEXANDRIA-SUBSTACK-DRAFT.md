@@ -99,5 +99,16 @@ Mientras no distingamos esas posibilidades, «la Biblioteca de Alejandría» seg
 
 ---
 
+### Referencias para la versión editorial
+- César, *Bellum Civile* III.111.
+- Séneca, *De tranquillitate animi* 9.5.
+- Dión Casio 42.38.2; Plutarco, *Caesar* 49.6.
+- Tertuliano, *Apologeticum* 18.8.
+- Orosio, *Historiae adversus paganos* 6.15.31–32.
+- Rohmann, Dirk. «The Destruction of the Serapeum of Alexandria, Its Library, and the Immediate Reactions». *Klio* 104, n.º 1 (2022): 334–362. https://doi.org/10.1515/klio-2021-0021
+- Rohmann, Dirk. *Christianity, Book-Burning and Censorship in Late Antiquity: Studies in Text Transmission*. De Gruyter, 2020, cap. 6, §6.3.
+- Bagnall, Roger S. «Alexandria: Library of Dreams». *Proceedings of the American Philosophical Society* 146, n.º 4 (2002): 348–362.
+- Swete, Henry Barclay. *An Introduction to the Old Testament in Greek*. Cambridge, 1914. La página y el contexto exactos de la observación sobre Tertuliano quedan pendientes de cotejo.
+
 ### Nota metodológica
 Este texto presenta una reconstrucción provisional, no una resolución definitiva. Las fuentes antiguas se citan según los pasajes indicados; las interpretaciones modernas se atribuyen a sus autores. El expediente mantiene abiertas las hipótesis de continuidad institucional, traslado material, colección sucesora y atribución retrospectiva. La ausencia de evidencia no se utiliza como prueba de inexistencia, y ninguna hipótesis se promueve más allá de lo que permiten sus fuentes.
