@@ -6,7 +6,7 @@
 **Protocolo principal:** `EXPERIMENTS/MIOD-001-WATER/protocol.md` v0.1; este anexo no modifica el protocolo.  
 **SHA del archivo del protocolo principal:** `fd5b203545a87af4f546cd946951df2a5ccfd3ba`  
 **HEAD principal al crear el anexo:** `4f69be0b484cc99d313557c251683b0a5f48f624`  
-**Registrado por:** Luis Burciaga, mediante Zorra
+**Registrado por:** Luis Alberto Burciaga Miker.
 
 ## Referencia externa (únicamente)
 
