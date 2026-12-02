@@ -1,6 +1,6 @@
 # Matemáticas del error
 
-Investigación sobre el error, la invariancia, el fallo, la observación y las transformaciones relacionales.
+Investigación sobre el error, la invariancia, el fallo, la observación y las transformaciones relacionales, por Luis Alberto Burciaga Miker.
 
 **Estado:** programa de investigación fundacional. Los conceptos y las hipótesis son provisionales.
 
