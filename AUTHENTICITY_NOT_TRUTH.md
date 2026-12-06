@@ -102,7 +102,66 @@ Durante una auditoría, preguntar:
 
 Una respuesta afirmativa identifica una inferencia que requiere evidencia adicional. En los casos 1–3, puede constituir una violación de AUTHENTICITY ≠ TRUTH; en el caso 5, de REPRESENTATION ≠ STATE. El caso 4 exige además revisar la separación entre autenticación y autorización.
 
-## 9. Estado de implementación
+## 9. Correspondencia técnica externa: identidad, autorización y ejecución
+
+Esta sección registra literatura técnica relacionada con la separación entre autenticación, autorización y capacidad de producir efectos. Su función es establecer correspondencias externas y límites de evidencia. No constituye una validación integral de StarkCore ni demuestra que sus principios estén implementados.
+
+### 9.1. Fuente principal: Delegation Without Trust
+
+**Referencia:** Panduranga Sai Varma Dantuluri y Jyotirmoy Sundi, *Delegation Without Trust: An Empirical Gap Analysis of Identity, Authorization, and Runtime Governance in Multi-Agent LLM Systems*, arXiv:2609.00267, enviado el 31 de agosto de 2026.  
+https://arxiv.org/abs/2609.00267
+
+**Contenido inscrito:** el trabajo formula un modelo de amenazas con cuatro adversarios: confused deputy, robo y replay de tokens, escalada de privilegios mediante prompt injection y subagentes comprometidos. Deriva ocho requisitos de seguridad y examina LangGraph, CrewAI, AutoGen y el modelo de autorización de MCP.
+
+**Resultados reportados por los autores:** el broker de autorización evaluado bloqueó las cuatro amenazas del modelo; resistió once ataques dirigidos; aceptó cero de 200,000 tokens falsificados; y limitó las acciones alcanzables por un subagente comprometido a una media de 1.5, frente a 8,100 bajo delegación mediante bearer token, en 2,000 escenarios aleatorizados.
+
+**Alcance real de la evidencia:** los resultados corresponden a una implementación de referencia separada, un entorno de prueba y un modelo abstracto de acciones. El broker no fue integrado de extremo a extremo en los cuatro frameworks ni evaluado con un modelo activo. Los resultados son evidencia experimental reportada y descrita, pero no una prueba universal de seguridad ni una replicación independiente. El propio trabajo reconoce supuestos sobre la infraestructura de broker y las identidades de workload.
+
+**Conflicto de interés:** los autores están vinculados a VotalAI y el artículo indica que los principios también se realizan en el producto LLM Shield de esa empresa. Esta relación comercial debe declararse al valorar el trabajo. No invalida por sí misma el diseño experimental; sí impide describirlo como validación independiente.
+
+**Correspondencia con StarkCore:** el estudio ofrece respaldo técnico directo a la necesidad de separar identidad, delegación y autorización aplicada fuera del modelo. No demuestra la equivalencia entre autenticidad y verdad. Su correspondencia con AUTHENTICITY ≠ TRUTH es indirecta: una credencial auténtica no basta para establecer que una acción esté autorizada ni que su ejecución sea legítima.
+
+### 9.2. Fuente conceptual: Computation Is Not Authority
+
+**Referencia:** Sangam Das, *Computation Is Not Authority: Hardware-Enforced Execution-Finality for Agentic AI, MCP Tool Calls, and Industrial Agents*, Internet-Draft draft-das-hardware-enforced-execution-finality-02, 9 de septiembre de 2026.  
+https://datatracker.ietf.org/doc/html/draft-das-hardware-enforced-execution-finality-02
+
+El borrador distingue autenticación, pertenencia a un sandbox, allowlisting de conectores, permisos de sesión y aprobación del modelo de la autoridad para producir una consecuencia concreta. Propone mantener una acción candidata en estado no efectivo hasta que una autoridad acotada sea verificada en el límite de ejecución.
+
+**Clasificación:** propuesta arquitectónica normativa, no estándar aprobado ni evidencia empírica independiente. El propio Datatracker declara que es un Internet-Draft individual, no respaldado por el IETF y sin estatus formal en su proceso de estándares. El documento describe una implementación de referencia y pruebas; esas afirmaciones deben atribuirse a sus autores y no confundirse con certificación de hardware ni con adopción normativa.
+
+**Correspondencia con StarkCore:** alta en el plano conceptual, especialmente con DETECT ≠ VERIFY ≠ AUTHORIZE ≠ EXECUTE y VALID ≠ AUTHORIZED. No es una fuente de corroboración experimental de AUTHENTICITY ≠ TRUTH.
+
+### 9.3. Fuente empírica complementaria: MCP-Secure
+
+**Referencia:** *MCP-Secure: A Runtime Access Control Layer for Privilege-Aware LLM Agent Tooling*, IEEE Open Journal of the Computer Society, vol. 7, pp. 504–513, publicado el 12 de febrero de 2026. DOI: 10.1109/OJCS.2026.3664314.  
+https://doi.org/10.1109/OJCS.2026.3664314
+
+El artículo describe una capa de mediación en tiempo de ejecución con acceso acotado, valores predeterminados de solo lectura y elevación de privilegios sujeta a aprobación. Reporta una evaluación de 1,080 ejecuciones en tareas de gestión de repositorios, varios modelos y simulaciones adversariales.
+
+**Clasificación:** evidencia experimental reportada para controles de acceso en MCP dentro del entorno evaluado. No prueba por sí sola la seguridad de MCP en general ni la tesis completa de StarkCore.
+
+### 9.4. Fuentes periféricas y exclusiones
+
+Otros trabajos sobre guardrails multiagente y taxonomías de riesgos MCP pueden aportar contexto. No se incorporan aquí cifras de AgentShield ni conclusiones del SoK de 2025 como evidencia de apoyo: sus registros, métodos y límites requieren cotejo primario específico antes de asignarles una clasificación.
+
+### 9.5. Veredicto de correspondencia
+
+| Proposición | Clasificación |
+|---|---|
+| Identidad y autorización son propiedades distintas | CORRESPONDENCIA TÉCNICA RESPALDADA |
+| La mediación externa al modelo puede limitar acciones delegadas en el entorno probado | RESULTADO EXPERIMENTAL REPORTADO |
+| Las métricas de Delegation Without Trust tienen replicación independiente | NO ESTABLECIDO |
+| El Internet-Draft es un estándar aprobado por IETF | NO. ES UN BORRADOR INDIVIDUAL |
+| La literatura demuestra AUTHENTICITY ≠ TRUTH | NO DIRECTAMENTE |
+| La literatura demuestra REPRESENTATION ≠ STATE | NO. LA CORRESPONDENCIA ES INDIRECTA |
+| StarkCore implementa estos controles | NO. CONCEPTUAL / NOT IMPLEMENTED |
+
+**Conclusión:** la literatura examinada muestra que la separación entre identidad, autorización y ejecución corresponde a un problema de seguridad concreto y susceptible de evaluación adversarial. No valida la arquitectura completa de StarkCore, no demuestra sus componentes y no convierte una restricción epistemológica en un mecanismo de autorización. La relación debe conservarse como correspondencia técnica externa, no como prueba de equivalencia.
+
+---
+
+## 10. Estado de implementación
 
 **ESTADO:** CONCEPTUAL / NOT IMPLEMENTED
 
