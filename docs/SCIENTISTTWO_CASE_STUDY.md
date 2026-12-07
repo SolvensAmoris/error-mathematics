@@ -4,7 +4,7 @@
 **Autor del expediente:** Luis Alberto Burciaga Miker  
 **Proyecto:** Solvens Amoris · error-mathematics  
 **Tipo:** estudio de caso documental y empírico preliminar; no es una especificación normativa  
-**Versión:** v0.2 · auditoría del agregado de mejora y denominador  
+**Versión:** v0.3 · reconstrucción de unidad de análisis, criterio de éxito y trazabilidad  
 **Estado:** BORRADOR AUDITADO / VERIFICACIÓN ABIERTA  
 **Fecha de corte:** 7 de diciembre de 2026  
 **Idioma:** español; términos técnicos en inglés cuando forman parte de una distinción.
@@ -56,9 +56,9 @@ El dominio empírico evaluado no equivale a toda la ciencia. El artículo report
 | A2 | El problema inicial lo proporciona un experto humano | Autores, F1 | INSCRITO | No es generación autónoma del objetivo científico |
 | A3 | La evaluación principal abarca 107 problemas derivados de trabajos de ML en ICLR, ICML y NeurIPS | Autores, F1 | INSCRITO | No representa todas las disciplinas ni una muestra aleatoria de toda la ciencia |
 | A4 | El sistema reporta mejora sobre el baseline humano en 86 de 107 problemas (80.4 %) | Autores, F1/F2 | INSCRITO | La auditoría independiente de los 107 resultados no está establecida aquí |
-| A5 | El artículo reporta una ganancia relativa media de 25.2 % frente a los baselines humanos, calculada sobre los casos exitosos | Autores, F1, tabla 4 y texto comparativo | INSCRITO | No es la mejora media de los 107 problemas intentados; la definición operacional por métrica y la reconstrucción independiente siguen pendientes |
-| A6 | El artículo reporta una mediana de ganancia de 7.7 % para ScientistTwo en el mismo conjunto de casos exitosos | Autores, F1, tabla 4 | INSCRITO | La mediana describe el centro de la distribución de ganancias exitosas, no el desempeño de los 107 problemas ni la dispersión completa |
-| A7 | Para la comparación de ganancias de la tabla 4, los autores indican que extrajeron los valores de las tablas principales diez veces mediante Gemini 3.6 Flash y promediaron las extracciones | Autores, F1, texto posterior a tabla 4 | INSCRITO | No se especifica allí el procedimiento exacto de normalización por tarea ni se aporta en ese pasaje una reconstrucción independiente desde datos crudos |
+| A5 | La tabla 4 reporta una ganancia relativa media de 25.2 % para ScientistTwo sobre los casos exitosos (86); la tabla identifica ese resultado como comparación de ganancias frente a AutoSOTA | Autores, F1, tabla 4 y párrafo posterior | INSCRITO | No es una media sobre los 107 problemas. El artículo no expone en ese pasaje la fórmula operacional completa por tarea ni los valores crudos para recalcularla |
+| A6 | La tabla 4 reporta una mediana de ganancia de 7.7 % para ScientistTwo sobre los mismos 86 casos exitosos tabulados | Autores, F1, tabla 4 | INSCRITO | La mediana no describe los 107 problemas ni revela por sí sola la distribución completa, los extremos o la influencia de outliers |
+| A7 | Para la comparación de ganancias presentada en la tabla 4, los autores indican que extrajeron los valores de las tablas principales diez veces mediante Gemini 3.6 Flash y promediaron las extracciones | Autores, F1, párrafo posterior a tabla 4 | INSCRITO | El procedimiento se refiere explícitamente a esa comparación; no debe generalizarse a otras tablas, métricas o auditorías. Tampoco equivale a una reproducción desde datos crudos |
 | A8 | El ciclo de revisión simulado utiliza ScholarPeer y agentes de refutación/meta-revisión | Autores, F1 | INSCRITO | No es revisión editorial externa ni aceptación formal de una conferencia |
 | A9 | Los porcentajes de aceptación reportados son 91.9 % con ScholarPeer y 72.1 % con Stanford Agentic Reviewer | Autores, F1/F2 | INSCRITO | Son resultados de evaluadores automatizados; ScholarPeer además participa en el refinamiento del manuscrito |
 | A10 | Stanford Agentic Reviewer se describe como evaluador retenido, no usado durante el desarrollo | Autores, F1 | INSCRITO | La independencia, calibración y validez del evaluador requieren examen adicional |
@@ -68,6 +68,10 @@ El dominio empírico evaluado no equivale a toda la ciencia. El artículo report
 | A14 | El sistema requiere en promedio 2–3 días y un coste medio reportado de USD 3,765 por ciclo en el análisis de 33 problemas NeurIPS | Autores, F1 | INSCRITO | No generalizar a los 107 problemas ni a otros entornos sin desglose |
 | A15 | El artículo demuestra aceptación formal de artículos generados por ScientistTwo en ICLR, ICML o NeurIPS | No se encontró evidencia en F1/F2 consultados | NO ESTABLECIDO | Comparar puntuaciones con artículos aceptados no significa que los artículos generados hayan sido aceptados |
 | A16 | Los resultados han sido reproducidos de forma independiente por un equipo externo | No establecido en las fuentes consultadas | NO ESTABLECIDO | Requiere réplica externa con artefactos y procedimientos accesibles |
+| A17 | La sección 3.2 define una decisión de éxito operacional para una idea: se escala si supera consistentemente el baseline en el subconjunto; si no alcanza `Good` dentro del presupuesto de ingeniería, se clasifica como `Bad` y se descarta | Autores, F1, §3.2 | INSCRITO | Describe el filtro de ideas dentro del pipeline, pero no ofrece una taxonomía caso por caso para los 107 problemas ni explica por sí sola todos los 21 no exitosos |
+| A18 | La evaluación completa de una idea `Good` se escala al benchmark completo y produce una decisión terminal del Full-Set Critic/Engineer | Autores, F1, §3.2 | INSCRITO | El texto metodológico no publica en el pasaje consultado los logs individuales de las 107 ejecuciones |
+| A19 | El artículo reporta 86 resultados exitosos de 107 problemas, pero no clasifica individualmente los 21 restantes en fallo de ejecución, ejecución completada sin superar baseline o exclusión metodológica | F1, tablas y secciones consultadas | LIMITADO / NO ESTABLECIDO | No asignar una causa ni imputarles 0 % sin evidencia caso por caso |
+| A20 | La coincidencia entre 86 artículos listados en el sitio y 86 resultados exitosos no establece por sí sola una correspondencia referencial 1-a-1 con 86 de los 107 problemas | F1/F2, catálogo y tablas públicas consultadas | NO ESTABLECIDO | Se necesita identificador cruzado entre problema de entrada, corrida/artefacto y artículo generado |
 ---
 
 ## 4. Revisión por pares: distinción central
@@ -95,6 +99,8 @@ No debe afirmarse que no hubo revisión humana en absoluto. Tampoco debe afirmar
 | D4 | “Fully verified” vs. auditoría post hoc reportada por los propios autores | La existencia de cuatro controles no establece por sí sola independencia externa | Identificar quién ejecutó cada auditoría, acceso a artefactos y repetición externa |
 | D5 | 91.9 % / 72.1 % de aceptación vs. aceptación en venues | Son tasas calculadas por evaluadores automatizados, no decisiones de comités de programa | No usar “aceptado por ICLR/ICML/NeurIPS” sin evidencia editorial |
 | D6 | Evaluación humana de 33 artículos vs. generalización a 86/107 | La evaluación humana cubre una fracción del conjunto y una fuente específica de problemas | Verificar selección de 33 artículos, distribución de revisores, ceguera y protocolo |
+| D7 | 107 problemas de entrada vs. 86 artículos/resultados publicados | El paper usa “problems”, “papers” y “successfully generated papers” en distintos pasajes; la tabla 3 aclara que # Papers es el número de artículos generados, mientras que el texto reporta 86/107 problemas | No inferir identidad 1-a-1 sin IDs explícitos; construir cruce por identificador y artefacto |
+| D8 | 21 problemas sin resultado exitoso reportado | §3.2 describe el descarte de ideas `Bad` tras el filtro por subconjunto, pero no asigna a cada uno de los 21 una causa final individual | Recuperar logs, tabla de exclusiones y estados por problema; separar fallo técnico, no-superación del baseline y exclusión metodológica |
 
 ---
 
@@ -143,6 +149,55 @@ Estas dimensiones se usan aquí como preguntas de auditoría, no como principio 
 
 ---
 
+## 8.1. Reconstrucción 107 → 86 + 21
+
+### Unidad de análisis y criterio de éxito
+
+El artículo denomina al conjunto 107 *scientific problems* o *research challenges*. En el pipeline (§3.2), el sistema primero reproduce el baseline en un subconjunto; después un `Subset Critic Agent` clasifica la idea como `Bad`, `Good` o `Engineer`. `Good` significa que la idea supera consistentemente el baseline en el subconjunto y puede escalarse. Si el presupuesto de ingeniería se agota sin alcanzar `Good`, la idea se designa `Bad` y se descarta. Las ideas `Good` se ejecutan sobre el benchmark completo y pasan por validación final.
+
+Esto documenta un criterio operativo de selección de ideas, pero no constituye una clasificación exhaustiva de los 107 problemas. En particular, el paper no publica en las secciones y tablas consultadas una tabla de los 21 restantes con estado terminal individual. No es posible saber, solo con el agregado 86/107, cuántos fueron fallos técnicos, ejecuciones completadas que no superaron el baseline o exclusiones metodológicas.
+
+### Qué significa el 25.2 %
+
+La tabla 4 declara que informa el número de tareas exitosas y las ganancias de rendimiento *across successful cases*. Para ScientistTwo muestra 86 casos, mediana 7.7 % y media 25.2 %. Por tanto, el 25.2 % y el 7.7 % corresponden al subconjunto exitoso tabulado, no al conjunto completo de 107 problemas. La media es una agregación de ganancias relativas por tarea; el texto disponible no proporciona la fórmula completa, los valores crudos de cada caso ni suficiente detalle para recalcularla de forma independiente.
+
+El párrafo posterior a la tabla 4 indica que, para extraer sistemáticamente las ganancias de las tablas principales en esa comparación, los autores las parsearon diez veces con Gemini 3.6 Flash y promediaron las extracciones. Este procedimiento queda acotado a la comparación descrita; no se debe presentar como método universal de todo el paper ni como réplica independiente.
+
+### Correspondencia entre problemas y artículos
+
+La tabla 3 aclara que la columna `# Papers` representa artículos de referencia evaluados o artículos generados con éxito. El sitio oficial presenta 86 artículos en su catálogo, mientras que el paper describe 107 problemas de investigación y 86 éxitos. La igualdad numérica es compatible con una correspondencia, pero no la demuestra. En los artefactos públicos inspeccionados no se ha establecido un índice completo que conecte, para cada caso, el ID del problema de entrada, la ejecución, el repositorio/código y el PDF del artículo generado.
+
+**Estado de trazabilidad:** INCOMPLETA. No afirmar una correspondencia 1-a-1 entre 107 problemas y 86 PDFs hasta recuperar un crosswalk explícito.
+
+### Matriz de clasificación disponible
+
+| Grupo | Conteo | Qué puede afirmarse | Estado |
+|---|---:|---|---|
+| Resultados exitosos reportados | 86 | El paper reporta 86/107; tabla 4 calcula ganancias sobre casos exitosos | INSCRITO |
+| Restantes sin éxito reportado | 21 | Diferencia aritmética 107 − 86; el paper consultado no ofrece desglose individual | INSCRITO como conteo; causa NO ESTABLECIDA |
+| Fallo de ejecución | No desglosado | No se puede asignar cantidad | NO ESTABLECIDO |
+| Ejecución completada sin superar baseline | No desglosado | No se puede asignar cantidad | NO ESTABLECIDO |
+| Exclusión metodológica | No desglosado | No se puede asignar cantidad | NO ESTABLECIDO |
+
+No se asigna 0 % de ganancia a los 21 restantes. Esa imputación exigiría conocer su estado, la métrica aplicable y la regla de tratamiento de fallos/exclusiones.
+
+### Reproducción: dos niveles que no deben confundirse
+
+- **Recalcular desde tablas publicadas:** requiere valores por tarea, dirección de optimización y fórmula de normalización. La tabla agregada no basta.
+- **Reproducir desde datos y código:** requiere repositorios/versiones, datasets, dependencias, configuraciones, semillas, logs y acceso a los entornos pertinentes. Que el sitio afirme auditorías de integridad no sustituye una réplica independiente.
+
+### Huecos concretos para cerrar la trazabilidad
+
+- [ ] Obtener un listado identificable de los 107 problemas de entrada.
+- [ ] Obtener un listado de los 86 PDFs con título, ID de problema de origen y artefactos de ejecución.
+- [ ] Construir el cruce problema → ejecución → código/logs → artículo; registrar ausencias y duplicados.
+- [ ] Recuperar para los 21 casos su estado terminal y motivo documentado.
+- [ ] Recuperar ganancias por tarea, métrica original, dirección (maximizar/minimizar), baseline y valor final.
+- [ ] Recalcular media y mediana sobre los 86 valores y comprobar la extracción tabular repetida.
+- [ ] Solo después, evaluar análisis de sensibilidad sobre el conjunto de 107 con reglas explícitas para fallos y exclusiones.
+
+---
+
 ## 9. Tesis provisional
 
 ScientistTwo presenta evidencia reportada de automatización avanzada de investigación computacional en aprendizaje automático: generación y refinamiento de hipótesis, experimentación, ablaciones, escritura y revisión automatizada. El artículo añade una evaluación humana acotada de 33 manuscritos por nueve revisores, cuyos resultados comparativos muestran paridad global con manuscritos humanos y una ventaja humana ligera en rigor metodológico.
@@ -159,6 +214,7 @@ La publicación social transforma ese conjunto heterogéneo de resultados en la 
 |---|---|---|
 | v0.1 | 7 dic 2026 | Inventario inicial de fuentes, extracción de afirmaciones, distinción entre revisión automatizada y humana, discrepancias, dimensiones y protocolo de verificación. |
 | v0.2 | 7 dic 2026 | Auditoría documental del agregado de mejora: 25.2 % de ganancia media y 7.7 % de mediana sobre 86 casos exitosos; se distingue ese subconjunto de los 107 problemas evaluados, se registra el método de extracción tabular repetida declarado por los autores y se mantienen abiertas la fórmula por tarea, la distribución y la réplica independiente. |
+| v0.3 | 7 dic 2026 | Se reconstruye el criterio `Good`/`Bad` del §3.2; se distingue la unidad problema/artículo; los 21 casos quedan sin clasificación individual; se declara incompleta la trazabilidad 107→86 y se añaden requisitos de cruce problema→ejecución→código→PDF. |
 
 ---
 
