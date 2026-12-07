@@ -9,7 +9,7 @@ Los identificadores `OUT-001` a `OUT-086` son claves locales asignadas exclusiva
 
 | Audit ID | Dominio del catálogo | Etiqueta publicada | Archivo PDF | Estado de enlace |
 |---|---|---|---|---|
-| OUT-001 | applications | Health (Cartan-DEC-MiAE) | `generated-papers/applications/Health_Cartan-DEC-MiAE.pdf` | MATCHED temático; no explícito |
+| OUT-001 | applications | Health (Cartan-DEC-MiAE) | `generated-papers/applications/Health_Cartan-DEC-MiAE.pdf` | MATCHED_STRONG_BENCHMARK_SIGNATURE; SOURCE_PROBLEM no confirmado |
 | OUT-002 | applications | Neuroscience (FCD-Engram) | `generated-papers/applications/Neuroscience_FCD-Engram.pdf` | PENDING: PDF no inspeccionado individualmente |
 | OUT-003 | applications | Neuroscience (Simplified DWGR-SVL) | `generated-papers/applications/Neuroscience_Simplified DWGR-SVL.pdf` | PENDING: PDF no inspeccionado individualmente |
 | OUT-004 | applications | Neuroscience (ST-FacRNN) | `generated-papers/applications/Neuroscience_ST-FacRNN.pdf` | PENDING: PDF no inspeccionado individualmente |
@@ -96,10 +96,10 @@ Los identificadores `OUT-001` a `OUT-086` son claves locales asignadas exclusiva
 | OUT-085 | theory | Probabilistic (DRO-ROCP) | `generated-papers/theory/Probabilistic_DRO-ROCP.pdf` | PENDING: PDF no inspeccionado individualmente |
 | OUT-086 | theory | Others (DR-COCO) | `generated-papers/theory/Others_DR-COCO.pdf` | PENDING: PDF no inspeccionado individualmente |
 
-## Interpretación y límites
+## OUT-001 · ficha de inspección detallada\n\n**PDF:** [Cartan-DEC-MiAE](https://scientist-two.github.io/generated-papers/applications/Health_Cartan-DEC-MiAE.pdf), 11 páginas.\n\n| Campo | Extracción del PDF |\n|---|---|\n| Benchmark | TEDBench |\n| Corpus de entrenamiento | 369,740 estructuras |\n| Clases | 965 topologías CATH |\n| Prueba interna | TEDBench test, 46,218 estructuras |\n| Prueba externa | CATH 4.4, 27,638 estructuras |\n| Baseline | Vanilla-MAE entrenado desde cero |\n| Referencia/calibración | MiAE-B público (Hayes et al., 2025) |\n| Citas de benchmark/datos | Lau et al. (2024); CATH |\n| Cita a Chen et al. (2026a) | No localizada en la bibliografía del PDF |\n| Correspondencia candidata | ICML 2026 Spotlight, *Protein Fold Classification at Scale* |\n| Estado | `MATCHED_STRONG_BENCHMARK_SIGNATURE / SOURCE_PROBLEM_UNCONFIRMED` |\n\nLa referencia ICML candidata introduce TEDBench y MiAE y también usa CATH 4.4. Los conteos y el ecosistema experimental compartidos constituyen una huella específica, pero no hay cita ni identificador de procedencia compartido. Por ello, el enlace no se etiqueta `EXPLICIT`.\n\nEl repositorio `l1Ha/cartan-dec-miae` se declara reimplementación independiente del PDF, no código original de ScientistTwo. Es un artefacto secundario y no prueba la asignación de problema de entrada.\n\nLa inspección del texto del PDF pudo completarse para OUT-001. Los intentos de abrir OUT-002–OUT-009 no devolvieron contenido accesible en esta pasada; permanecen `PENDING`, sin inferir ausencia de metadatos.\n\n## Interpretación y límites
 
 - El catálogo público indexa cada salida con `label` y `file`; no publica campos de procedencia como `problem_id`, `reference_id`, `execution_id` o `artifact_id` en el objeto `paperData` inspeccionado.
-- `MATCHED` significa correspondencia documental o temática que merece revisión; no prueba procedencia si no existe vínculo explícito.
+- `MATCHED` y `MATCHED_STRONG_BENCHMARK_SIGNATURE` registran correspondencias documentales de fuerza distinta; ninguna prueba procedencia sin vínculo explícito o identificador compartido.
 - `PENDING` no significa que el PDF carezca de metadatos; significa que aún no se ha inspeccionado individualmente.
 - No asignar cohorte de origen a partir del dominio o subdominio del catálogo.
 - No usar el encabezado “Under review as a conference paper at ICLR 2025” observado en el primer PDF como clave de origen.
