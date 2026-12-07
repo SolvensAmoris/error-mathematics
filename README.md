@@ -58,7 +58,7 @@ Estas son definiciones de trabajo; no afirman que todo error o fallo tenga una �
 - `MATHEMATICAL_MODEL/`: definiciones formales y modelos candidatos.
 - `EVIDENCE/`: registro de evidencia y procedencia.
 - `FAILED_HYPOTHESES/`: hipótesis rechazadas, no respaldadas o reemplazadas.
-- `docs/SCIENTISTTWO_CASE_STUDY.md`: estudio de caso preliminar sobre ScientistTwo; distingue revisión automatizada, evaluación humana y aceptación editorial formal; reconstruye el criterio de éxito, delimita el 25.2 % a los 86 casos exitosos, incorpora el desglose agregado 4/5 ICLR, 33/38 NeurIPS y 49/64 ICML, y mantiene incompleta la trazabilidad individual entre las 107 referencias y las 86 salidas. No es una especificación normativa.
+- `docs/SCIENTISTTWO_CASE_STUDY.md`: estudio de caso preliminar sobre ScientistTwo; distingue revisión automatizada, evaluación humana y aceptación editorial formal; reconstruye el criterio de éxito, delimita el 25.2 % a los 86 casos exitosos, incorpora el desglose agregado 4/5 ICLR, 33/38 NeurIPS y 49/64 ICML, registra el inventario público de 86 PDFs y una primera coincidencia temática no explícita, y mantiene incompleta la trazabilidad individual entre las 107 referencias y las 86 salidas. No es una especificación normativa.
 - `docs/ALEXANDRIA-DAG-v1.md`: grafo epistemológico del caso histórico de Alejandría.
 - `docs/ALEXANDRIA-SUBSTACK-DRAFT.md`: borrador editorial derivado del expediente, sujeto a revisión de fuentes.
 - `CHANGELOG.md`: registro fechado de cambios.
