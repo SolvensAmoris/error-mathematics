@@ -43,7 +43,7 @@ Estas son definiciones de trabajo; no afirman que todo error o fallo tenga una �
 
 ## Mapa del repositorio
 
-- `CASE_STUDY_METR_ANTHROPIC.md`: estudio de caso empírico sobre tres relaciones de evaluación entre METR y Anthropic; borrador v0.2, no es una especificación normativa.
+- `CASE_STUDY_METR_ANTHROPIC.md`: estudio de caso empírico sobre tres relaciones de evaluación entre METR y Anthropic; v0.4, no es una especificación normativa.
 - `FOUNDATIONS.md`: declaración fundacional de investigación.
 - `PRINCIPLES.md`: principios metodológicos.
 - `ERROR_THEORY.md`: taxonomía de trabajo y agenda de formalización.
@@ -58,6 +58,7 @@ Estas son definiciones de trabajo; no afirman que todo error o fallo tenga una �
 - `MATHEMATICAL_MODEL/`: definiciones formales y modelos candidatos.
 - `EVIDENCE/`: registro de evidencia y procedencia.
 - `FAILED_HYPOTHESES/`: hipótesis rechazadas, no respaldadas o reemplazadas.
+- `docs/SCIENTISTTWO_CASE_STUDY.md`: estudio de caso preliminar sobre ScientistTwo; distingue revisión automatizada, evaluación humana y aceptación editorial formal. No es una especificación normativa.
 - `docs/ALEXANDRIA-DAG-v1.md`: grafo epistemológico del caso histórico de Alejandría.
 - `docs/ALEXANDRIA-SUBSTACK-DRAFT.md`: borrador editorial derivado del expediente, sujeto a revisión de fuentes.
 - `CHANGELOG.md`: registro fechado de cambios.
