@@ -1,5 +1,15 @@
 # Registro de cambios
 
+## 2026-12-07 — CASE STUDY: METR ↔ Anthropic v0.2
+- Se añadió `CASE_STUDY_METR_ANTHROPIC.md` como estudio de caso empírico provisional, separado de las especificaciones normativas.
+- Se distinguieron tres relaciones que no deben fusionarse: revisión documental de riesgos (F3), evaluación de aceleración de I+D con alto acceso pero sin acceso pleno de empleado (F2), y programa de evaluadores integrados anunciado por Anthropic (F1).
+- Se corrigió la atribución de los derechos de publicación: los términos de F2 no se trasladan al programa integrado F1.
+- Se verificó directamente en `We Must Pace the Frontier, Part 2` el contenido de los cinco principios, el experimento de 14 días y el retraso de seis semanas; se aclaró que no se detuvo la I+D interna de menor escala.
+- Se incorporaron las condiciones contractuales de F2, la cronología de redacciones, los límites de acceso, la cancelación de la verificación de asignación de cómputo, los conflictos de interés, el uso de Claude y las presiones informales descritas por METR.
+- Se añadió la política general F4 de METR sobre restricciones contractuales y derecho a divulgar esas restricciones.
+- Se mantuvo A-DIST-001 como candidata pendiente de validación, fuera de la especificación de StarkCore.
+- El expediente permanece BORRADOR AUDITADO / NO CERRADO; no se afirma generalización a otros laboratorios ni validación normativa.
+
 ## 2026-11-30 — HYP-001: primer caso histórico, Biblioteca de Alejandría
 - Se abrió `HYP-001-ALEXANDRIA-LIBRARY-IDENTITY.md` como hipótesis histórica exploratoria y no confirmada sobre continuidad institucional, traslado material, colección sucesora y atribución retrospectiva.
 - Se creó `EVD-001-ALEXANDRIA-SOURCE-REGISTER.md` para separar testimonios primarios, interpretaciones secundarias, estados de cotejo y dependencias textuales.
