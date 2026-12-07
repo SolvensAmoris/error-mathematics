@@ -1,5 +1,16 @@
 # Registro de cambios
 
+## 2026-12-07 — CASE STUDY: ScientistTwo v0.3
+- Se reconstruyó el criterio operativo `Good`/`Bad`/`Engineer` descrito en §3.2 del preprint: una idea se escala tras superar consistentemente el baseline en el subconjunto; agotado el presupuesto sin alcanzar `Good`, se descarta como `Bad`.
+- Se precisó que la tabla 4 reporta la media de 25.2 % y la mediana de 7.7 % sobre 86 casos exitosos, no sobre los 107 problemas de entrada.
+- Se acotó el procedimiento de extracción repetida con Gemini 3.6 Flash a la comparación de la tabla 4, sin generalizarlo a todo el artículo ni tratarlo como reproducción independiente.
+- Se separaron las unidades `problema de entrada`, `ejecución`, `artículo generado` y `PDF de catálogo`; la coincidencia 86/86 no se acepta como identidad referencial.
+- Se registró que el artículo no desglosa individualmente los 21 casos restantes entre fallo técnico, no-superación del baseline o exclusión metodológica.
+- Se declaró INCOMPLETA la trazabilidad 107→86 hasta disponer de un crosswalk explícito problema→ejecución→código/logs→artículo.
+- No se imputaron ganancias cero a los 21 casos ni se afirmó una réplica independiente.
+
+# Registro de cambios
+
 ## 2026-12-07 — CASE STUDY: ScientistTwo v0.1
 - Se añadió `docs/SCIENTISTTWO_CASE_STUDY.md` como expediente documental preliminar, separado de las especificaciones normativas.
 - Se inventariaron el preprint arXiv:2609.19644, el sitio del proyecto y la captura secundaria de X.
