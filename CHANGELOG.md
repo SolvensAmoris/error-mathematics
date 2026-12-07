@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## 2026-12-07 — CASE STUDY: ScientistTwo v0.4
+- Se incorporó el desglose de la tabla 3: ICLR 4/5, NeurIPS 33/38 e ICML Spotlight 49/64; la diferencia agregada es 1, 5 y 15, respectivamente (21 en total).
+- Se registró que el Apéndice A.1 enumera por título los 107 artículos de referencia en las tablas 12–14.
+- Se registró el inventario agregado del sitio: 86 salidas distribuidas en ocho dominios (15, 24, 14, 5, 10, 3, 9 y 6). Los dominios de salida no constituyen claves de unión con las cohortes de entrada por conferencia.
+- Se actualizó la trazabilidad a COHORT_COUNTS_VERIFIED / RECORD_LEVEL_MAPPING_INCOMPLETE: el desglose de los 21 es agregado, no individual; sus identidades y causas siguen sin establecerse.
+- Se añadieron A21–A22 y D9, y una sección de reconstrucción agregada por cohorte.
+- No se infirió una correspondencia 1-a-1 entre referencias de entrada y PDFs generados.
+
 ## 2026-12-07 — CASE STUDY: ScientistTwo v0.3
 - Se reconstruyó el criterio operativo `Good`/`Bad`/`Engineer` descrito en §3.2 del preprint: una idea se escala tras superar consistentemente el baseline en el subconjunto; agotado el presupuesto sin alcanzar `Good`, se descarta como `Bad`.
 - Se precisó que la tabla 4 reporta la media de 25.2 % y la mediana de 7.7 % sobre 86 casos exitosos, no sobre los 107 problemas de entrada.
