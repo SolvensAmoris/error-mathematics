@@ -4,7 +4,7 @@
 **Autor del expediente:** Luis Alberto Burciaga Miker  
 **Proyecto:** Solvens Amoris · error-mathematics  
 **Tipo:** estudio de caso documental y empírico preliminar; no es una especificación normativa  
-**Versión:** v0.3 · reconstrucción de unidad de análisis, criterio de éxito y trazabilidad  
+**Versión:** v0.4 · desglose por cohorte y reconstrucción parcial del universo 107→86  
 **Estado:** BORRADOR AUDITADO / VERIFICACIÓN ABIERTA  
 **Fecha de corte:** 7 de diciembre de 2026  
 **Idioma:** español; términos técnicos en inglés cuando forman parte de una distinción.
@@ -72,6 +72,8 @@ El dominio empírico evaluado no equivale a toda la ciencia. El artículo report
 | A18 | La evaluación completa de una idea `Good` se escala al benchmark completo y produce una decisión terminal del Full-Set Critic/Engineer | Autores, F1, §3.2 | INSCRITO | El texto metodológico no publica en el pasaje consultado los logs individuales de las 107 ejecuciones |
 | A19 | El artículo reporta 86 resultados exitosos de 107 problemas, pero no clasifica individualmente los 21 restantes en fallo de ejecución, ejecución completada sin superar baseline o exclusión metodológica | F1, tablas y secciones consultadas | LIMITADO / NO ESTABLECIDO | No asignar una causa ni imputarles 0 % sin evidencia caso por caso |
 | A20 | La coincidencia entre 86 artículos listados en el sitio y 86 resultados exitosos no establece por sí sola una correspondencia referencial 1-a-1 con 86 de los 107 problemas | F1/F2, catálogo y tablas públicas consultadas | NO ESTABLECIDO | Se necesita identificador cruzado entre problema de entrada, corrida/artefacto y artículo generado |
+| A21 | El Apéndice A.1 enumera por título los 107 artículos de referencia usados como benchmarks: 38 NeurIPS 2025, 5 ICLR 2026 y 64 ICML 2026 Spotlight | Autores, F1, tablas 12–14 | INSCRITO | Los títulos identifican el universo de referencia, no los IDs internos de ejecución ni los artículos nuevos generados |
+| A22 | La tabla 3 desglosa los artículos generados exitosamente por cohorte: 4/5 ICLR, 33/38 NeurIPS y 49/64 ICML Spotlight, total 86/107 | Autores, F1, tabla 3 | INSCRITO | Permite localizar aritméticamente 1, 5 y 15 casos sin salida exitosa por cohorte, pero no identificar cuáles son ni por qué no prosperaron |
 ---
 
 ## 4. Revisión por pares: distinción central
@@ -101,6 +103,7 @@ No debe afirmarse que no hubo revisión humana en absoluto. Tampoco debe afirmar
 | D6 | Evaluación humana de 33 artículos vs. generalización a 86/107 | La evaluación humana cubre una fracción del conjunto y una fuente específica de problemas | Verificar selección de 33 artículos, distribución de revisores, ceguera y protocolo |
 | D7 | 107 problemas de entrada vs. 86 artículos/resultados publicados | El paper usa “problems”, “papers” y “successfully generated papers” en distintos pasajes; la tabla 3 aclara que # Papers es el número de artículos generados, mientras que el texto reporta 86/107 problemas | No inferir identidad 1-a-1 sin IDs explícitos; construir cruce por identificador y artefacto |
 | D8 | 21 problemas sin resultado exitoso reportado | §3.2 describe el descarte de ideas `Bad` tras el filtro por subconjunto, pero no asigna a cada uno de los 21 una causa final individual | Recuperar logs, tabla de exclusiones y estados por problema; separar fallo técnico, no-superación del baseline y exclusión metodológica |
+| D9 | La tabla 3 permite desglosar los 21 casos no exitosos por cohorte, pero no por identidad individual | 1/5 ICLR, 5/38 NeurIPS y 15/64 ICML no aparecen entre los artículos generados con éxito | Recuperar el registro caso por caso; no interpretar el desglose agregado como clasificación causal |
 
 ---
 
@@ -165,7 +168,7 @@ El párrafo posterior a la tabla 4 indica que, para extraer sistemáticamente la
 
 ### Correspondencia entre problemas y artículos
 
-La tabla 3 aclara que la columna `# Papers` representa artículos de referencia evaluados o artículos generados con éxito. El sitio oficial presenta 86 artículos en su catálogo, mientras que el paper describe 107 problemas de investigación y 86 éxitos. La igualdad numérica es compatible con una correspondencia, pero no la demuestra. En los artefactos públicos inspeccionados no se ha establecido un índice completo que conecte, para cada caso, el ID del problema de entrada, la ejecución, el repositorio/código y el PDF del artículo generado.
+La tabla 3 aclara que la columna `# Papers` representa artículos de referencia evaluados o artículos generados con éxito. La tabla desglosa 4/5 para ICLR 2026, 33/38 para NeurIPS 2025 y 49/64 para ICML 2026 Spotlight. El Apéndice A.1 enumera por título los 107 artículos de referencia en las tablas 12–14. El sitio oficial presenta 86 artículos generados en ocho dominios, con conteos por dominio (Applications 15, Deep Learning 24, General ML 14, Optimization 5, Probabilistic 10, RL 3, Social Aspects 9 y Theory 6). Estos dos inventarios describen lados distintos del proceso: referencias de entrada por conferencia y resultados generados por dominio. No se ha establecido un índice completo que conecte cada referencia de entrada con el ID de ejecución, repositorio/código y PDF de salida.
 
 **Estado de trazabilidad:** INCOMPLETA. No afirmar una correspondencia 1-a-1 entre 107 problemas y 86 PDFs hasta recuperar un crosswalk explícito.
 
@@ -190,7 +193,7 @@ No se asigna 0 % de ganancia a los 21 restantes. Esa imputación exigiría conoc
 
 - [ ] Obtener un listado identificable de los 107 problemas de entrada.
 - [ ] Obtener un listado de los 86 PDFs con título, ID de problema de origen y artefactos de ejecución.
-- [ ] Construir el cruce problema → ejecución → código/logs → artículo; registrar ausencias y duplicados.
+- [ ] Construir el cruce referencia de entrada → problema/ID → ejecución → código/logs → artículo generado; registrar ausencias y duplicados.
 - [ ] Recuperar para los 21 casos su estado terminal y motivo documentado.
 - [ ] Recuperar ganancias por tarea, métrica original, dirección (maximizar/minimizar), baseline y valor final.
 - [ ] Recalcular media y mediana sobre los 86 valores y comprobar la extracción tabular repetida.
@@ -198,13 +201,13 @@ No se asigna 0 % de ganancia a los 21 restantes. Esa imputación exigiría conoc
 
 ---
 
-## 9. Tesis provisional
+## 8.2. Desglose agregado por cohorte y límite de identidad\n\nLa tabla 3 permite una reconstrucción aritmética que antes no estaba asentada en el expediente:\n\n- ICLR 2026: 5 artículos de referencia, 4 artículos generados exitosamente; diferencia agregada: 1.\n- NeurIPS 2025: 38 referencias, 33 salidas exitosas; diferencia agregada: 5.\n- ICML 2026 Spotlight: 64 referencias, 49 salidas exitosas; diferencia agregada: 15.\n\nEl Apéndice A.1 contiene listas nominales de los 107 artículos de referencia, distribuidos en las tablas 12–14. El sitio oficial declara 86 artículos generados en ocho dominios y muestra los conteos por dominio: Applications 15, Deep Learning 24, General ML 14, Optimization 5, Probabilistic 10, RL 3, Social Aspects 9 y Theory 6. Los conteos por conferencia clasifican las entradas; los conteos por dominio clasifican las salidas. No son claves de unión entre registros.\n\n**Resultado:** el expediente ahora puede identificar en qué cohorte se ubican los 21 casos agregados no exitosos, pero no puede identificar sus títulos/IDs ni atribuirles causas. Tampoco puede asociar cada uno de los 86 artículos de salida con una referencia concreta de entrada. La lista de 107 referencias no equivale a un listado de 107 ejecuciones, y el catálogo de 86 salidas no publica en el texto indexable un crosswalk de origen.\n\n**Estado actualizado:** `COHORT_COUNTS_VERIFIED / RECORD_LEVEL_MAPPING_INCOMPLETE`. La siguiente evidencia decisiva sería un manifiesto que contenga, por registro, referencia fuente, identificador del problema, estado terminal, identificador de ejecución, artefactos y PDF generado.\n\n---\n\n## 9. Tesis provisional
 
 ScientistTwo presenta evidencia reportada de automatización avanzada de investigación computacional en aprendizaje automático: generación y refinamiento de hipótesis, experimentación, ablaciones, escritura y revisión automatizada. El artículo añade una evaluación humana acotada de 33 manuscritos por nueve revisores, cuyos resultados comparativos muestran paridad global con manuscritos humanos y una ventaja humana ligera en rigor metodológico.
 
 La publicación social transforma ese conjunto heterogéneo de resultados en la afirmación simple de que el sistema «supera la revisión por pares». Esa formulación no conserva la distinción entre revisión simulada, evaluación automatizada, evaluación humana del estudio y aceptación editorial formal.
 
-**Conclusión provisional:** no se ha demostrado que ScientistTwo supere la revisión por pares de conferencias reales. Sí se ha reportado una ganancia relativa media de 25.2 % y una mediana de 7.7 % sobre 86 casos exitosos de un conjunto de 107 problemas. El promedio está condicionado al éxito y no representa la media de los 107 intentos. Los autores indican que extrajeron las ganancias de las tablas principales diez veces con Gemini 3.6 Flash y promediaron las extracciones. La fórmula operacional por tarea, la distribución completa, el tratamiento analítico de los 21 casos restantes y la reproducción independiente siguen abiertos.
+**Conclusión provisional:** no se ha demostrado que ScientistTwo supere la revisión por pares de conferencias reales. Sí se ha reportado una ganancia relativa media de 25.2 % y una mediana de 7.7 % sobre 86 casos exitosos de un conjunto de 107 problemas. El promedio está condicionado al éxito y no representa la media de los 107 intentos. Los autores indican que extrajeron las ganancias de las tablas principales diez veces con Gemini 3.6 Flash y promediaron las extracciones. La fórmula operacional por tarea, la distribución completa, la identidad y causa de los 21 casos restantes, el cruce individual entre referencias y salidas y la reproducción independiente siguen abiertos. El artículo sí proporciona un desglose agregado de los 21 por cohorte: 1 ICLR, 5 NeurIPS y 15 ICML Spotlight.
 
 ---
 
@@ -214,7 +217,7 @@ La publicación social transforma ese conjunto heterogéneo de resultados en la 
 |---|---|---|
 | v0.1 | 7 dic 2026 | Inventario inicial de fuentes, extracción de afirmaciones, distinción entre revisión automatizada y humana, discrepancias, dimensiones y protocolo de verificación. |
 | v0.2 | 7 dic 2026 | Auditoría documental del agregado de mejora: 25.2 % de ganancia media y 7.7 % de mediana sobre 86 casos exitosos; se distingue ese subconjunto de los 107 problemas evaluados, se registra el método de extracción tabular repetida declarado por los autores y se mantienen abiertas la fórmula por tarea, la distribución y la réplica independiente. |
-| v0.3 | 7 dic 2026 | Se reconstruye el criterio `Good`/`Bad` del §3.2; se distingue la unidad problema/artículo; los 21 casos quedan sin clasificación individual; se declara incompleta la trazabilidad 107→86 y se añaden requisitos de cruce problema→ejecución→código→PDF. |
+| v0.3 | 7 dic 2026 | Se reconstruye el criterio `Good`/`Bad` del §3.2; se distingue la unidad problema/artículo; los 21 casos quedan sin clasificación individual; se declara incompleta la trazabilidad 107→86 y se añaden requisitos de cruce problema→ejecución→código→PDF. |\n| v0.4 | 7 dic 2026 | Se incorpora el desglose por cohorte de la tabla 3 (4/5 ICLR, 33/38 NeurIPS, 49/64 ICML); se registra la lista de 107 referencias del Apéndice A.1 y el conteo de 86 salidas por dominio del sitio. Se actualiza el estado a COHORT_COUNTS_VERIFIED / RECORD_LEVEL_MAPPING_INCOMPLETE: se conoce la distribución agregada de los 21, no su identidad ni causa. |
 
 ---
 
