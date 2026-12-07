@@ -5,7 +5,7 @@
 - Se inspeccionó el objeto `paperData` del `index.html`: los 86 registros exponen `label` y `file`, sin `problem_id`, `reference_id`, `execution_id` ni clave de origen.
 - Se examinó `Health_Cartan-DEC-MiAE.pdf`: el tema de estructura y clasificación de pliegues proteicos coincide fuertemente con la referencia ICML 2026 Spotlight `Protein Fold Classification at Scale: Benchmarking and Pretraining`.
 - Se registró ese enlace como MATCHED (TEMÁTICO; NO EXPLÍCITO); no se infirió un vínculo de procedencia ni se extrapoló a los otros 85 PDFs.
-- Se añadieron A23–A26, D10 y la sección 8.3. La trazabilidad individual permanece incompleta.
+- Se añadieron A23–A26, D10 y la sección 8.3. La trazabilidad individual permanece incompleta.\n- Se creó `docs/SCIENTISTTWO_OUTPUT_CATALOG.md` con los 86 registros publicados, rutas de PDF, dominios y claves locales OUT-001–OUT-086; las claves no se presentan como IDs originales.
 
 ## 2026-12-07 — CASE STUDY: ScientistTwo v0.4
 - Se incorporó el desglose de la tabla 3: ICLR 4/5, NeurIPS 33/38 e ICML Spotlight 49/64; la diferencia agregada es 1, 5 y 15, respectivamente (21 en total).
