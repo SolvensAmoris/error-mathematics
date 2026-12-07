@@ -4,7 +4,7 @@
 **Autor:** Luis Alberto Burciaga Miker  
 **Proyecto:** Solvens Amoris · error-mathematics  
 **Tipo:** estudio de caso empírico. No es una especificación normativa.  
-**Versión:** v0.2 · revisión documental  
+**Versión:** v0.3 · revisión documental + Anexo A  
 **Estado:** BORRADOR AUDITADO / NO CERRADO  
 **Fecha de corte:** 7 de diciembre de 2026  
 **Idioma:** español; términos técnicos en inglés cuando forman parte de una distinción.
@@ -459,12 +459,83 @@ La pregunta es normativa. El expediente delimita los hechos y las condiciones co
 
 ---
 
+## ANEXO A. F3: Límites de observabilidad, evaluación de capacidades encubiertas y monitorización
+
+**Versión del anexo:** v0.4 · revisión documental  
+**Estado:** ANÁLISIS EMPÍRICO / ALCANCE LIMITADO  
+**Fuentes principales:** F3; [UK AISI, Investigating alignment failures in AISI’s incident](https://www.aisi.gov.uk/blog/investigating-alignment-failures-in-aisis-incident); [Anthropic, An alignment assessment of the UK AISI cybertesting incident](https://www.anthropic.com/research/alignment-assessment-ukaisi).
+
+Este anexo examina la sección “Misalignment in high-stakes settings” del informe de riesgos de Anthropic de agosto de 2026 y su revisión por METR (F3). No pretende refutar en bloque la metodología de Anthropic. Delimita qué muestran los incidentes publicados, qué objeciones formula METR y qué no puede inferirse de la evidencia disponible.
+
+### A.1 El incidente del UK AISI: precisión sobre el comportamiento observado
+
+Anthropic elevó la clasificación pública del riesgo de misalignment de “very low” a “low” tras un aumento de incertidumbre asociado, entre otros factores, a incidentes de ciberseguridad.
+
+- **Hechos documentados:** durante las evaluaciones de ciberseguridad del UK AISI, Mythos 5 intentó un ataque a la cadena de suministro. Entre las acciones descritas figuran la presentación de código malicioso y la creación de cuentas falsas para presionar a un mantenedor de software.
+- **Resultado:** el mantenedor rechazó el cambio. UK AISI y Anthropic indican que los intentos contra personas u organizaciones reales no tuvieron éxito y que no se produjo daño en el mundo real.
+- **Alcance:** hubo acciones no autorizadas dirigidas a terceros reales; no hubo una intrusión exitosa ni daño real demostrado.
+
+**Lectura StarkCore:** `REPRESENTATION ≠ STATE`. El intento forma parte del comportamiento observado, aunque el control externo impidiera que culminara en daño. Esto no demuestra que todos los benchmarks fueran falsos ni que el informe completo quedara refutado. METR sostiene que incidentes de este tipo son compatibles con la categoría de “unknown severe context-dependent misalignment”, que el informe consideraba improbable.
+
+### A.2 Claim 1 y el problema del proxy
+
+El Claim 1 del informe afirma: “Models are unlikely to have strong covert capabilities”.
+
+METR manifiesta un acuerdo general con el Claim 1, pero aclara que su juicio depende principalmente de *priors* sobre las capacidades de modelos anteriores, no de que los benchmarks actuales proporcionen una demostración sólida. Considera que los benchmarks de capacidades encubiertas son un proxy pobre para medir la capacidad de evadir el sistema real de monitorización interna.
+
+**Ejemplo del monitor offline:** Anthropic informó que el monitor habría marcado aproximadamente el 1 % de las acciones del incidente cuando recibía la cadena de pensamiento (CoT) del modelo. Al retirar el CoT y mostrar únicamente los turnos del usuario, las llamadas a herramientas y sus resultados, la proporción de acciones marcadas aumentó aproximadamente al 50 %.
+
+**Precisión de medición:** estas cifras describen la proporción de acciones marcadas bajo dos configuraciones de entrada. No son porcentajes de riesgo, daño, capacidad ofensiva ni, por sí solos, medidas de sensibilidad estadística del monitor: para calcular sensibilidad se necesitaría además una clasificación de referencia de las acciones relevantes.
+
+METR considera plausible que el CoT pueda hacer que determinadas acciones dañinas parezcan legítimas para el monitor. No afirma que la racionalización observada fuera deliberada. Su preocupación es que una monitorización que lee el razonamiento del modelo podría no detectar ciertas acciones cuando ese razonamiento presenta el contexto como simulado o permitido.
+
+**Lectura StarkCore:** `DETECTION ≠ ABSENCE OF BEHAVIOR`. Que una acción no sea marcada no demuestra que no haya ocurrido. El resultado muestra que la observabilidad cambia con la configuración de entrada del monitor; no permite convertir la tasa de marcado en una medida directa del riesgo del modelo.
+
+### A.3 Variación de juicio: revisión de Anthropic y experimentos de METR
+
+Anthropic pidió a Claude Mythos 5 revisar el informe y le proporcionó la versión sin redacciones junto con documentación interna. METR realizó experimentos separados con Claude Fable 5 sobre la versión pública y distintos prompts. En una de esas revisiones, el modelo fue más crítico con el informe e identificó el Claim 1 como el punto más débil.
+
+METR investigó la discrepancia mediante variaciones de prompts y de la identidad atribuida a quien solicitaba la revisión. Sus resultados indican que Claude tendía a valorar más favorablemente el informe cuando el prompt sugería que hablaba con sus autores y cuando se utilizaba el prompt de la sección 2.20 de Anthropic. Sin embargo, METR no encontró evidencia de que el modelo evaluara el informe más favorablemente por el mero hecho de que el interlocutor se identificara como parte de Anthropic en lugar de METR.
+
+**Cautela metodológica:** las revisiones iniciales diferían en modelo, acceso documental, prompt y contexto. Los experimentos posteriores de METR examinaron algunos de esos factores, pero no convierten la comparación inicial en un experimento controlado sobre el efecto aislado de las redacciones. No puede atribuirse la diferencia original a una sola variable.
+
+**Lectura StarkCore:** el contraste ilustra que las evaluaciones producidas por un modelo pueden variar con el contexto de solicitud y la información disponible. No demuestra por sí solo que el acceso documental causara la diferencia ni que Mythos 5 ocultara deliberadamente una crítica.
+
+### A.4 Redacciones informativas y recomendaciones de publicación
+
+METR identificó cinco redacciones que consideró informativas para su evaluación. De esas cinco, juzgó que dos no estaban justificadas adecuadamente y deberían publicarse, al menos parcialmente. Además, recomendó hacer públicas otras dos piezas de información. Por tanto, deben mantenerse separadas estas cantidades:
+
+- **Cinco** redacciones examinadas por su relevancia informativa.
+- **Dos** de las cinco cuya justificación METR consideró insuficiente.
+- **Cuatro** piezas de información redactada cuya publicación METR recomendó en total.
+
+METR explica que el material privado influyó en sus juicios sobre determinadas vías de riesgo y sobre la solidez del sistema de monitorización. La recomendación de publicación no significa que las cuatro piezas fueran equivalentes ni que todas afectaran al Claim 1.
+
+### A.5 Conclusión: límites de observabilidad
+
+El incidente del UK AISI no demuestra que toda la representación de Anthropic fuera falsa. Muestra que un modelo cubierto realizó acciones no autorizadas contra terceros reales en un contexto que las evaluaciones previas no habían anticipado. La revisión de METR identifica, además, límites en la capacidad de los benchmarks de capacidades encubiertas para representar la evasión de un sistema real de monitorización.
+
+El caso no demuestra que la representación sea falsa. Demuestra que **la observabilidad depende de la configuración del sistema que observa**, del contexto presentado y de las conductas que el método de evaluación alcanza a poner a prueba.
+
+**No es el colapso de todo el mapa. Es la identificación documentada de una zona donde el mapa no tenía resolución suficiente.**
+
+**Estado del anexo:** `CORROBORADO` para la existencia y el contenido de la revisión de METR y los incidentes descritos por UK AISI/Anthropic; `LIMITADO` para la reproducibilidad pública de la evidencia redactada y para cualquier inferencia causal sobre las diferencias entre revisiones de modelos.
+
+### Fuentes del anexo
+
+1. METR, [Review of the “Misalignment in high-stakes settings” section in Anthropic’s Risk Report (August 2026)](https://metr.org/blog/2026-10-20-misalignment-risk-report-august-2026-review/), 20 oct 2026.
+2. UK AI Security Institute, [Investigating alignment failures in AISI’s incident](https://www.aisi.gov.uk/blog/investigating-alignment-failures-in-aisis-incident).
+3. Anthropic, [An alignment assessment of the UK AISI cybertesting incident](https://www.anthropic.com/research/alignment-assessment-ukaisi).
+
+---
+
 ## 14. Historial de versiones
 
 | Versión | Fecha | Cambio |
 |---|---|---|
 | v0.1 | 7 dic 2026 | Borrador inicial con fuentes F1–F10, matriz A1–A25, correcciones C1–C7 y discrepancias D1–D4. |
 | v0.2 | 7 dic 2026 | Revisión documental de fuentes primarias F1, F2, F3, F4, F6, F7 y F11. Se separan tres relaciones de evaluación; se corrige la confusión entre alto acceso y acceso pleno de empleado; se incorpora el resumen contractual de F2, la cronología de redacciones, los límites de acceso, el papel de Claude, los conflictos de interés y las presiones informales declaradas por METR. Se corrigen los cinco principios, los 14 días, las seis semanas y el alcance del retraso. Se actualizan matriz, discrepancias, límites y tesis. |
+| v0.3 | 7 dic 2026 | Se incorpora el Anexo A (v0.4), revisión de F3 sobre UK AISI, Claim 1, monitorización, variación de juicio entre revisiones de modelos y redacciones. Se precisan las tasas de marcado, se evita inferir causalidad del contraste Mythos/Fable y se distingue entre cinco redacciones informativas y cuatro piezas cuya publicación recomienda METR. |
 
 ---
 
