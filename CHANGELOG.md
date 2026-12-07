@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## 2026-12-07 — CASE STUDY: ScientistTwo v0.5
+- Se inspeccionó el repositorio público `scientist-two/scientist-two.github.io`: 86 PDFs en ocho carpetas por dominio; el árbol consultado no contiene un manifiesto de procedencia independiente.
+- Se inspeccionó el objeto `paperData` del `index.html`: los 86 registros exponen `label` y `file`, sin `problem_id`, `reference_id`, `execution_id` ni clave de origen.
+- Se examinó `Health_Cartan-DEC-MiAE.pdf`: el tema de estructura y clasificación de pliegues proteicos coincide fuertemente con la referencia ICML 2026 Spotlight `Protein Fold Classification at Scale: Benchmarking and Pretraining`.
+- Se registró ese enlace como MATCHED (TEMÁTICO; NO EXPLÍCITO); no se infirió un vínculo de procedencia ni se extrapoló a los otros 85 PDFs.
+- Se añadieron A23–A26, D10 y la sección 8.3. La trazabilidad individual permanece incompleta.
+
 ## 2026-12-07 — CASE STUDY: ScientistTwo v0.4
 - Se incorporó el desglose de la tabla 3: ICLR 4/5, NeurIPS 33/38 e ICML Spotlight 49/64; la diferencia agregada es 1, 5 y 15, respectivamente (21 en total).
 - Se registró que el Apéndice A.1 enumera por título los 107 artículos de referencia en las tablas 12–14.
