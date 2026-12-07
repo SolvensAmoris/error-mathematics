@@ -1,5 +1,14 @@
 # Registro de cambios
 
+## 2026-12-07 — CASE STUDY: ScientistTwo v0.6
+- Se inspeccionó el texto completo accesible del PDF OUT-001 (Cartan-DEC-MiAE): benchmark TEDBench, 369,740 estructuras de entrenamiento, 965 clases, TEDBench test 46,218, CATH 4.4 externo 27,638.
+- Se separaron baseline (Vanilla-MAE from scratch) y referencia/calibración (MiAE-B público, Hayes et al. 2025).
+- El cotejo con Chen et al. (2026a), ICML 2026, confirma una huella compartida específica TEDBench/MiAE/CATH 4.4; el PDF no cita a Chen et al. (2026a) en su bibliografía.
+- Se actualizó el enlace a MATCHED_STRONG_BENCHMARK_SIGNATURE / SOURCE_PROBLEM_UNCONFIRMED; no se elevó a EXPLICIT.
+- Se documentó que l1Ha/cartan-dec-miae es una reimplementación independiente, no el código oficial.
+- Los intentos de abrir OUT-002–OUT-009 no devolvieron texto PDF accesible; OUT-002–OUT-086 siguen pendientes de inspección individual.
+- Se añadieron A27–A30, D11 y la ficha OUT-001; se actualizó el catálogo, README y CHANGELOG.
+
 ## 2026-12-07 — CASE STUDY: ScientistTwo v0.5
 - Se inspeccionó el repositorio público `scientist-two/scientist-two.github.io`: 86 PDFs en ocho carpetas por dominio; el árbol consultado no contiene un manifiesto de procedencia independiente.
 - Se inspeccionó el objeto `paperData` del `index.html`: los 86 registros exponen `label` y `file`, sin `problem_id`, `reference_id`, `execution_id` ni clave de origen.
