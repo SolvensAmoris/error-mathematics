@@ -43,6 +43,7 @@ Estas son definiciones de trabajo; no afirman que todo error o fallo tenga una �
 
 ## Mapa del repositorio
 
+- `CASE_STUDY_METR_ANTHROPIC.md`: estudio de caso empírico sobre tres relaciones de evaluación entre METR y Anthropic; borrador v0.2, no es una especificación normativa.
 - `FOUNDATIONS.md`: declaración fundacional de investigación.
 - `PRINCIPLES.md`: principios metodológicos.
 - `ERROR_THEORY.md`: taxonomía de trabajo y agenda de formalización.
