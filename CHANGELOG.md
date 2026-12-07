@@ -1,5 +1,14 @@
 # Registro de cambios
 
+## 2026-12-07 — CASE STUDY: ScientistTwo v0.1
+- Se añadió `docs/SCIENTISTTWO_CASE_STUDY.md` como expediente documental preliminar, separado de las especificaciones normativas.
+- Se inventariaron el preprint arXiv:2609.19644, el sitio del proyecto y la captura secundaria de X.
+- Se separaron la revisión simulada mediante agentes IA, la evaluación con dos revisores automatizados y la evaluación humana reportada de 33 manuscritos por nueve revisores.
+- Se bloqueó la equivalencia entre tasas de aceptación de evaluadores automatizados y aceptación editorial formal en ICLR, ICML o NeurIPS.
+- Se registraron límites sobre el alcance ML, la definición humana del problema, la base de 107 tareas, el promedio de mejora, las auditorías de integridad y la reproducción externa.
+- Se actualizó el mapa del repositorio y la referencia a la versión v0.4 del caso METR ↔ Anthropic.
+- El caso ScientistTwo permanece BORRADOR AUDITADO / VERIFICACIÓN ABIERTA; no se afirma validación independiente.
+
 ## 2026-12-07 — CASE STUDY: METR ↔ Anthropic v0.2
 - Se añadió `CASE_STUDY_METR_ANTHROPIC.md` como estudio de caso empírico provisional, separado de las especificaciones normativas.
 - Se distinguieron tres relaciones que no deben fusionarse: revisión documental de riesgos (F3), evaluación de aceleración de I+D con alto acceso pero sin acceso pleno de empleado (F2), y programa de evaluadores integrados anunciado por Anthropic (F1).
