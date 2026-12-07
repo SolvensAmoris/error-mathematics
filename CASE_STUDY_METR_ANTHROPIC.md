@@ -208,6 +208,7 @@ Anthropic declara que no puede vetar la publicación en el arreglo de METR, aunq
 - **LIMITADO:** existe evidencia, pero es parcial, mediada, restringida o insuficiente para la formulación completa.
 - **NO ESTABLECIDO:** la evidencia disponible no demuestra la existencia del mecanismo o propiedad afirmada.
 - **NO VERIFICADO:** afirmación conocida por otra vía que no se comprobó en esta revisión.
+- **CORREGIDA (registro histórico):** formulación retirada que se conserva solo para documentar una corrección; no cuenta como hallazgo vigente.
 
 | ID | Afirmación delimitada | Estado | Fuente de la afirmación | Nota / límite |
 |---|---|---|---|---|
@@ -238,6 +239,8 @@ Anthropic declara que no puede vetar la publicación en el arreglo de METR, aunq
 | A25 | METR informa que Claude participó en la mayoría de la recopilación y análisis de datos recibidos, en una parte importante de la redacción y en la mayoría del análisis propio de METR. | CORROBORADO | METR, F2 | METR dice que no detectó discrepancias significativas consistentes con sesgo sistemático, pero que mayor acceso aumentaría la robustez adversarial. |
 | A26 | En F2, un miembro del equipo había conversado con Anthropic sobre un posible empleo, recibió una oferta y la rechazó; su trabajo fue revisado por un miembro no conflictuado. | CORROBORADO | METR, F2 | METR también declara que ningún integrante del equipo de trabajo tenía acciones de Anthropic. |
 | A27 | METR declara en F4 que depende de que las empresas acepten colaborar, proporcionen acceso y permitan publicar; reconoce que los derechos de acceso o redacción pueden influir en la evidencia que llega al público. | CORROBORADO | METR, F4 | Política general del evaluador; no debe confundirse con una prueba de patrón universal. |
+| A40 | METR declara en F4 que no acepta pagos ni donaciones de empresas de IA de frontera, aunque puede aceptar acceso y tokens gratuitos, y que procura poder pagar esos tokens sin afectar materialmente sus operaciones. | CORROBORADO | METR, F4 | Política general autodeclarada por el evaluador; no equivale a auditoría externa de sus finanzas. |
+| A41 | F4 establece que la política de METR no impide aceptar contratos con restricciones de publicación o incluso veto sobre resultados concretos, siempre que METR conserve el derecho a divulgar que esas restricciones existen. | CORROBORADO | METR, F4 | Esta cláusula general es relevante para interpretar “independencia”; no prueba que todos los encargos tengan veto. |
 | A28 | Amodei afirma en F6 que los evaluadores deberían poder publicar hallazgos clave sin control editorial de Anthropic y que la empresa no debería redactar hallazgos solo por ser desfavorables. | INSCRITO | Amodei, F6 | Compromiso público del CEO; no prueba por sí mismo los términos de cada contrato. |
 | A29 | F7 propone cinco principios legislativos: evaluación de riesgos, pruebas y auditorías, evaluadores integrados, límite a la RSI completa y pacing del desarrollo de frontera. | INSCRITO | Amodei, F7 | Son principios propuestos para legislación, no cinco medidas ya implementadas. |
 | A30 | F7 propone para la legislación un período de espera inicial de 60–90 días antes de permitir que un modelo de frontera mejore capacidades de modelos futuros. | INSCRITO | Amodei, F7 | Propuesta legislativa, no el experimento voluntario de 14 días. |
@@ -249,7 +252,7 @@ Anthropic declara que no puede vetar la publicación en el arreglo de METR, aunq
 | A36 | Existe un mecanismo operativo y verificable para ejecutar una pausa global de IA que incluya a China. | NO ESTABLECIDO | — | Las declaraciones reportadas no describen un mecanismo operativo acordado. |
 | A37 | Existe actualmente una autoridad externa vinculante que pueda detener el desarrollo de Anthropic bajo el marco propuesto por Amodei. | NO ESTABLECIDO | — | F7 propone crear capacidad regulatoria; no demuestra que ya exista y opere. |
 | A38 | Gavin Newsom devolvió SB 1047 sin firmarlo el 29 de septiembre de 2024. | CORROBORADO | Gobernador de California, F11 | Mensaje oficial de veto. |
-| A39 | La afirmación de que la evaluación F2 fue independiente del programa de evaluadores integrados anunciado en F1 está demostrada por la mera diferencia temporal. | NO APLICABLE / CORREGIDA | F1, F2 | La diferencia no se infiere de fechas: METR dice expresamente que F2 no era el proyecto descrito en F1. La fecha exacta de formalización contractual no debe inventarse. |
+| A39 | Formulación retirada: la evaluación F2 era la misma evaluación que el programa integrado anunciado en F1. | CORREGIDA (registro histórico) | METR, F2 | METR dice expresamente que F2 no era el proyecto descrito en F1. La fecha exacta de formalización contractual no debe inventarse. |
 
 ### Nota sobre A39
 
