@@ -61,7 +61,8 @@ Estas son definiciones de trabajo; no afirman que todo error o fallo tenga una �
 - `docs/CASE_STUDY_DEEPMIND_AI_AGENTS_SELF_GOVERN.md`: estudio de caso sobre gobernanza operativa delegada en el experimento de Google DeepMind; v0.1, borrador auditado / verificación abierta.
 - `docs/SCIENTISTTWO_OUTPUT_CATALOG.md`: inventario de 86 PDFs del catálogo oficial ScientistTwo; claves OUT locales, no IDs de origen.
 - `docs/SCIENTISTTWO_CASE_STUDY.md`: estudio de caso preliminar sobre ScientistTwo; mantiene incompleta la trazabilidad individual entre las referencias y las salidas. No es una especificación normativa.
-- `docs/PUBLICATION_AUDIT_MICROSOFT_AI_SAFETY_CANT_WAIT.md`: auditoría documental manual de la propuesta institucional de Microsoft; identifica convergencia conceptual con StarkCore, pero no establece adopción ni validación. La publicación secundaria original y el adaptador EPIS permanecen pendientes.
+- `docs/PUBLICATION_AUDIT_MICROSOFT_AI_SAFETY_CANT_WAIT.md`: auditoría documental manual inicial del PDF institucional; leer junto con el Addendum 001 para distinguir PDF, artículo web y publicación de X.
+- `docs/PUBLICATION_AUDIT_MICROSOFT_AI_SAFETY_CANT_WAIT-ADDENDUM-001.md`: corrección de alcance documental; inscribe el artículo oficial firmado por Brad Smith y la captura del post atribuido a Satya Nadella, cuyo permalink sigue pendiente.
 - `docs/ALEXANDRIA-DAG-v1.md`: grafo epistemológico del caso histórico de Alejandría.
 - `docs/ALEXANDRIA-SUBSTACK-DRAFT.md`: borrador editorial derivado del expediente, sujeto a revisión de fuentes.
 - `CHANGELOG.md`: registro fechado de cambios.
