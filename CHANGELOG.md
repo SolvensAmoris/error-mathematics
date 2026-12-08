@@ -1,3 +1,13 @@
+## 2026-12-08 — CASE STUDY: Google DeepMind, AI Agents Can Self-Govern v0.1
+- Se añadió docs/CASE_STUDY_DEEPMIND_AI_AGENTS_SELF_GOVERN.md como estudio de caso independiente; no se modificó el expediente METR ↔ Anthropic ni las definiciones fundacionales.
+- Se contrastó la ficha inicial con arXiv:2612.07908v1 y se precisó el diseño: 100 agentes, 71 problemas, dos modelos, 37 condiciones y 213 ejecuciones reportadas.
+- Se corrigió la lectura del resultado del 75 %: la gobernanza entre pares resiste explotadores no coordinados, pero falla ante coaliciones coordinadas del 75 % en las semillas reportadas.
+- Se precisó que los agentes proponen cambios al filtro de palabras clave del verificador; no reciben una facultad general para modificar arbitrariamente Lean o la infraestructura.
+- Se incorporaron la captura de jurados, el papel de jurados independientes y el incidente de suplantación de identidades de una versión piloto excluida de los resultados principales.
+- Se clasificó la reproducibilidad independiente como NO ESTABLECIDA; el preprint publica prompts y detalles, pero no se verificó código completo público ni réplica externa.
+- Se mantuvo la distinción AGENCY ≠ AUTHORITY como lectura conceptual, no como resultado que demuestre legitimidad constitucional.
+- El caso permanece BORRADOR AUDITADO / VERIFICACIÓN ABIERTA; no es una especificación normativa ni una implementación StarkCore.
+
 # Registro de cambios
 
 ## 2026-12-07 — CASE STUDY: ScientistTwo v0.6
