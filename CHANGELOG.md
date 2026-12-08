@@ -1,3 +1,14 @@
+## 2026-12-08 — PUBLICATION AUDIT: Microsoft, AI Safety Can’t Wait v1.0
+- Se añadió `docs/PUBLICATION_AUDIT_MICROSOFT_AI_SAFETY_CANT_WAIT.md` como auditoría documental manual del PDF institucional de Microsoft.
+- Se separaron 12 afirmaciones atómicas y se registraron convergencias, citas no localizadas, límites de KYC, alcance de la analogía nuclear y la propuesta graduada sobre investigación autónoma/RSI.
+- Se corrigió la atribución individual a Brad Smith: no quedó establecida en el PDF consultado.
+- Se clasificó la adopción de StarkCore como NO ESTABLECIDA, sin convertir ausencia de evidencia en evidencia de ausencia.
+- Se registró que los incidentes descritos por Microsoft son reportados por la institución hasta cotejar sus fuentes subyacentes.
+- Se documentó que la URL y captura íntegra de la publicación secundaria no fueron proporcionadas; el expediente no certifica su autoría ni contexto.
+- Se aclaró que el expediente fue elaborado manualmente: no hubo importación ni ejecución del adaptador EPIS, y no se emitieron eventos EPIS.
+- Se actualizó el mapa del README. La implementación del adaptador y la prueba adversarial permanecen pendientes.
+
+
 ## 2026-12-08 — CASE STUDY: Google DeepMind, AI Agents Can Self-Govern v0.1
 - Se añadió docs/CASE_STUDY_DEEPMIND_AI_AGENTS_SELF_GOVERN.md como estudio de caso independiente; no se modificó el expediente METR ↔ Anthropic ni las definiciones fundacionales.
 - Se contrastó la ficha inicial con arXiv:2612.07908v1 y se precisó el diseño: 100 agentes, 71 problemas, dos modelos, 37 condiciones y 213 ejecuciones reportadas.
