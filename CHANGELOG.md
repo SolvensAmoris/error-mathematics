@@ -1,3 +1,10 @@
+## 2026-12-08 — PUBLICATION AUDIT: Microsoft source separation addendum 001
+- Se añadió `docs/PUBLICATION_AUDIT_MICROSOFT_AI_SAFETY_CANT_WAIT-ADDENDUM-001.md` para corregir el alcance de la auditoría v1.0.
+- Se separaron como objetos distintos el artículo web oficial firmado por Brad Smith, el white paper PDF y la captura del post atribuido a Satya Nadella.
+- Se verificó que “The AI sector will not save itself” y “Self-regulation, while vital, seldom sustains public trust” aparecen en el artículo web oficial; el resultado previo de “no localizado” queda limitado al PDF consultado.
+- Se inscribieron los cinco frentes resumidos en la captura de X; permalink, fecha original e integridad completa del post siguen pendientes.
+- Se actualizó el mapa del README. El addendum es una corrección documental manual; no se ejecutó EPIS ni el adaptador.
+
 ## 2026-12-08 — PUBLICATION AUDIT: Microsoft, AI Safety Can’t Wait v1.0
 - Se añadió `docs/PUBLICATION_AUDIT_MICROSOFT_AI_SAFETY_CANT_WAIT.md` como auditoría documental manual del PDF institucional de Microsoft.
 - Se separaron 12 afirmaciones atómicas y se registraron convergencias, citas no localizadas, límites de KYC, alcance de la analogía nuclear y la propuesta graduada sobre investigación autónoma/RSI.
