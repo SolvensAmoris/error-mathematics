@@ -5,7 +5,6 @@ Investigación sobre el error, la invariancia, el fallo, la observación y las t
 **Estado:** programa de investigación fundacional. Los conceptos y las hipótesis son provisionales.
 
 ## Propósito
-
 Investigar si el error, la discrepancia y el fallo pueden tratarse como objetos primarios de investigación matemática y científica, en lugar de considerarse únicamente defectos que deben eliminarse.
 
 El proyecto pregunta si las transformaciones de sistemas físicamente distintos pueden describirse mediante estructuras relacionales comunes, sin exigir que los fenómenos se parezcan entre sí.
@@ -61,6 +60,7 @@ Estas son definiciones de trabajo; no afirman que todo error o fallo tenga una �
 - `docs/CASE_STUDY_DEEPMIND_AI_AGENTS_SELF_GOVERN.md`: estudio de caso sobre gobernanza operativa delegada en el experimento de Google DeepMind; v0.1, borrador auditado / verificación abierta.
 - `docs/SCIENTISTTWO_OUTPUT_CATALOG.md`: inventario de 86 PDFs del catálogo oficial ScientistTwo; claves OUT locales, no IDs de origen.
 - `docs/SCIENTISTTWO_OUT-001_ADDENDUM-002.md`: análisis algebraico de la conexión, holonomía telescópica, expansión BCH y transformación local de gauge para OUT-001; conclusiones condicionadas al cotejo de las ecuaciones transcritas con el PDF íntegro.
+- `docs/SCIENTISTTWO_OUT-001_ADDENDUM-003.md`: ambigüedad de simetrización, top-24 y desempates del grafo de contacto; inspección de la reimplementación independiente l1Ha y de su operador/pérdida, sin atribuir su código al artículo original.
 - `docs/SCIENTISTTWO_CASE_STUDY.md`: estudio de caso preliminar sobre ScientistTwo; mantiene incompleta la trazabilidad individual entre las referencias y las salidas. No es una especificación normativa.
 - `docs/PUBLICATION_AUDIT_MICROSOFT_AI_SAFETY_CANT_WAIT.md`: auditoría documental manual inicial del PDF institucional; leer junto con el Addendum 001 para distinguir PDF, artículo web y publicación de X.
 - `docs/PUBLICATION_AUDIT_MICROSOFT_AI_SAFETY_CANT_WAIT-ADDENDUM-001.md`: corrección de alcance documental; inscribe el artículo oficial firmado por Brad Smith y la captura del post atribuido a Satya Nadella, cuyo permalink sigue pendiente.
