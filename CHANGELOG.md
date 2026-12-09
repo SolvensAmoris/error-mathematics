@@ -1,3 +1,11 @@
+## 2026-12-09 — GOOGLE DEEPMIND LIMIT: contraste de qrels entre variantes
+- Se añadió `docs/CASE_STUDY_DEEPMIND_LIMIT.md` con el contraste del generador del notebook y los qrels JSONL publicados.
+- Se verificaron 2,000 registros, 1,000 consultas y dos documentos relevantes por consulta en cada variante.
+- Se contaron 46 documentos relevantes únicos en LIMIT-small y 46 en LIMIT.
+- Se calculó la intersección de ambos conjuntos: 0 documentos compartidos; los 46 identificadores de cada variante son exclusivos de ella.
+- Se registró que la ejecución independiente del generador es una inferencia compatible con los datos, no un hecho histórico demostrado por los qrels.
+- Se delimitó que este hallazgo no valida la cota teórica ni constituye una reproducción integral del experimento.
+
 ## 2026-12-09 — SCIENTISTTWO OUT-001: Addendum 003, grafo de contacto y auditoría l1Ha
 - Se añadió `docs/SCIENTISTTWO_OUT-001_ADDENDUM-003.md` para registrar que el PDF, según la extracción textual aportada, no determina la simetrización del grafo después del límite de 24 vecinos ni el desempate de distancias iguales.
 - Se corrigió la formulación del caso no recíproco: el problema es que j seleccione a i entre sus 24 vecinos y que i no seleccione a j; no se trata de incluir un autoenlace.
