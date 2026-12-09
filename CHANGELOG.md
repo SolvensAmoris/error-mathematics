@@ -1,3 +1,11 @@
+## 2026-12-09 — SCIENTISTTWO OUT-001: Addendum 002, conexión y curvatura discreta
+- Se añadió `docs/SCIENTISTTWO_OUT-001_ADDENDUM-002.md` con el análisis algebraico de la conexión definida mediante rotaciones relativas entre marcos.
+- Se demostró, bajo esa definición, la cancelación telescópica de la holonomía en ciclos cerrados.
+- Se corrigió el análisis BCH: la fórmula documentada no es la expansión general de tres factores independientes, pero puede cancelar hasta segundo orden bajo el cierre telescópico local.
+- Se distinguió la transformación de enlaces bajo cambios locales de marco de la conjugación de la holonomía de ciclo; no se atribuyó invariancia automática a la expresión truncada de curvatura.
+- Se mantuvo pendiente el cotejo independiente de las ecuaciones con el PDF íntegro, la implementación de `L_Ω`, la cota de error y la construcción del 2-esqueleto.
+- El addendum no valida ni refuta las métricas experimentales y no afirma que la fórmula se haya implementado tal como aparece en la transcripción.
+
 ## 2026-12-08 — PUBLICATION AUDIT: Microsoft source separation addendum 001
 - Se añadió `docs/PUBLICATION_AUDIT_MICROSOFT_AI_SAFETY_CANT_WAIT-ADDENDUM-001.md` para corregir el alcance de la auditoría v1.0.
 - Se separaron como objetos distintos el artículo web oficial firmado por Brad Smith, el white paper PDF y la captura del post atribuido a Satya Nadella.
