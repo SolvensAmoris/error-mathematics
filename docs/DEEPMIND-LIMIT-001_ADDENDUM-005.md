@@ -12,7 +12,7 @@
 
 ## 1. Enunciado formal
 
-Sean documentos (x_1,\ldots,x_n\in\mathbb R^d) y consultas (q_S\in\mathbb R^d), todos vectores unitarios. La relevancia se puntúa mediante producto interno. Para cada subconjunto (S\subseteq[n]) de cardinalidad (k), se exige una consulta unitaria (q_S) que lo recupere con margen positivo:
+Sean documentos $x_1,\ldots,x_n\in\mathbb R^d$ y consultas $q_S\in\mathbb R^d$, todos vectores unitarios. La relevancia se puntúa mediante producto interno. Para cada subconjunto $S\subseteq[n]$ de cardinalidad $k$, se exige una consulta unitaria $q_S$ que lo recupere con margen positivo:
 
 \[
 \min_{i\in S}\langle q_S,x_i\rangle
@@ -20,7 +20,7 @@ Sean documentos (x_1,\ldots,x_n\in\mathbb R^d) y consultas (q_S\in\mathbb R^d), 
 \max_{j\notin S}\langle q_S,x_j\rangle+2\gamma.
 \]
 
-Los parámetros satisfacen (1\leq k<n) y (0<\gamma\leq1). La exigencia de cobertura es universal: debe existir una consulta válida para **cada** subconjunto de tamaño (k), no solamente para los subconjuntos observados o probables.
+Los parámetros satisfacen $1\leq k<n$ y $0<\gamma\leq1$. La exigencia de cobertura es universal: debe existir una consulta válida para **cada** subconjunto de tamaño (k), no solamente para los subconjuntos observados o probables.
 
 El Teorema 1 establece:
 
@@ -36,7 +36,7 @@ Es una **cota inferior necesaria** bajo las hipótesis indicadas. No es una cond
 
 La prueba no utiliza dimensión VC ni el lema de Sauer-Shelah. Utiliza un argumento de empaquetamiento de esferas.
 
-1. Considérense dos subconjuntos distintos (S,T\subseteq[n]), ambos de tamaño (k). Existen índices (i\in S\setminus T) y (j\in T\setminus S).
+1. Considérense dos subconjuntos distintos $S,T\subseteq[n]$, ambos de tamaño $k$. Existen índices $i\in S\setminus T$ y $j\in T\setminus S$.
 2. Por la condición de margen aplicada a (S):
 
 \[
@@ -61,7 +61,7 @@ equivalentemente,
 \langle q_S-q_T,x_i-x_j\rangle\geq4\gamma.
 \]
 
-5. Por Cauchy-Schwarz y porque (x_i,x_j) son unitarios, \(\|x_i-x_j\|\leq2\). Por tanto:
+5. Por Cauchy-Schwarz y porque $x_i,x_j$ son unitarios, \(\|x_i-x_j\|\leq2\). Por tanto:
 
 \[
 \|q_S-q_T\|\geq2\gamma.
