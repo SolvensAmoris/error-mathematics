@@ -1,3 +1,14 @@
+## 2026-12-09 — GOOGLE DEEPMIND LIMIT: Addendum 005, Teorema 1
+- Se añadió `docs/DEEPMIND-LIMIT-001_ADDENDUM-005.md` v0.2 con la reconstrucción formal del Teorema 1 de *On the Theoretical Limitations of Embedding-Based Retrieval*.
+- Se corrigió la atribución de la demostración: el argumento es sphere packing, no dimensión VC ni Sauer-Shelah.
+- Se desarrolló la separación mínima entre consultas, el empaquetamiento de bolas y la comparación de volúmenes que produce la cota.
+- Se corrigió el comportamiento del margen: cuando γ tiende a cero, la cota inferior tiende a cero; esto no demuestra que una dimensión baja sea suficiente.
+- Se hicieron explícitas las hipótesis de normalización, producto interno, margen, cobertura universal y dimensión finita.
+- Se delimitaron consultas probables, multivectores, similitud no lineal, magnitudes no acotadas y recuperación basada en grafos, sin afirmar evasiones automáticas ni límites universales.
+- Se separó el resultado analítico de los resultados empíricos reportados; el fracaso de una configuración de optimización no demuestra el teorema ni establece un límite práctico universal.
+- Se delimitó la relación con REPRESENTATION ≠ STATE como compatibilidad y caso formal particular, no como demostración ontológica universal.
+- Se actualizó el mapa del README. El addendum queda congelado documentalmente; no certifica replicación independiente de los experimentos.
+
 ## 2026-12-09 — GOOGLE DEEPMIND LIMIT: contraste de qrels entre variantes
 - Se añadió `docs/CASE_STUDY_DEEPMIND_LIMIT.md` con el contraste del generador del notebook y los qrels JSONL publicados.
 - Se verificaron 2,000 registros, 1,000 consultas y dos documentos relevantes por consulta en cada variante.
