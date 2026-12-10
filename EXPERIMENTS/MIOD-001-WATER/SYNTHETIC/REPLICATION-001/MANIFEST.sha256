@@ -1,0 +1,2 @@
+# PENDING: bootstrap only after reviewing the pinned environment and source commit.
+# Generate with UPDATE_MANIFEST=1 ./run.sh, then commit the resulting sha256sum lines.
