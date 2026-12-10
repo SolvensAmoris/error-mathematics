@@ -58,3 +58,13 @@ jobs:
         run: |
           report="EXPERIMENTS/MIOD-001-WATER/SYNTHETIC/REPLICATION-001/diff_report.md"
           if [ -f "$report" ]; then cat "$report"; else echo "No comparison report produced."; fi
+      - name: Preserve replication outputs
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: miod-001-replication-results
+          path: |
+            EXPERIMENTS/MIOD-001-WATER/SYNTHETIC/REPLICATION-001/results/
+            EXPERIMENTS/MIOD-001-WATER/SYNTHETIC/REPLICATION-001/diff_report.md
+          if-no-files-found: error
+          retention-days: 30
