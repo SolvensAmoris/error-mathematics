@@ -21,7 +21,7 @@ A synthetic computation is not a physical execution. A reported result is not a 
 
 | Experiment / artifact | Domain | Current status | Evidence / provenance | Limitation |
 |---|---|---|---|---|
-| MIOD-001-WATER protocol v0.1 | Physical water/vibration | `ESPECIFICADO` | `EXPERIMENTS/MIOD-001-WATER/protocol.md`; baseline `58c1ebbcbf666e4b83dd025f450c2304b53a04c0` | No physical data collected under this protocol. |
+| MIOD-001-WATER protocol v0.1 / v0.2-draft | Physical water/vibration | `ESPECIFICADO` | `protocol.md`, `protocol-v0.2.md`, `operationalization.md`, `acceptance_criteria.json`, `variables.csv`; baseline `58c1ebbcbf666e4b83dd025f450c2304b53a04c0` | v0.2 is non-executable; sensors, units, thresholds, calibration, power, stopping, and exclusion rules remain pending. No physical data collected. |
 | MIOD-001 synthetic pilot | Synthetic indicator simulation | `REPORTADO` | `EXPERIMENTS/MIOD-001-WATER/SYNTHETIC/pilot_summary.json`; source `miod_synthetic.py` | Reported synthetic results; independent rerun not yet recorded. |
 | MIOD-001 synthetic replication 001 | Synthetic indicator simulation | `ESPECIFICADO` | `EXPERIMENTS/MIOD-001-WATER/SYNTHETIC/REPLICATION-001/REPORT.md` | Containerized replication is being prepared; no reproduction verdict yet. |
 
