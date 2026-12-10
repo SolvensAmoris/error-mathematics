@@ -95,3 +95,54 @@ La formulación anterior «desvinculación con recepción documentada» excedía
 ### Estado
 
 NAK-001 permanece **PRELIMINAR / VERIFICACIÓN DOCUMENTAL ABIERTA**. No se cierra la fase ni se confirma la hipótesis de visibilidad canónica débil. La corrección refuta parcialmente un diagnóstico anterior; no demuestra por sí sola el diagnóstico sustituto.
+
+
+---
+
+## Addendum 2 — Literatura de referencia y canon disciplinar (2026-12-09)
+
+**Estado:** EVIDENCIA PARCIALMENTE EXAMINADA / HIPÓTESIS DE INTEGRACIÓN DESIGUAL ABIERTA
+
+### Dlab (1964): la referencia tiene función en el argumento
+
+La inspección del PDF completo modifica la clasificación anterior. En la p. 245, Dlab introduce un teorema y señala que sus resultados muestran relaciones con resultados de las referencias [2], [3], [4] y [6]. La referencia [3] corresponde a los tres trabajos de Nakasawa y [6] al artículo de Whitney. Por tanto, ambos autores están vinculados explícitamente a una discusión matemática del artículo. No es correcto clasificar la presencia de Nakasawa en Dlab como mera cita bibliográfica pasiva.
+
+**Límite:** el pasaje no permite, por sí solo, cuantificar qué resultados específicos de Nakasawa se utilizan ni establecer una adopción detallada.
+
+### Kung (1996): presencia y relato de olvido en el mismo capítulo
+
+Joseph P. S. Kung, “Matroids”, en *Handbook of Algebra*, vol. 1 (1996), pp. 157–182, afirma en la apertura del capítulo que Nakasawa y Whitney postularon sistemas axiomáticos para matroides en 1935. A continuación, caracteriza el trabajo de Nakasawa como caído en la oscuridad y el de Whitney como fundador de un nuevo campo. La bibliografía del capítulo incluye los tres trabajos de Nakasawa.
+
+Este pasaje es especialmente relevante: el autor registra la fuente y reconoce la contribución, pero simultáneamente reproduce una narrativa de asimetría de reconocimiento. «Olvido» no significa aquí ausencia absoluta de la literatura especializada; es una caracterización historiográfica de la posición de Nakasawa.
+
+### Oxley (2011): incorporación explícita en un manual de referencia
+
+James Oxley, *Matroid Theory*, 2.ª ed. (Oxford University Press, 2011), capítulo 1, p. 1, incluye a Nakasawa entre los pioneros que trabajaron sobre la esencia de la dependencia en 1935–1936. Oxley indica que no pretende hacer una revisión de esas contribuciones tempranas y remite a Kung (1986) y Schrijver (2003, §39.10) para la historia de los orígenes. La bibliografía del libro incluye los tres trabajos de Nakasawa, con localizadores [1.0, 1.1].
+
+Esto contradice una tesis general de ausencia de Nakasawa en manuales modernos. El tratamiento es explícito pero breve; la profundidad de su incorporación pedagógica y conceptual requiere análisis comparativo.
+
+### Welsh (1976): acceso no equivale a ausencia
+
+La ficha de *Matroid Theory* (Academic Press, 1976) está localizada, pero el ejemplar digital consultado está marcado como acceso restringido. No se ha examinado el índice ni el texto. Estado: **LOCATED-NOT-ACCESSIBLE / CONTENT NOT-EXAMINED**. No usar como evidencia negativa.
+
+### Reformulación del problema
+
+La hipótesis «visibilidad canónica débil» no debe mantenerse como diagnóstico general. La evidencia disponible sugiere una pregunta más precisa:
+
+**¿Cómo se distribuyen la mención, la discusión matemática, la atribución, la centralidad narrativa y la transmisión pedagógica de Nakasawa dentro de la literatura especializada y las obras canónicas?**
+
+Hipótesis de trabajo: **integración canónica desigual / asimetría de tratamiento**. No está confirmada. Requiere un corpus delimitado, comparación de ediciones y criterios explícitos para distinguir mención, discusión sustantiva, atribución, adopción y centralidad narrativa.
+
+### Estado revisado de preguntas
+
+- Recepción bibliográfica: DOCUMENTADA, pendiente de cotejo directo de Zbl/JFM.
+- Citación matemática posterior: DOCUMENTADA; Birkhoff (1948) y Dlab (1964), con alcances distintos.
+- Presencia en obras de referencia: DOCUMENTADA; Kung (1996) y Oxley (2011).
+- Desigualdad de tratamiento historiográfico: HIPÓTESIS RESPALDADA POR INDICIOS, no confirmada como patrón general.
+- Ausencia de Nakasawa en manuales: NO SOSTENIDA como afirmación general.
+- Adopción matemática e influencia sostenida: PENDIENTES.
+- Welsh (1976): NO EXAMINADO por restricción de acceso.
+- Whitney citó a Nakasawa: NO VERIFICADO.
+- Equivalencia axiomática: NO VERIFICADA.
+
+NAK-001 permanece abierto. La evidencia reciente desplaza la investigación desde una supuesta ausencia del canon hacia la comparación entre presencia documental, tratamiento narrativo y centralidad disciplinar.
