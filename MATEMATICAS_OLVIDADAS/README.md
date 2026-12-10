@@ -27,16 +27,15 @@ La pregunta es programática, no una conclusión demostrada.
 7. Conservar hipótesis rivales, contraejemplos, resultados negativos y límites documentales.
 8. No afirmar novedad historiográfica ni prioridad matemática sin comparación suficiente.
 
-## Taxonomía provisional de mecanismos
+## Taxonomía provisional de mecanismos y resultado de control
 
-- **PÉRDIDA:** disminución o desaparición de la disponibilidad de una obra o registro.
-- **EXCLUSIÓN:** bloqueo o marginación en mecanismos institucionales de publicación, enseñanza o reconocimiento.
-- **DESVINCULACIÓN:** supervivencia de un resultado sin conservarse claramente su procedencia.
-- **REASIGNACIÓN:** asociación posterior de un resultado con otra persona, escuela o genealogía.
-- **NO CIRCULACIÓN DOCUMENTADA:** no se ha localizado evidencia suficiente de circulación; no equivale a demostrar que nunca circuló.
-- **RECEPCIÓN DIFERENCIAL:** circulación o conocimiento sin adopción, integración o reconocimiento equivalente.
+- **PÉRDIDA:** una obra, método o registro deja de estar disponible o su circulación se interrumpe.
+- **EXCLUSIÓN:** mecanismos institucionales o sociales restringen producción, circulación, publicación, enseñanza o reconocimiento.
+- **DESVINCULACIÓN:** un resultado sobrevive, pero su procedencia o cadena de atribución deja de acompañarlo.
+- **REASIGNACIÓN:** un resultado se atribuye posteriormente a otra persona, escuela o genealogía.
+- **DESARROLLO PARALELO SIN CONTACTO DEMOSTRADO:** resultados semejantes o equivalentes se desarrollan independientemente y no se ha establecido una conexión histórica entre ellos.
 
-Estas categorías pueden coexistir. No son mutuamente excluyentes ni constituyen todavía una clasificación exhaustiva.
+La quinta categoría es un resultado de control, no un mecanismo de olvido. «Sin contacto demostrado» no significa que se haya probado que nunca existió contacto. Las categorías de mecanismo pueden coexistir, no son mutuamente excluyentes y no constituyen todavía una clasificación exhaustiva. No se debe convertir la falta de documentación localizada en prueba de inexistencia.
 
 ## Matriz de reconstrucción
 
@@ -51,9 +50,11 @@ Cada expediente debe examinar, como mínimo:
 7. **Recuperación:** quién recupera el material, mediante qué procedimiento y con qué marco interpretativo.
 8. **Confianza y límites:** confianza por afirmación, evidencia faltante y alternativas no descartadas.
 
-**Canal ≠ recepción ≠ adopción ≠ atribución.** Deben analizarse por separado.
+**CANAL ≠ TRANSMISIÓN ≠ RECEPCIÓN ≠ ADOPCIÓN ≠ ATRIBUCIÓN.** Deben analizarse por separado.
 
-- [Matriz de investigación v0.1](00_FRAMEWORK/RESEARCH_MATRIX.md): instrumento provisional y falsable; primera prueba de estrés NAK-001.
+Una reseña o entrada de catálogo puede documentar visibilidad bibliográfica, pero no demuestra por sí sola recepción comunitaria ni adopción. La ausencia de una reseña localizada tampoco demuestra ausencia de circulación. Todo resultado negativo debe delimitar la cobertura, los idiomas, la indexación y el método de búsqueda.
+
+- [Matriz de investigación v0.1.1](00_FRAMEWORK/RESEARCH_MATRIX.md): instrumento provisional y falsable; primera prueba de estrés NAK-001.
 
 ## Expedientes abiertos
 
