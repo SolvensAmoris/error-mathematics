@@ -71,6 +71,10 @@ Estas son definiciones de trabajo; no afirman que todo error o fallo tenga una �
 - `docs/ALEXANDRIA-SUBSTACK-DRAFT.md`: borrador editorial derivado del expediente, sujeto a revisión de fuentes.
 - `CHANGELOG.md`: registro fechado de cambios.
 
+## Registro de estados experimentales
+
+El estado vigente de cada experimento se registra en [`EXPERIMENTS/STATUS.md`](EXPERIMENTS/STATUS.md), usando una taxonomía controlada. Reportado, ejecutado y replicado no son estados intercambiables.
+
 ## Integridad de la investigación
 
 Una hipótesis no es evidencia. Una simulación no es una observación física. La correlación por sí sola no demuestra causalidad. Una medición está condicionada por el instrumento, la calibración, el procedimiento y el modelo. Conservar las observaciones originales y registrar exclusiones y desviaciones.
