@@ -1,7 +1,7 @@
 # RESEARCH_MATRIX.md — Matriz provisional de reconstrucción
 
 **Identificador:** MO-FW-001  
-**Versión:** 0.1.0-provisional  
+**Versión:** 0.1.1-provisional  
 **Estado:** HIPÓTESIS METODOLÓGICA / ABIERTA A FALSACIÓN  
 **Ámbito:** Matemáticas Olvidadas, dentro de Error Mathematics.
 
@@ -89,6 +89,25 @@ La primera aplicación de MO-FW-001 será verificar las afirmaciones de NAK-001 
 2. **Nishimura y Kuroda, Parte IV:** examinar el análisis matemático comparativo y comprobar qué equivalencias, diferencias axiomáticas y afirmaciones de prioridad sostienen realmente los editores.
 3. **Citas de Whitney:** reconstruir las citas y referencias contemporáneas y posteriores relevantes para determinar qué conocía la comunidad, qué circuló y cómo se formó la atribución canónica.
 
+### Salvaguardas para interpretar reseñas e índices bibliográficos
+
+Una reseña localizada demuestra, como máximo y según su contenido, que una referencia o un texto ingresó en un canal bibliográfico de registro o evaluación. No demuestra por sí sola lectura sustantiva, comprensión, recepción por una comunidad, adopción matemática ni reconocimiento de prioridad.
+
+La ausencia de una reseña localizada tampoco demuestra que la obra no circulara. Antes de interpretar un resultado negativo deben documentarse, al menos:
+
+- cobertura temporal y editorial de la base consultada;
+- cobertura geográfica e institucional;
+- idiomas incluidos y posibles variantes de transliteración del nombre;
+- tipos de documentos indexados y política de reseñas;
+- términos, variantes nominales y estrategias de búsqueda;
+- lagunas, discontinuidades y límites de acceso al catálogo.
+
+Por tanto, no se utilizará la dicotomía «reseñado = pérdida de recepción / no reseñado = pérdida de circulación». Los resultados pueden apoyar hipótesis más acotadas sobre visibilidad bibliográfica, registro o recepción documentada, pero la circulación efectiva exige evidencia propia. La recepción exige evidencia de conocimiento; la adopción, evidencia de uso o integración.
+
+### Alcance de las afirmaciones historiográficas sobre Kerala
+
+Las posiciones de Joseph y Plofker deben atribuirse a obras y pasajes concretos. Una reseña de *A Passage to Infinity* no sustituye el examen de *Mathematics in India*, ni permite resumir toda la posición de Plofker sobre la historia de Kerala. Registrar por separado: (a) lo que afirma la obra reseñada, (b) lo que objeta la reseña y (c) lo que sostiene el libro de Plofker. No trasladar una cita o valoración de una publicación a otra sin cotejo.
+
 ### Preguntas que deben permanecer abiertas
 
 - ¿La evidencia respalda «canal disponible pero recepción desigual», o muestra una interrupción anterior en la circulación?
@@ -119,7 +138,14 @@ La segunda prueba será KER-001. Debe mantener separadas, como mínimo, estas hi
 
 No elevar una ruta posible de intermediación a transmisión confirmada sin evidencia que identifique contenido, fecha, agentes y recepción. La precedencia de resultados de Kerala frente a desarrollos europeos no prueba por sí misma influencia.
 
-## 9. Criterios de revisión de la matriz
+## 9. Registro de revisión
+
+| Versión | Tipo de cambio | Modificación | Naturaleza |
+|---|---|---|---|
+| 0.1.1-provisional | Corrección metodológica | Se explicita que una reseña no demuestra recepción comunitaria ni adopción, y que la ausencia de reseña no demuestra ausencia de circulación. | Aclaración preventiva; no incorpora hallazgos empíricos |
+| 0.1.1-provisional | Delimitación historiográfica | Se separan las afirmaciones de Joseph, la reseña de Plofker a *A Passage to Infinity* y el contenido de *Mathematics in India*. | Regla de atribución de fuentes; no resuelve el debate |
+
+## 10. Criterios de revisión de la matriz
 
 La versión 0.1 deberá revisarse si:
 - dos categorías no pueden distinguirse operacionalmente;
@@ -131,7 +157,7 @@ La versión 0.1 deberá revisarse si:
 
 La matriz no se considera exitosa por clasificar todos los casos. También puede producir «indeterminado», «ninguna categoría aplicable» o «evidencia insuficiente».
 
-## 10. Regla de cierre
+## 11. Regla de cierre
 
 La matriz organiza preguntas y obligaciones de evidencia. No convierte hipótesis historiográficas en hechos, ni categorías analíticas en leyes matemáticas.
 
