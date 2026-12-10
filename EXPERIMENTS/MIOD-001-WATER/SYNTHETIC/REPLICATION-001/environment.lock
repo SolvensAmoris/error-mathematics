@@ -1,0 +1,3 @@
+# Exact direct dependency set for this replication environment.
+# The original pilot did not record its environment; this is a newly pinned rerun environment.
+numpy==1.26.4
