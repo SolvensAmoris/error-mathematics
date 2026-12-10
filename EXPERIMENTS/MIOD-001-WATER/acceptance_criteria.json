@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "experiment": "MIOD-001-WATER",
+  "protocol_version": "0.2-draft",
+  "status": "PENDING_SPECIFICATION",
+  "execution_authorized": false,
+  "primary_outcomes": [],
+  "criteria": {
+    "baseline_definition": null,
+    "return_to_baseline_margin": null,
+    "return_to_baseline_unit": null,
+    "required_consecutive_windows": null,
+    "window_duration_seconds": null,
+    "maximum_calibration_drift": null,
+    "minimum_effect_of_interest": null,
+    "alpha": null,
+    "target_power": null,
+    "variance_source": null,
+    "sample_size_per_condition": null,
+    "stopping_rule": null,
+    "exclusion_rule": null,
+    "missing_data_rule": null
+  },
+  "null_semantics": "null means not specified; it is not zero, an implicit default, or permission for post hoc selection.",
+  "provenance_required": [
+    "source_commit",
+    "protocol_sha256",
+    "operator",
+    "date_time",
+    "instrument_identifier",
+    "calibration_record",
+    "raw_data_sha256",
+    "analysis_version",
+    "deviations",
+    "exclusions"
+  ]
+}
