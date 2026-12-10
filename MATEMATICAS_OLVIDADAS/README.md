@@ -56,6 +56,10 @@ Una reseña o entrada de catálogo puede documentar visibilidad bibliográfica, 
 
 - [Matriz de investigación v0.1.1](00_FRAMEWORK/RESEARCH_MATRIX.md): instrumento provisional y falsable; primera prueba de estrés NAK-001.
 
+## Registro bibliográfico
+
+- [BIBLIOGRAPHY.md — Registro bibliográfico v0.1.0-provisional](03_PRIMARY_SOURCES/BIBLIOGRAPHY.md): corpus candidato de 38 entradas; metadatos, acceso y contenido permanecen sin verificar.
+
 ## Expedientes abiertos
 
 - [NAK-001 — Takeo Nakasawa y la teoría de matroides](cases/NAK-001_NAKASAWA.md)
