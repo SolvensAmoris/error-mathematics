@@ -169,10 +169,10 @@ Este bloque reúne obras de contexto. No constituye un sexto expediente empíric
 
 | Control | Estado inicial |
 |---|---:|
-| Metadatos META-VERIFIED | 5 |
+| Metadatos META-VERIFIED | 6 |
 | Metadatos UNVERIFIED | 38 |
 | Contenido EXAMINED | 2 |
-| Disponibilidad confirmada | 4 |
+| Disponibilidad confirmada | 5 |
 | Uso probatorio evaluado | 4 |
 
 El resumen describe el estado de este registro al crearse. Debe actualizarse solo después de ejecutar y documentar cada control.
