@@ -1,7 +1,7 @@
 # RESEARCH_MATRIX.md — Matriz provisional de reconstrucción
 
 **Identificador:** MO-FW-001  
-**Versión:** 0.1.2-provisional  
+**Versión:** 0.1.3-provisional  
 **Estado:** HIPÓTESIS METODOLÓGICA / ABIERTA A FALSACIÓN  
 **Ámbito:** Matemáticas Olvidadas, dentro de Error Mathematics.
 
@@ -74,7 +74,7 @@ Añadir, cuando corresponda:
 
 | Caso | Objeto matemático | Canal | Transmisión | Recepción | Adopción | Atribución | Resultado provisional |
 |---|---|---|---|---|---|---|---|
-| NAK-001 | Reconstrucción axiomática pendiente | Publicaciones y citas identificadas | Referencias posteriores documentadas | Reseñas y citas documentadas; alcance pendiente | No establecida | Visibilidad canónica débil: hipótesis activa | Indeterminado |
+| NAK-001 | Reconstrucción axiomática pendiente | Publicaciones y citas identificadas | Referencias posteriores documentadas | Reseñas y citas documentadas; alcance pendiente | No establecida | Integración canónica desigual: hipótesis pendiente y ahora cuestionada por contraejemplos | Indeterminado |
 | KER-001 | Resultados de series y trigonometría por reconstruir individualmente | Parcialmente reconstruido | Disputada | Por establecer | Por establecer | Debate historiográfico | Indeterminado |
 
 Esta tabla es un registro del estado de investigación, no un conjunto de hallazgos confirmados. Cada celda debe ampliarse con afirmaciones atómicas, estado, confianza, fuente y falsador.
@@ -204,3 +204,19 @@ La revisión de 2026-12-09 no cierra NAK-001 ni demuestra la hipótesis sustitut
 | Versión | Tipo de cambio | Modificación | Naturaleza |
 |---|---|---|---|
 | 0.1.2-provisional | Corrección por contraevidencia | Se incorpora la distinción CANON ≠ LITERATURA ESPECIALIZADA, la hipótesis de visibilidad canónica débil y el registro explícito de la revisión de NAK-001. | Corrección metodológica; no confirma la hipótesis de canonización |
+
+
+## 14. Segunda revisión de NAK-001: contraejemplos a la hipótesis de debilidad canónica
+
+La búsqueda de manuales y obras de referencia produjo evidencia que impide tratar la «visibilidad canónica débil» como diagnóstico ya perfilado:
+
+- **Kung (1996), “Matroids”, en *Handbook of Algebra*, vol. 1, pp. 157–182:** abre la historia señalando que Nakasawa y Whitney postularon sistemas axiomáticos en 1935. En la misma frase narrativa afirma que el trabajo de Nakasawa «fell into obscurity» mientras el de Whitney fundó una nueva área. La bibliografía del capítulo incluye los tres trabajos de Nakasawa. Es evidencia de una narración historiográfica asimétrica dentro de una obra de referencia, no de ausencia bibliográfica.
+- **Oxley (2011), *Matroid Theory*, 2.ª ed., capítulo 1, p. 1 y referencias:** identifica a Nakasawa entre los pioneros de 1935–1936; remite a Kung (1986) y Schrijver (2003) para la historia de los orígenes; la bibliografía incluye los tres artículos, con localizadores [1.0, 1.1]. Esto contradice una afirmación general de ausencia en manuales modernos, aunque el tratamiento de Oxley sea breve.
+- **Dlab (1964), p. 245:** el teorema declara relacionarse con resultados [2], [3], [4] y [6]; [3] es Nakasawa y [6] Whitney. Por ello, la referencia no es meramente una entrada aislada en la bibliografía. La profundidad de la dependencia matemática sigue sin determinarse.
+- **Welsh (1976):** identidad y datos editoriales localizados; el ejemplar digital consultado tiene acceso restringido. No se ha podido verificar si menciona a Nakasawa. No convertir esta limitación en resultado negativo.
+
+La hipótesis debe reformularse como **INTEGRACIÓN CANÓNICA DESIGUAL / ASIMETRÍA DE TRATAMIENTO**, pendiente de operacionalización. La presencia de Nakasawa en obras canónicas coexiste con formulaciones historiográficas que lo describen como relegado u olvidado. La pregunta ya no es si aparece o desaparece, sino cómo se distribuyen mención, discusión técnica, atribución, centralidad narrativa y transmisión pedagógica.
+
+| Versión | Tipo de cambio | Modificación | Naturaleza |
+|---|---|---|---|
+| 0.1.3-provisional | Revisión por nueva contraevidencia | Se debilita la hipótesis de «visibilidad canónica débil» como diagnóstico general. Se registran Kung (1996) y Oxley (2011) como contraejemplos a la ausencia canónica y como evidencia de tratamiento historiográfico desigual. | Corrección empírica provisional; corpus todavía pequeño |
