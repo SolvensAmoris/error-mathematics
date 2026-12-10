@@ -146,3 +146,95 @@ Hipótesis de trabajo: **integración canónica desigual / asimetría de tratami
 - Equivalencia axiomática: NO VERIFICADA.
 
 NAK-001 permanece abierto. La evidencia reciente desplaza la investigación desde una supuesta ausencia del canon hacia la comparación entre presencia documental, tratamiento narrativo y centralidad disciplinar.
+
+
+---
+
+## Addendum 2 — Criterios historiográficos de fundación y géneros de referencia
+
+**Fecha:** 2026-12-09  
+**Estado:** REFORMULACIÓN DE LA PREGUNTA / EXPEDIENTE ABIERTO  
+**Alcance:** NAK-001 exclusivamente. Esta pregunta no se incorpora todavía a la matriz transversal.
+
+### 1. Corrección del problema
+
+La hipótesis inicial de pérdida, aislamiento o desvinculación no describe adecuadamente la evidencia acumulada. Nakasawa aparece en literatura matemática posterior, fue citado en discusión técnica y recibe reconstrucción historiográfica sustantiva en Schrijver (2003). El problema actualmente investigable es más acotado:
+
+**¿Qué criterios de fundación disciplinar emplean distintas obras historiográficas y técnicas, y cómo esos criterios distribuyen el reconocimiento entre las contribuciones independientes de Nakasawa y Whitney?**
+
+Identificador local: **NAK-001-RQ-02**.
+
+La pregunta no presupone que ambos deban recibir idéntica condición de fundadores. Exige explicitar qué se entiende por «fundar»: formular una estructura, establecer equivalencias, introducir un objeto autónomo, desarrollar propiedades y aplicaciones, o contribuir a consolidar un programa de investigación y una comunidad.
+
+### 2. Arquitectura matemática y alcance historiográfico
+
+La reconstrucción de Schrijver (2003), §39.10b, describe una línea propia de Nakasawa: espacios de dependencia, sistemas B1/B2, concepto de span, propiedades de rango y submodularidad, y la equivalencia que Nakasawa observó entre sus B1-spaces y los matroides de Whitney en la Parte III. Esta descripción impide reducir sin matices su contribución a una axiomatización elemental.
+
+La equivalencia estructural, aun cuando quede cotejada formalmente, no resuelve por sí sola la cuestión historiográfica. Tampoco demuestra que Nakasawa desarrollara el mismo programa de investigación que Whitney. Deben separarse: (a) contenido y alcance matemáticos; (b) autonomía conceptual; (c) desarrollo posterior; (d) adopción por una comunidad; y (e) atribución retrospectiva.
+
+### 3. Comparación provisional de obras y operaciones narrativas
+
+| Obra | Género / función | Operación historiográfica observable | Límite actual |
+|---|---|---|---|
+| Kung (1986), *A Source Book in Matroid Theory* | Antología histórica y fuente de textos | Reconoce axiomatizaciones independientes, pero la descripción editorial del capítulo reserva el comienzo de la teoría para Whitney por el desarrollo posterior de un programa más amplio. | La formulación «salvo Whitney, los demás no avanzaron más allá de hechos elementales y equivalencias» aparece en el resumen editorial consultado. No atribuirla literalmente a Kung hasta cotejar pp. 35–36 del capítulo. La página 35 se ha localizado indirectamente mediante una referencia secundaria; acceso directo pendiente. |
+| Welsh (1976), *Matroid Theory* | Tratado sistemático temprano | Según el informe de revisión incorporado al expediente, reconoce la equivalencia del sistema de Nakasawa y lo sitúa en una tradición geométrica relacionada con Thomsen e Hilbert-Bernays. | El texto primario y sus páginas no han sido cotejados directamente en esta sesión. Mantener como informe pendiente de verificación, no como cita comprobada. |
+| Schrijver (2003), *Combinatorial Optimization*, §39.10b | Tratado técnico con notas históricas | Reconstruye en detalle la línea matemática de Nakasawa, sus conceptos y la relación de equivalencia con Whitney, sin que ello equivalga a declararlo cofundador en el mismo sentido historiográfico. | La reconstrucción de la contribución está documentada en la sección consultada; la atribución de una condición explícita de fundador no debe inferirse. |
+| Oxley (2011), *Matroid Theory*, 2.ª ed. | Manual/tratado de teoría de matroides | Menciona a Nakasawa entre los trabajos pioneros y remite a Kung y Schrijver para la historia de los orígenes. | Mención breve y delegación historiográfica; no permite por sí sola medir centralidad pedagógica ni canonización general. |
+
+Esta tabla describe operaciones en cuatro obras concretas. No demuestra un patrón de todo el canon ni permite clasificar de manera exhaustiva los géneros historiográficos.
+
+### 4. Estado de afirmaciones y controles
+
+| Afirmación | Estado | Control pendiente |
+|---|---|---|
+| Schrijver reconstruye sustantivamente la contribución técnica de Nakasawa. | DOCUMENTADA en la sección consultada | Cotejo matemático directo con los originales y traducciones. |
+| Nakasawa reconoció en la Parte III la equivalencia de sus B1-spaces con los matroides de Whitney. | DOCUMENTADA POR LA RECONSTRUCCIÓN DE SCHRIJVER; cotejo primario pendiente | Leer Parte III en original y traducción de 2009. |
+| Kung (1986) reserva el origen de la teoría para Whitney. | DOCUMENTADA EN EL RESUMEN EDITORIAL; formulación primaria pendiente | Obtener pp. 35–36 y distinguir texto de Kung de descripción editorial. |
+| Kung afirmó que los demás autores no pasaron de hechos elementales y equivalencias. | NO VERIFICADA COMO FORMULACIÓN DEL AUTOR | Comprobar si la frase aparece en el capítulo o solo en el resumen de Springer. |
+| Welsh reconoce la equivalencia y contextualiza a Nakasawa en una tradición geométrica. | INFORME DE LECTURA / PENDIENTE DE COTEJO PRIMARIO | Acceso al ejemplar de 1976, localizadores exactos y transcripción controlada. |
+| Whitney no citó a Nakasawa en 1935. | NO VERIFICADA | Inspeccionar artículo completo y bibliografía. La ausencia de resultados de búsqueda no prueba ausencia de cita. |
+| La subordinación narrativa se basa en un criterio historiográfico y no en una refutación matemática de Nakasawa. | HIPÓTESIS INTERPRETATIVA RESPALDADA PARCIALMENTE | Comparar los criterios explícitos de cada obra y cotejar las fuentes primarias pendientes. |
+
+### 5. Distinciones que gobiernan el análisis
+
+- **EQUIVALENCIA AXIOMÁTICA ≠ IDENTIDAD DE PROGRAMA DE INVESTIGACIÓN.**
+- **CONTRIBUCIÓN MATEMÁTICA ≠ CONDICIÓN HISTORIOGRÁFICA DE FUNDADOR.**
+- **MENCIÓN ≠ DISCUSIÓN TÉCNICA ≠ CENTRALIDAD NARRATIVA ≠ ADOPCIÓN PEDAGÓGICA.**
+- **GÉNERO DE LA OBRA ≠ CRITERIO DE FUNDACIÓN.**
+
+No se concluye que la subordinación sea necesariamente injustificada. Se concluye que no puede explicarse como una diferencia matemática demostrada sin examinar qué resultados y qué criterio de fundación utiliza cada autor.
+
+### 6. Pregunta local y regla de generalización
+
+NAK-001-RQ-02 permanece circunscrita a este expediente. No se promueve a dimensión transversal porque procede de una comparación dentro de un solo dominio matemático. KER-001 debe resolver primero su pregunta propia sobre transmisión. Solo si ese expediente produce una cuestión comparable, y la evidencia de ambos casos converge, se evaluará una generalización.
+
+La secuencia lógica es:
+
+1. Determinar si hubo transmisión de contenido identificable.
+2. Si la hubo, reconstruir recepción, adopción y atribución.
+3. Solo entonces preguntar si opera una distribución historiográfica desigual de la condición de fundador.
+
+No importar RQ-02 a KER-001 antes de que la evidencia lo requiera.
+
+### 7. Bloqueos documentales de NAK-001
+
+Permanecen pendientes por acceso o cotejo directo:
+
+1. Kung (1986), pp. 35–36.
+2. Whitney (1935), texto completo y bibliografía.
+3. Nishimura y Kuroda (2009), Parte IV.
+4. Welsh (1976), pasajes históricos y localizadores exactos.
+5. Nakasawa (1936), Parte III, cotejo directo de la formulación de equivalencia.
+6. JFM 62.1400.01, ficha y resumen originales.
+
+No sustituir estos controles con resúmenes, resultados de búsqueda o reconstrucciones de memoria.
+
+### 8. Dictamen provisional
+
+NAK-001 **NO ES, CON LA EVIDENCIA ACTUAL, UN CASO DEMOSTRADO DE PÉRDIDA NI DE DESVINCULACIÓN**. Está documentada la recepción matemática posterior y existe reconocimiento en obras de referencia. La nueva línea de investigación es la posible **asimetría en la atribución de condición fundacional**, condicionada a criterios historiográficos que deben identificarse obra por obra.
+
+El expediente permanece **ABIERTO**. Este addendum no cierra la equivalencia axiomática, la independencia histórica, la adopción matemática ni el patrón general de canonización.
+
+| Versión | Cambio | Naturaleza |
+|---|---|---|
+| Addendum 2 | Se incorpora NAK-001-RQ-02; se compara la operación narrativa de Kung, Welsh, Schrijver y Oxley; se separan hallazgos documentados, informes pendientes y preguntas interpretativas. | Reformulación localizada; no generalizable todavía. |
