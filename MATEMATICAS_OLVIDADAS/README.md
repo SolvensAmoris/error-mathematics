@@ -53,6 +53,8 @@ Cada expediente debe examinar, como mínimo:
 
 **Canal ≠ recepción ≠ adopción ≠ atribución.** Deben analizarse por separado.
 
+- [Matriz de investigación v0.1](00_FRAMEWORK/RESEARCH_MATRIX.md): instrumento provisional y falsable; primera prueba de estrés NAK-001.
+
 ## Expedientes abiertos
 
 - [NAK-001 — Takeo Nakasawa y la teoría de matroides](cases/NAK-001_NAKASAWA.md)
