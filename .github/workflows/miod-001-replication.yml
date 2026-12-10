@@ -1,0 +1,70 @@
+name: MIOD-001 synthetic replication
+
+on:
+  pull_request:
+    paths:
+      - "EXPERIMENTS/**"
+      - ".github/workflows/miod-001-replication.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  status-registry:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout PR
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Require status registry update for experiment changes
+        env:
+          BASE_REF: ${{ github.event.pull_request.base.ref }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch origin "$BASE_REF" --depth=1
+          changed="$(git diff --name-only "origin/$BASE_REF...HEAD")"
+          if grep -q '^EXPERIMENTS/' <<<"$changed" &&
+             ! grep -Fxq 'EXPERIMENTS/STATUS.md' <<<"$changed"; then
+            echo "::error::Any PR changing EXPERIMENTS/ must also update EXPERIMENTS/STATUS.md."
+            exit 1
+          fi
+          test -s EXPERIMENTS/STATUS.md
+
+  synthetic-replication:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+      - name: Build pinned replication image
+        working-directory: EXPERIMENTS/MIOD-001-WATER/SYNTHETIC
+        run: docker build -f REPLICATION-001/Dockerfile -t miod-001-replication:ci .
+      - name: Verify source manifest, run tests, and compare pilot
+        run: |
+          set -euo pipefail
+          docker run --rm \
+            -v "$GITHUB_WORKSPACE/EXPERIMENTS/MIOD-001-WATER/SYNTHETIC/REPLICATION-001:/work/replication" \
+            miod-001-replication:ci
+      - name: Print comparison report
+        if: always()
+        run: |
+          report="EXPERIMENTS/MIOD-001-WATER/SYNTHETIC/REPLICATION-001/diff_report.md"
+          if [ -f "$report" ]; then cat "$report"; else echo "No comparison report produced."; fi
+      - name: Preserve replication outputs
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: miod-001-replication-results
+          path: |
+            EXPERIMENTS/MIOD-001-WATER/SYNTHETIC/REPLICATION-001/results/
+            EXPERIMENTS/MIOD-001-WATER/SYNTHETIC/REPLICATION-001/diff_report.md
+          if-no-files-found: error
+          retention-days: 30

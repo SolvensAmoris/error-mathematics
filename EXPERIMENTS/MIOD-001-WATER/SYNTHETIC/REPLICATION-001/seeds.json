@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "reference": {
+    "source_commit": "58c1ebbcbf666e4b83dd025f450c2304b53a04c0",
+    "source_seed": 20261125,
+    "n": 250,
+    "evaluation_replicates": 200,
+    "calibration_replicates": 200
+  },
+  "replication_001": {
+    "seed": 20261125,
+    "n": 250,
+    "evaluation_replicates": 200,
+    "calibration_replicates": 200
+  },
+  "note": "The same declared seed and parameters are used. The original pilot environment was not recorded, so environment equivalence cannot be assumed."
+}

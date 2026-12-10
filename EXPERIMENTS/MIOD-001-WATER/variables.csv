@@ -1,0 +1,5 @@
+variable_id,role,candidate_observable,sensor,instrument_model,unit,sampling_rate,window,calibration_method,drift_limit,primary_status,notes
+MIOD-VAR-001,candidate,surface displacement over time,NOT_SELECTED,NOT_SELECTED,NOT_SPECIFIED,NOT_SPECIFIED,NOT_SPECIFIED,NOT_SPECIFIED,NOT_SPECIFIED,NOT_SELECTED,Requires sensor feasibility and measurement validity assessment
+MIOD-VAR-002,candidate,dominant oscillation frequency,NOT_SELECTED,NOT_SELECTED,NOT_SPECIFIED,NOT_SPECIFIED,NOT_SPECIFIED,NOT_SPECIFIED,NOT_SPECIFIED,NOT_SELECTED,Alternative candidate; do not promote without preregistration
+MIOD-VAR-003,candidate,spatial coherence between predefined surface regions,NOT_SELECTED,NOT_SELECTED,NOT_SPECIFIED,NOT_SPECIFIED,NOT_SPECIFIED,NOT_SPECIFIED,NOT_SPECIFIED,NOT_SELECTED,Exploratory candidate only
+MIOD-VAR-004,candidate,recovery after perturbation,NOT_SELECTED,NOT_SELECTED,NOT_SPECIFIED,NOT_SPECIFIED,NOT_SPECIFIED,NOT_SPECIFIED,NOT_SPECIFIED,NOT_SELECTED,Derived endpoint requires an independently justified recovery definition
