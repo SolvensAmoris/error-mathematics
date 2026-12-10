@@ -1,7 +1,7 @@
 # RESEARCH_MATRIX.md — Matriz provisional de reconstrucción
 
 **Identificador:** MO-FW-001  
-**Versión:** 0.1.1-provisional  
+**Versión:** 0.1.2-provisional  
 **Estado:** HIPÓTESIS METODOLÓGICA / ABIERTA A FALSACIÓN  
 **Ámbito:** Matemáticas Olvidadas, dentro de Error Mathematics.
 
@@ -74,7 +74,7 @@ Añadir, cuando corresponda:
 
 | Caso | Objeto matemático | Canal | Transmisión | Recepción | Adopción | Atribución | Resultado provisional |
 |---|---|---|---|---|---|---|---|
-| NAK-001 | Reconstrucción axiomática pendiente | Por verificar | No establecer sin evidencia | Recepción desigual: hipótesis | Pendiente | Asimetría historiográfica por investigar | Indeterminado |
+| NAK-001 | Reconstrucción axiomática pendiente | Publicaciones y citas identificadas | Referencias posteriores documentadas | Reseñas y citas documentadas; alcance pendiente | No establecida | Visibilidad canónica débil: hipótesis activa | Indeterminado |
 | KER-001 | Resultados de series y trigonometría por reconstruir individualmente | Parcialmente reconstruido | Disputada | Por establecer | Por establecer | Debate historiográfico | Indeterminado |
 
 Esta tabla es un registro del estado de investigación, no un conjunto de hallazgos confirmados. Cada celda debe ampliarse con afirmaciones atómicas, estado, confianza, fuente y falsador.
@@ -162,3 +162,45 @@ La matriz no se considera exitosa por clasificar todos los casos. También puede
 La matriz organiza preguntas y obligaciones de evidencia. No convierte hipótesis historiográficas en hechos, ni categorías analíticas en leyes matemáticas.
 
 **La matriz también debe poder fallar.**
+
+
+## 12. Distinción transversal: canon y literatura especializada
+
+**CANON ≠ LITERATURA ESPECIALIZADA.**
+
+La presencia de una obra o autor en artículos de investigación, reseñas, monografías técnicas o bibliografías especializadas no demuestra por sí sola su incorporación al canon disciplinar. A la inversa, la ausencia en una muestra limitada de manuales no demuestra su exclusión del canon.
+
+Se registran por separado:
+
+- **RECEPCIÓN BIBLIOGRÁFICA:** aparición en catálogos, índices o reseñas; describir el contenido concreto de cada registro.
+- **CITACIÓN ESPECIALIZADA:** referencia en literatura técnica posterior; distinguir mención bibliográfica de discusión sustantiva.
+- **ADOPCIÓN MATEMÁTICA:** uso, desarrollo o integración demostrables; no inferirla de la mera cita.
+- **VISIBILIDAD CANÓNICA:** presencia, tratamiento y atribución en manuales, tratados, historias disciplinares y genealogías de referencia, dentro de un corpus y periodo definidos.
+
+### Hipótesis de visibilidad canónica débil
+
+Hipótesis activa: un resultado puede mantener presencia en literatura especializada y, simultáneamente, ocupar una posición débil o discontinua en el relato canónico.
+
+Para evaluar esta hipótesis se deberá definir antes de contar ausencias:
+1. corpus de manuales, tratados e historias disciplinares;
+2. periodo y ediciones examinadas;
+3. criterios de inclusión y exclusión;
+4. variantes de nombre y términos de búsqueda;
+5. qué cuenta como mención, discusión sustantiva, atribución o adopción;
+6. controles para ediciones que no cubren el periodo o subcampo pertinente.
+
+No asignar CONFIRMED a «visibilidad canónica débil» hasta que el corpus y los criterios estén documentados y examinados.
+
+## 13. Registro de desviaciones y correcciones
+
+| Fecha | Diagnóstico anterior | Contraevidencia / corrección | Estado resultante |
+|---|---|---|---|
+| 2026-12-09 | NAK-001 se describió provisionalmente como «desvinculación con recepción documentada». | Birkhoff (1948), p. 104, n. 7, cita los tres trabajos de Nakasawa en discusión sobre independencia y retículos y señala que allí se prueban numerosos resultados. Dlab (1964) incluye los tres trabajos de Nakasawa y el artículo de Whitney en su bibliografía. La evidencia no tiene el mismo peso: Birkhoff ofrece reconocimiento matemático explícito; en Dlab falta determinar la función de la cita en el cuerpo del artículo. | Desvinculación: NO SOSTENIDA por la evidencia examinada. Recepción bibliográfica y citación posterior: DOCUMENTADAS con los alcances indicados. Visibilidad canónica débil: HIPÓTESIS ACTIVA. Canonización posterior: PENDIENTE. |
+
+**Reserva de atribución:** no se ha demostrado una ruptura de la cadena de referencias; existe evidencia positiva de citación posterior. Esto no demuestra que la atribución permaneciera estable en toda la literatura especializada.
+
+La revisión de 2026-12-09 no cierra NAK-001 ni demuestra la hipótesis sustitutiva. Los identificadores Zbl 0012.22001 y JFM 62.0649.01 permanecen pendientes de inspección directa de sus fichas antes de recibir estado VERIFIED independiente.
+
+| Versión | Tipo de cambio | Modificación | Naturaleza |
+|---|---|---|---|
+| 0.1.2-provisional | Corrección por contraevidencia | Se incorpora la distinción CANON ≠ LITERATURA ESPECIALIZADA, la hipótesis de visibilidad canónica débil y el registro explícito de la revisión de NAK-001. | Corrección metodológica; no confirma la hipótesis de canonización |
