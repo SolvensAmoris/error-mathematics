@@ -52,3 +52,46 @@ Las fechas, el número de artículos, la revista, el idioma de cada texto y las 
 ## Regla de cierre
 
 No concluir «equivalencia», «independencia», «aislamiento» o «prioridad» a partir de resúmenes secundarios. Cada conclusión deberá enlazarse con pasajes, páginas o fórmulas identificables.
+
+
+---
+
+## Addendum 2026-12-09 — Contraevidencia sobre recepción y citación posterior
+
+**Estado:** CORRECCIÓN DOCUMENTAL / FASE ABIERTA
+
+### Corrección del diagnóstico
+
+La formulación anterior «desvinculación con recepción documentada» excedía la evidencia. La evidencia examinada no sostiene una ruptura demostrada de la cadena de referencias.
+
+| Afirmación | Estado | Alcance |
+|---|---|---|
+| Existencia y texto de Nakasawa, Parte I | DOCUMENTADA | Texto primario digitalizado en el repositorio de la Universidad de Tsukuba. |
+| Cuatro trabajos alemanes identificados | DOCUMENTADA BIBLIOGRÁFICAMENTE | El volumen de Nishimura y Kuroda (2009) identifica y traduce cuatro trabajos; el cotejo individual de todos los originales sigue pendiente. |
+| Reseñas Zbl/JFM de Partes I–II | PENDIENTE DE VERIFICACIÓN DIRECTA | Identificadores comunicados: Zbl 0012.22001 y JFM 62.0649.01. No asignar VERIFIED a las fichas hasta inspeccionarlas. |
+| Citación matemática posterior en Birkhoff | DOCUMENTADA | *Lattice Theory*, edición revisada (1948), p. 104, nota 7: cita los tres trabajos de Nakasawa en una discusión sobre independencia y retículos y afirma que allí se demuestran numerosos resultados. |
+| Referencia posterior en Dlab | DOCUMENTADA COMO REFERENCIA BIBLIOGRÁFICA | «Algebraic dependence structures» (1964), bibliografía: incluye las tres partes de Nakasawa y el artículo de Whitney. La función de esas referencias en el cuerpo del artículo no está examinada. |
+| Desvinculación | NO SOSTENIDA | Birkhoff y Dlab son contraevidencia frente a una ruptura total de referencias. |
+| Visibilidad canónica débil | HIPÓTESIS ACTIVA | Requiere corpus explícito de manuales, tratados e historias disciplinares. |
+| Incorporación sostenida al relato canónico | NO VERIFICADA | No se ha examinado todavía un corpus delimitado de manuales y genealogías. |
+| Equivalencia axiomática Nakasawa/Whitney | NO VERIFICADA | Requiere comparación matemática directa, incluida la Parte IV de Nishimura y Kuroda. |
+| Whitney citó a Nakasawa | NO VERIFICADA | El texto completo de Whitney (1935) y su bibliografía siguen pendientes de inspección. |
+
+### Distinciones obligatorias
+
+- Birkhoff: reconocimiento explícito de resultados matemáticos en una discusión técnica.
+- Dlab: por ahora, referencia bibliográfica conjunta; no equipararla a adopción matemática.
+- Citación no equivale automáticamente a adopción.
+- Literatura especializada no equivale a canon disciplinar.
+- No se ha demostrado una ruptura de la cadena de referencias; existe evidencia positiva de citación posterior. Esto no demuestra estabilidad de atribución en toda la literatura especializada.
+
+### Próximas pruebas
+
+1. Examinar el cuerpo completo del artículo de Dlab (1964), pp. 241–246.
+2. Examinar manuales y tratados posteriores, empezando por Welsh y Oxley; registrar edición, año, índice, bibliografía y tratamiento en el texto.
+3. Inspeccionar el artículo completo de Whitney (1935), incluida la bibliografía.
+4. Leer la Parte IV de Nishimura y Kuroda (2009) para delimitar equivalencia y diferencias axiomáticas.
+
+### Estado
+
+NAK-001 permanece **PRELIMINAR / VERIFICACIÓN DOCUMENTAL ABIERTA**. No se cierra la fase ni se confirma la hipótesis de visibilidad canónica débil. La corrección refuta parcialmente un diagnóstico anterior; no demuestra por sí sola el diagnóstico sustituto.
