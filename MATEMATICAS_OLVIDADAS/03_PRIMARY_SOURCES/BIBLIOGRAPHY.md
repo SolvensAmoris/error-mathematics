@@ -1,7 +1,7 @@
 # BIBLIOGRAPHY — Registro bibliográfico
 
 **Identificador:** MO-SRC-001  
-**Versión:** 0.1.0-provisional  
+**Versión:** 0.1.1-provisional  
 **Fecha:** 2026-12-09  
 **Estado:** CORPUS CANDIDATO / METADATOS NO VERIFICADOS  
 **Ámbito:** NAK-001, KER-001, WOM-001, POL-001, TRA-001 y marco transversal GEN-000.
@@ -61,12 +61,18 @@ La prioridad no expresa confianza. Se elimina la antigua escala de confianza «a
 
 | ID | Ficha candidata | Tipo | Uso previsto (pendiente de cotejo) | Estado | Prioridad | Acceso | Rol |
 |---|---|---|---|---|---|---|---|
-| NAK-B01 | Nishimura, H. y Kuroda, S. (eds.), *A Lost Mathematician, Takeo Nakasawa: The Forgotten Father of Matroid Theory*, Birkhäuser, 2009. | Edición / traducción / estudio | Localizar los trabajos atribuidos a Nakasawa y examinar el análisis editorial sobre su relación con Whitney. Verificar índice, contenido, edición y paginación. | Metadatos: UNVERIFIED; contenido: NOT-EXAMINED | P1 | UNKNOWN | Objeto matemático / atribución |
+| NAK-B01 | Nishimura, H. y Kuroda, S. (eds.), *A Lost Mathematician, Takeo Nakasawa: The Forgotten Father of Matroid Theory*, Birkhäuser, 2009. | Edición / traducción / estudio | Localizar los trabajos atribuidos a Nakasawa y examinar el análisis editorial sobre su relación con Whitney. | Metadatos: META-VERIFIED (catálogo Springer); contenido: PARTIALLY-EXAMINED (índice y descripción editorial; análisis matemático pendiente) | P1 | AVAILABLE-INSTITUTIONAL | Objeto matemático / atribución |
 | NAK-B02 | Whitney, H., “On the Abstract Properties of Linear Dependence”, *American Journal of Mathematics*, vol. 57 (1935). | PRIMARIA | Cotejar el texto original, su formulación y su aparato de referencias. Completar número, páginas y DOI/identificador si corresponde. | Metadatos: UNVERIFIED; contenido: NOT-EXAMINED | P1 | UNKNOWN | Objeto matemático / atribución |
 | NAK-B03 | Nakasawa, T., trabajos atribuidos a *Science Reports of the Tokyo Bunrika Daigaku*, Section A, 1935–1936; títulos, números y paginación por determinar. | PRIMARIA | Identificar individualmente cada publicación en el catálogo y cotejarla con las reproducciones o transcripciones de NAK-B01. No tratar la referencia colectiva como cuatro artículos ya confirmados. | Metadatos: UNVERIFIED; contenido: NOT-EXAMINED | P1 | UNKNOWN | Producción / canal |
-| NAK-B04 | Registros y posibles reseñas de los trabajos de Nakasawa en *Zentralblatt für Mathematik* y *Jahrbuch über die Fortschritte der Mathematik*, periodo por delimitar. | REGISTRO BIBLIOGRÁFICO / RESEÑA, según cada resultado | Investigar la visibilidad bibliográfica documentada y los límites de cobertura. Cada resultado debe identificarse por separado; una búsqueda negativa no demuestra ausencia de circulación o recepción. | No iniciado | P1 | UNKNOWN | Canal / recepción |
+| NAK-B04 | Registros y posibles reseñas de los trabajos de Nakasawa en *Zentralblatt für Mathematik* y *Jahrbuch über die Fortschritte der Mathematik*, periodo por delimitar. | REGISTRO BIBLIOGRÁFICO / RESEÑA, según cada resultado | Investigar la visibilidad bibliográfica documentada y los límites de cobertura. Identificadores aportados: Zbl 0012.22001 y JFM 62.0649.01; fichas directas aún pendientes. | Identificadores reportados; metadatos de ficha: UNVERIFIED; contenido: NOT-EXAMINED | P1 | UNKNOWN | Canal / recepción |
 
 **Dependencia:** NAK-B01 puede facilitar el acceso a reproducciones de los textos originales, pero no reemplaza la identificación bibliográfica ni el cotejo de los ejemplares originales de NAK-B03. NAK-B04 no «decide» por sí solo si hubo pérdida de circulación o recepción; aporta evidencia limitada a los registros efectivamente localizados.
+
+| NAK-B05 | Birkhoff, G., *Lattice Theory*, edición revisada, 1948, p. 104, n. 7. | MONOGRAFÍA MATEMÁTICA / FUENTE DE CITACIÓN | Cotejar el reconocimiento de los trabajos de Nakasawa en la discusión sobre independencia y retículos. | Metadatos: META-VERIFIED; contenido: EXAMINED (pasaje localizado); uso: SUPPORTS-CLAIM (citación y reconocimiento de resultados) | P1 | AVAILABLE-LOCAL | Citación / recepción |
+| NAK-B06 | Dlab, V., “Algebraic Dependence Structures (Preliminary Communication)”, *Commentationes Mathematicae Universitatis Carolinae*, 5(4), 1964, pp. 241–246. | PRIMARIA PARA SU PROPIA ARGUMENTACIÓN / ARTÍCULO MATEMÁTICO | Examinar el teorema de p. 245 que relaciona sus resultados con referencias [3] Nakasawa y [6] Whitney. | Metadatos: META-VERIFIED; contenido: EXAMINED; uso: SUPPORTS-CLAIM (relación matemática explícita, alcance limitado) | P1 | AVAILABLE-LOCAL | Citación / adopción |
+| NAK-B07 | Kung, J. P. S., “Matroids”, en *Handbook of Algebra*, vol. 1, ed. M. Hazewinkel, Elsevier, 1996, pp. 157–182. | CAPÍTULO DE MANUAL / SÍNTESIS ESPECIALIZADA | Analizar la coexistencia de reconocimiento de los sistemas de Nakasawa y Whitney, la frase sobre «obscurity» y la referencia a los tres trabajos de Nakasawa. | Metadatos: META-VERIFIED; contenido: PARTIALLY-EXAMINED; uso: SUPPORTS-CLAIM (presencia y asimetría narrativa) | P1 | AVAILABLE-LOCAL | Canon / atribución |
+| NAK-B08 | Oxley, J., *Matroid Theory*, 2.ª ed., Oxford University Press, 2011, cap. 1, p. 1 y bibliografía. | MANUAL / TRATADO ESPECIALIZADO | Evaluar la mención explícita de Nakasawa como pionero, la remisión a Kung y Schrijver y la inclusión de los tres trabajos en bibliografía. | Metadatos: META-VERIFIED; contenido: PARTIALLY-EXAMINED; uso: CONTRADICTS-CLAIM (ausencia general en manuales modernos) | P1 | AVAILABLE-LOCAL | Canon / atribución |
+| NAK-B09 | Welsh, D. J. A., *Matroid Theory*, Academic Press, 1976. | MANUAL / MONOGRAFÍA ESPECIALIZADA | Comprobar índice, bibliografía y tratamiento histórico. Ejemplar digital localizado con acceso restringido. | Metadatos: META-VERIFIED; contenido: NOT-EXAMINED | P1 | LOCATED-NOT-ACCESSIBLE | Canon / atribución |
 
 ---
 
@@ -153,21 +159,21 @@ Este bloque reúne obras de contexto. No constituye un sexto expediente empíric
 
 | Bloque | Entradas |
 |---|---:|
-| NAK-001 | 4 |
+| NAK-001 | 9 |
 | KER-001 | 7 |
 | WOM-001 | 9 |
 | POL-001 | 3 |
 | TRA-001 | 6 |
 | GEN-000 | 9 |
-| **TOTAL** | **38** |
+| **TOTAL** | **43** |
 
 | Control | Estado inicial |
 |---|---:|
-| Metadatos META-VERIFIED | 0 |
+| Metadatos META-VERIFIED | 5 |
 | Metadatos UNVERIFIED | 38 |
-| Contenido EXAMINED | 0 |
-| Disponibilidad confirmada | 0 |
-| Uso probatorio evaluado | 0 |
+| Contenido EXAMINED | 2 |
+| Disponibilidad confirmada | 4 |
+| Uso probatorio evaluado | 4 |
 
 El resumen describe el estado de este registro al crearse. Debe actualizarse solo después de ejecutar y documentar cada control.
 
@@ -196,7 +202,8 @@ No convertir la falta de localización en inexistencia. Si una ficha no puede co
 
 | Versión | Cambio | Naturaleza |
 |---|---|---|
-| 0.1.0-provisional | Primera consolidación del corpus candidato; 38 entradas distribuidas en cinco expedientes y un bloque transversal. Se separan controles de metadatos, acceso, examen de contenido y uso probatorio. | Registro inicial; no incorpora verificación empírica. |
+| 0.1.0-provisional | Primera consolidación del corpus candidato; 38 entradas distribuidas en cinco expedientes y un bloque transversal. | Registro inicial. |
+| 0.1.1-provisional | Se incorporan cinco fuentes de NAK-001 y se actualizan estados de examen de Springer, Birkhoff, Dlab, Kung, Oxley y Welsh. | Actualización basada en inspección documental parcial; no valida el corpus completo. |
 
 **Estado de la tarea:** REGISTRO ESPECIFICADO. La verificación bibliográfica y el examen de contenido no se han ejecutado por el hecho de crear este archivo.
 
