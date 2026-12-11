@@ -17,6 +17,6 @@ The comparator checked the reference status, four execution parameters, C0/C1/C2
 
 Some reference leaves map to multiple checks: the aggregate C0/C1/C2 sample count is checked against each of three observed conditions; Cnull FPR is checked for both indicators; each C3 reference rate is checked for both indicators.
 
-The complete 51-row comparison table and generated `summary.json` / `replicate_results.csv` are preserved in the [GitHub Actions artifact](https://github.com/SolvensAmoris/error-mathematics/actions/runs/48825320620/artifacts/16544996438). Artifact SHA-256: `d007964e7d45297872be9985cf02580653204173c86fc5f1a9752f1a1e6615d6`. Expires 2027-01-10 16:28:46 UTC.
+The complete 51-row comparison table and generated `summary.json` / `replicate_results.csv` are preserved in the [GitHub Actions artifact](https://github.com/SolvensAmoris/error-mathematics/actions/runs/48825557587/artifacts/16544746899). Artifact SHA-256: `4fd7f7d792eed616a7a4e5c42ff8c4b86d95141447ff73419406e99876e08e99`. Expires 2027-01-10 16:30:01 UTC.
 
 This is reproducibility of the checked-in synthetic artifact under the declared source, seed, environment, and tolerances. It is not independent replication, physical evidence, or support for identity/continuity claims.
