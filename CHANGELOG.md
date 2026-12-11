@@ -1,3 +1,11 @@
+## 2026-12-11 — SMITH CHART: compensación de inductancia parásita
+- Se añadió `docs/SMITH_CHART_PARASITIC_COMPENSATION.md` con la derivación de una adaptación en paralelo para (z_L=0.5+j0.5), (Z_0=50\,\Omega) y (f=1\,\text{GHz}).
+- Se distinguió la susceptancia normalizada de la admitancia física requerida y se obtuvo (C_{ideal}=3.1831\,\text{pF}).
+- Bajo el modelo serie (L_s-C), con (L_s=0.5\,\text{nH}) y (R_s=0), se derivó (C_{comp}=2.9949\,\text{pF}), que cancela la reactancia parásita en el punto de diseño.
+- Se contrastó el capacitor ideal sin compensación: (|\Gamma|\approx0.03350), (S_{11}\approx-29.50\,\text{dB}), (Z_T\approx49.776-j3.337\,\Omega).
+- Se delimitó que la adaptación exacta es analítica y condicionada al modelo; resistencia serie, encapsulado, montaje, banda y medición quedan fuera de la demostración.
+- Se actualizó el mapa del README. No se modificó `chip-4-elementos`; una transferencia posterior requerirá traducir el caso a contrato, datos y pruebas explícitas.
+
 ## 2026-12-09 — GOOGLE DEEPMIND LIMIT: Addendum 005, Teorema 1
 - Se añadió `docs/DEEPMIND-LIMIT-001_ADDENDUM-005.md` v0.2 con la reconstrucción formal del Teorema 1 de *On the Theoretical Limitations of Embedding-Based Retrieval*.
 - Se corrigió la atribución de la demostración: el argumento es sphere packing, no dimensión VC ni Sauer-Shelah.
