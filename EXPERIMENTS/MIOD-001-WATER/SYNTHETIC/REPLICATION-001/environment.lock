@@ -1,3 +1,5 @@
-# Exact direct/runtime toolchain versions for this replication image.
+# Base image is pinned in Dockerfile; repeated here as environment provenance.
+# base_image=python:3.11.11-slim@sha256:081075da77b2b55c23c088251026fb69a7b2bf92471e491ff5fd75c192fd38e5
+# python=3.11.11
 pip==24.0
 numpy==1.26.4
