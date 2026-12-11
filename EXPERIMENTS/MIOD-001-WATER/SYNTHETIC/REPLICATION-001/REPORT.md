@@ -4,8 +4,8 @@
 **Coverage-aware comparator verdict:** `REPRODUCIBLE`  
 **Coverage-aware comparison:** **51/51 checks passed**  
 **Reference coverage:** 45 scalar leaves; 44 mapped; 1 explicitly excluded; 0 unclassified.  
-**GitHub Actions run:** [48825320620](https://github.com/SolvensAmoris/error-mathematics/actions/runs/48825320620)  
-**Run commit:** `b44b973c1f8d6f1645b4b8f1ae50959d12976c04`  
+**GitHub Actions run:** [48825557587](https://github.com/SolvensAmoris/error-mathematics/actions/runs/48825557587)  
+**Run commit:** `c0cd46a1fed70ffc6d9dd2f16eb3213c234486e6`  
 **Reference commit:** `58c1ebbcbf666e4b83dd025f450c2304b53a04c0`  
 **Declared seed:** `20261125` (read from and checked against `seeds.json`)  
 **Date:** 2026-12-11
@@ -60,7 +60,7 @@ FDR depends on the synthetic scenario prevalence and is not a field estimate.
 
 ## Output provenance
 
-The coverage-aware outputs (`summary.json`, `replicate_results.csv`, and `diff_report.md`) were preserved as GitHub Actions artifact `miod-001-replication-results`, [artifact ID 16544996438](https://github.com/SolvensAmoris/error-mathematics/actions/runs/48825320620/artifacts/16544996438), SHA-256 digest `d007964e7d45297872be9985cf02580653204173c86fc5f1a9752f1a1e6615d6`. The artifact expires **2027-01-10 16:28:46 UTC**.
+The coverage-aware outputs (`summary.json`, `replicate_results.csv`, and `diff_report.md`) were preserved as GitHub Actions artifact `miod-001-replication-results`, [artifact ID 16544746899](https://github.com/SolvensAmoris/error-mathematics/actions/runs/48825557587/artifacts/16544746899), SHA-256 digest `4fd7f7d792eed616a7a4e5c42ff8c4b86d95141447ff73419406e99876e08e99`. The artifact expires **2027-01-10 16:30:01 UTC**.
 
 The earlier run's artifact remains historical: ID `16446363858`, digest `11317d670241f90f71e6a3670d13e3c71cde2363de4cb57c0c7f5ce55e14c440`.
 
