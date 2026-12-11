@@ -58,6 +58,7 @@ Estas son definiciones de trabajo; no afirman que todo error o fallo tenga una �
 - `EVIDENCE/`: registro de evidencia y procedencia.
 - `FAILED_HYPOTHESES/`: hipótesis rechazadas, no respaldadas o reemplazadas.
 - `docs/CASE_STUDY_DEEPMIND_AI_AGENTS_SELF_GOVERN.md`: estudio de caso sobre gobernanza operativa delegada en el experimento de Google DeepMind; v0.1, borrador auditado / verificación abierta.
+- `docs/SMITH_CHART_PARASITIC_COMPENSATION.md`: derivación de adaptación en paralelo mediante Carta de Smith, con compensación analítica de inductancia serie parásita; v0.1, modelo LC idealizado, sin validación experimental.
 - `docs/CASE_STUDY_DEEPMIND_LIMIT.md`: auditoría de la estructura combinatoria de LIMIT y LIMIT-small; los qrels publicados contienen 1,000 consultas y 46 documentos relevantes únicos por variante, con conjuntos activos completamente disjuntos; la ejecución independiente del generador queda como inferencia.
 - `docs/DEEPMIND-LIMIT-001_ADDENDUM-005.md`: reconstrucción del Teorema 1 de *On the Theoretical Limitations of Embedding-Based Retrieval* mediante sphere packing; delimita hipótesis, relajaciones, evidencia empírica y relación con REPRESENTATION ≠ STATE. v0.2, congelado documentalmente.
 - `docs/SCIENTISTTWO_OUTPUT_CATALOG.md`: inventario de 86 PDFs del catálogo oficial ScientistTwo; claves OUT locales, no IDs de origen.
