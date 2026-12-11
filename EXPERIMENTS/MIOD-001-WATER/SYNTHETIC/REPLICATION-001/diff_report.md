@@ -1,56 +1,22 @@
-# Field-by-field replication comparison
+# Coverage-aware comparison summary
 
-**Verdict:** `REPRODUCIDO`  
-**Checks passed:** 42/42  
-**Rate tolerance:** ±0.005 absolute (±0.5 percentage points).  
-**Count tolerance:** exact integer equality.  
-**Threshold tolerance:** absolute difference ≤ 1e-12.
+**Verdict:** `REPRODUCIBLE`  
+**Checks passed:** **51/51**  
+**Reference scalar leaves:** 45  
+**Mapped reference leaves:** 44  
+**Intentionally excluded:** 1  
+**Unmapped / unclassified:** 0
 
-| Field | Reference | Replication | Difference | Result | Type |
-|---|---:|---:|---:|---|---|
-| `thresholds.C3.pearson` | 0.0423393993443 | 0.0423393993443 | 0 | PASS | absolute threshold |
-| `thresholds.C3.dcor` | 0.0496989963642 | 0.0496989963642 | 2.22044604925e-16 | PASS | absolute threshold |
-| `thresholds.C4.pearson` | 0.0379617193209 | 0.0379617193209 | 0 | PASS | absolute threshold |
-| `thresholds.C4.dcor` | 0.0475944668534 | 0.0475944668534 | 0 | PASS | absolute threshold |
-| `thresholds.C5.pearson` | 0.0400979409908 | 0.0400979409908 | 0 | PASS | absolute threshold |
-| `thresholds.C5.dcor` | 0.0470475207834 | 0.0470475207834 | 0 | PASS | absolute threshold |
-| `thresholds.C6.pearson` | 0.207476443594 | 0.207476443594 | 0 | PASS | absolute threshold |
-| `thresholds.C6.dcor` | 0.0631487029099 | 0.0631487029099 | 5.55111512313e-17 | PASS | absolute threshold |
-| `C0_C1_C2.pearson_detections` | 0 | 0 | 0 | PASS | count |
-| `C0_C1_C2.dcor_detections` | 0 | 0 | 0 | PASS | count |
-| `Cnull.pearson_false_positives` | 8 | 8 | 0 | PASS | count |
-| `Cnull.pearson.FPR` | 0.04 | 0.04 | 0 | PASS | rate |
-| `Cnull.dcor_false_positives` | 8 | 8 | 0 | PASS | count |
-| `Cnull.dcor.FPR` | 0.04 | 0.04 | 0 | PASS | rate |
-| `C3_noise_0.05.pearson.detection_rate` | 0 | 0 | 0 | PASS | rate |
-| `C3_noise_0.05.dcor.detection_rate` | 0 | 0 | 0 | PASS | rate |
-| `C3_noise_0.10.pearson.detection_rate` | 0 | 0 | 0 | PASS | rate |
-| `C3_noise_0.10.dcor.detection_rate` | 0 | 0 | 0 | PASS | rate |
-| `C3_noise_0.25.pearson.detection_rate` | 1 | 1 | 0 | PASS | rate |
-| `C3_noise_0.25.dcor.detection_rate` | 1 | 1 | 0 | PASS | rate |
-| `C3_noise_0.50.pearson.detection_rate` | 1 | 1 | 0 | PASS | rate |
-| `C3_noise_0.50.dcor.detection_rate` | 1 | 1 | 0 | PASS | rate |
-| `C4_detection_rates.pearson` | 1 | 1 | 0 | PASS | rate |
-| `C4_detection_rates.dcor` | 1 | 1 | 0 | PASS | rate |
-| `C5_detection_rates.pearson` | 1 | 1 | 0 | PASS | rate |
-| `C5_detection_rates.dcor` | 1 | 1 | 0 | PASS | rate |
-| `C6_detection_rates.pearson` | 0.04 | 0.04 | 0 | PASS | rate |
-| `C6_detection_rates.dcor` | 0.31 | 0.31 | 0 | PASS | rate |
-| `classifier_metrics.pearson.TP` | 408 | 408 | 0 | PASS | count |
-| `classifier_metrics.pearson.FN` | 192 | 192 | 0 | PASS | count |
-| `classifier_metrics.pearson.FP` | 8 | 8 | 0 | PASS | count |
-| `classifier_metrics.pearson.TN` | 192 | 192 | 0 | PASS | count |
-| `classifier_metrics.pearson.FPR` | 0.04 | 0.04 | 0 | PASS | rate |
-| `classifier_metrics.pearson.FNR` | 0.32 | 0.32 | 0 | PASS | rate |
-| `classifier_metrics.pearson.FDR` | 0.0192307692308 | 0.0192307692308 | 0 | PASS | rate |
-| `classifier_metrics.dcor.TP` | 462 | 462 | 0 | PASS | count |
-| `classifier_metrics.dcor.FN` | 138 | 138 | 0 | PASS | count |
-| `classifier_metrics.dcor.FP` | 8 | 8 | 0 | PASS | count |
-| `classifier_metrics.dcor.TN` | 192 | 192 | 0 | PASS | count |
-| `classifier_metrics.dcor.FPR` | 0.04 | 0.04 | 0 | PASS | rate |
-| `classifier_metrics.dcor.FNR` | 0.23 | 0.23 | 0 | PASS | rate |
-| `classifier_metrics.dcor.FDR` | 0.0170212765957 | 0.0170212765957 | 0 | PASS | rate |
+## Explicit exclusion
 
-Missing values are failures, not silently skipped. C3 noise is a sensitivity analysis and is excluded from the global confusion metrics.
+- `interpretation`: narrative interpretation is not compared as a scalar. Its scientific scope requires textual review.
 
-A successful synthetic replication does not validate the physical water protocol or support identity/continuity claims.
+## Comparison scope
+
+The comparator checked the reference status, four execution parameters, C0/C1/C2 sample counts and aggregate detections, Cnull sample count/false positives/FPR, C3 noise sensitivity rates, C4-C6 detection rates, calibration thresholds, and all global classifier counts and rates.
+
+Some reference leaves map to multiple checks: the aggregate C0/C1/C2 sample count is checked against each of three observed conditions; Cnull FPR is checked for both indicators; each C3 reference rate is checked for both indicators.
+
+The complete 51-row comparison table and generated `summary.json` / `replicate_results.csv` are preserved in the [GitHub Actions artifact](https://github.com/SolvensAmoris/error-mathematics/actions/runs/48825557587/artifacts/16544746899). Artifact SHA-256: `4fd7f7d792eed616a7a4e5c42ff8c4b86d95141447ff73419406e99876e08e99`. Expires 2027-01-10 16:30:01 UTC.
+
+This is reproducibility of the checked-in synthetic artifact under the declared source, seed, environment, and tolerances. It is not independent replication, physical evidence, or support for identity/continuity claims.
