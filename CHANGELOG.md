@@ -1,3 +1,11 @@
+## 2026-12-12 — CHANDRASEKARAN-001: matriz inicial de auditoría matemática
+- Se añadió `docs/CHANDRASEKARAN-001-MATHEMATICAL-AUDIT-MATRIX-v0.1.md` para `An algebraic quantization of gravity from the null cone`, arXiv:2611.34924v4.
+- Se separaron diez obligaciones matemáticas en fidelidad documental, validez algebraica, validez analítica, régimen de validez y alcance inferencial.
+- Se registró como punto crítico la positividad que alimenta (5.47): el soporte localizado es perturbativo / a un loop y falta identificar una cota explícita suficiente de órdenes superiores para extender la conclusión al régimen exacto.
+- Se conservaron controles negativos: (4.53) sí respalda la convergencia absoluta de la reordenación examinada; no se registró una refutación algebraica directa de la prueba de ciclos.
+- Se distinguieron los argumentos sobre (C_D) y (C_b), y se mantuvieron como parciales las cotas y la finitud de traza a un loop.
+- La matriz es inicial y parcial; no afirma refutación del artículo ni auditoría independiente completa.
+
 ## 2026-12-11 — SMITH CHART: compensación de inductancia parásita
 - Se añadió `docs/SMITH_CHART_PARASITIC_COMPENSATION.md` con la derivación de una adaptación en paralelo para (z_L=0.5+j0.5), (Z_0=50\,\Omega) y (f=1\,\text{GHz}).
 - Se distinguió la susceptancia normalizada de la admitancia física requerida y se obtuvo (C_{ideal}=3.1831\,\text{pF}).
