@@ -62,6 +62,8 @@ Este expediente reutilizará, cuando corresponda, los principios metodológicos 
 - `GUION_ENTREVISTA_EVIDENCIA_v0.1.md`: entrevista, solicitud mínima de evidencia y consentimiento por actividad.
 - `FICHA_TAREA_PORTABILIDAD_v0.1.md`: registro de línea base, migración, costos, tiempos y comparabilidad.
 - `TAREA_REFERENCIA_PORTABILIDAD_v0.1/`: fixture sintético de corrección de código, con implementación inicial defectuosa y pruebas de aceptación.
+- `CYBERIDEAS_CYBERAGENTE_SOURCE_REGISTER_v0.1.md`: registro de la ficha técnica pública de CyberAgente Enterprise; las afirmaciones del proveedor se separan de la implementación y verificación. El PDF se consultó en su URL pública, pero su binario y SHA-256 no quedaron archivados en esta versión.
+- `CYB-TECHNICAL-VERIFICATION-PLAN_v0.1.md`: plan de pruebas autorizadas para HMAC, anti-replay concurrente, RLS, segmentación de red, aprobación humana/TOCTOU y dos comprobaciones complementarias.
 
 ## Estado actual
 
@@ -76,6 +78,7 @@ Este expediente reutilizará, cuando corresponda, los principios metodológicos 
 - [x] Fichas de medición para diez indicadores (v0.1-draft).
 - [x] Ficha de elegibilidad v0.2.
 - [x] Ficha de elegibilidad v0.3 y registro del caso cero ORG-000.
+- [x] Registro documental inicial de afirmaciones públicas de CyberAgente Enterprise y plan técnico de verificación (no ejecutado).
 - [ ] Reclutamiento, ejecución, análisis y verificación.
 - [ ] Artículo de Substack (posterior a resultados verificables).
 
