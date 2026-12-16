@@ -55,7 +55,7 @@ Este expediente reutilizará, cuando corresponda, los principios metodológicos 
 
 - `PROTOCOLO_PILOTO_v0.1.md`: elegibilidad, muestreo, unidades, tarea comparable, portabilidad y reglas de evidencia.
 - `FICHAS_INDICADORES_v0.1.md`: diez fichas con unidad, denominador, periodo, fuente, cálculo y aceptación.
-- `FICHA_ELEGIBILIDAD_v0.1.md`: cribado y selección de organizaciones candidatas.
+- `FICHA_ELEGIBILIDAD_v0.1.md`: versión inicial de cribado, sustituida para nuevas aplicaciones por v0.2.\n- `FICHA_ELEGIBILIDAD_v0.2.md`: lista Sí/No/No se sabe, evidencia mínima y dictamen separado para comparación de portabilidad o estudio descriptivo.
 - `GUION_ENTREVISTA_EVIDENCIA_v0.1.md`: entrevista, solicitud mínima de evidencia y consentimiento por actividad.
 - `FICHA_TAREA_PORTABILIDAD_v0.1.md`: registro de línea base, migración, costos, tiempos y comparabilidad.
 - `TAREA_REFERENCIA_PORTABILIDAD_v0.1/`: fixture sintético de corrección de código, con implementación inicial defectuosa y pruebas de aceptación.
@@ -70,7 +70,7 @@ Este expediente reutilizará, cuando corresponda, los principios metodológicos 
 - [x] Unidad primaria: relación organización–proveedor–capa–carga de trabajo crítica; organización como unidad de muestreo.
 - [x] Diseño inicial de variables e indicadores.
 - [x] Protocolo exploratorio de muestreo, comparación y portabilidad (v0.1-draft).
-- [x] Fichas de medición para diez indicadores (v0.1-draft).
+- [x] Fichas de medición para diez indicadores (v0.1-draft).\n- [x] Ficha de elegibilidad v0.2 con criterios de comparabilidad, seguridad, autorización y trazabilidad.
 - [ ] Reclutamiento, ejecución, análisis y verificación.
 - [ ] Artículo de Substack (posterior a resultados verificables).
 
