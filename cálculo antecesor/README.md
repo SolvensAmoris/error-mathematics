@@ -51,16 +51,23 @@ Concentración por capa, sustituibilidad, acoplamiento técnico, costo y tiempo 
 
 Este expediente reutilizará, cuando corresponda, los principios metodológicos de `ERROR_THEORY.md`, `PRINCIPLES.md`, `MATHEMATICAL_MODEL/` y los registros experimentales existentes. No asumirá que las matrices o implementaciones de otras líneas son directamente transferibles: cada reutilización deberá justificarse y documentarse.
 
+## Artefactos del piloto
+
+- `PROTOCOLO_PILOTO_v0.1.md`: elegibilidad, muestreo, unidades, tarea comparable, portabilidad y reglas de evidencia.
+- `FICHAS_INDICADORES_v0.1.md`: diez fichas con unidad, denominador, periodo, fuente, cálculo y aceptación.
+
 ## Estado actual
 
 - [x] Repositorio inspeccionado.
 - [x] Rama de investigación creada desde `main`.
 - [x] Carpeta inicial registrada mediante este README.
 - [ ] Inventario de matrices e implementaciones reutilizables.
-- [ ] Delimitación sectorial, temporal y de proveedores.
-- [ ] Diseño de variables e indicadores.
-- [ ] Protocolo de recolección y comparación.
-- [ ] Ejecución, análisis y verificación.
+- [x] Delimitación piloto: desarrollo de software con agentes de IA; ventana de elegibilidad de seis meses.
+- [x] Unidad primaria: relación organización–proveedor–capa–carga de trabajo crítica; organización como unidad de muestreo.
+- [x] Diseño inicial de variables e indicadores.
+- [x] Protocolo exploratorio de muestreo, comparación y portabilidad (v0.1-draft).
+- [x] Fichas de medición para diez indicadores (v0.1-draft).
+- [ ] Reclutamiento, ejecución, análisis y verificación.
 - [ ] Artículo de Substack (posterior a resultados verificables).
 
 **No hay resultados empíricos ni conclusiones demostradas en esta etapa.**
