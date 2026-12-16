@@ -36,25 +36,25 @@ Estas definiciones son provisionales y deben revisarse con la delimitación del 
 | Autonomía efectiva | Capacidad de negociación | Rechazo de condiciones | Evidencia de que la organización pudo rechazar o renegociar un cambio sin interrupción o pérdida desproporcionada | Historial contractual, alternativas disponibles, entrevistas trianguladas | CANDIDATO. Percepción del entrevistado no basta por sí sola. |
 | Eficiencia (variable separada) | Desempeño por carga | Costo y calidad | Costo total por tarea aceptada y calidad obtenida bajo una carga común | Benchmark controlado; mismos datos, rúbrica, volumen, configuración y supervisión | CANDIDATO. No inferir dependencia a partir de eficiencia. |
 
-## 4. Unidad de análisis y estratificación
+## 4. Unidad de análisis y delimitación del piloto
 
-La unidad primaria aún no está fijada. Candidatos:
-- organización;
-- relación organización-proveedor;
-- carga de trabajo crítica;
-- capa de infraestructura dentro de una organización.
+- **Sector:** organizaciones que usan agentes de IA para tareas de desarrollo de software.
+- **Unidad de muestreo:** organización.
+- **Unidad primaria de análisis:** relación organización–proveedor–capa–carga de trabajo crítica.
+- **Carga:** tarea de programación acotada y reproducible, con criterios comunes definidos antes de la comparación.
+- **Capas iniciales:** modelo/API y plataforma de coordinación. Añadir nube solo si costos y dependencias pueden atribuirse por separado.
 
-No mezclar unidades en una misma tasa sin un modelo explícito. La observación debe estratificarse por capa, porque la organización puede tener sustituibilidad de modelos y dependencia fuerte de nube, energía, conectividad o coordinación.
+La organización puede generar varias relaciones observadas; estas no cuentan como organizaciones independientes. Las comparaciones entre proveedores dentro de cada caso son primarias. Las comparaciones agregadas entre organizaciones serán descriptivas cuando las tareas difieran.
 
-## 5. Capas de infraestructura candidatas
+La elegibilidad provisional exige uso operativo regular durante los seis meses anteriores, secuencia de acciones/herramientas y una carga identificable. La definición y los criterios completos están en `PROTOCOLO_PILOTO_v0.1.md`.
 
-1. Cómputo / nube / aceleradores.
-2. Modelos y APIs.
-3. Energía y suministro eléctrico.
-4. Conectividad y transporte de datos.
-5. Plataformas de coordinación, orquestación, observabilidad y permisos.
+## 5. Capas incluidas en el piloto
 
-No asumir que todas las capas serán incluidas. La selección dependerá del sector y de la trazabilidad de datos.
+1. Modelos y APIs.
+2. Plataformas de coordinación/orquestación.
+3. Nube: inclusión condicional, solo si costos, contratos y dependencias son atribuibles por separado.
+
+Energía y conectividad quedan fuera del piloto inicial salvo dependencia directa, material y observable. No imputar costos compartidos sin regla explícita.
 
 ## 6. Hipótesis y contrastes
 
@@ -107,12 +107,15 @@ No almacenar secretos comerciales, credenciales ni datos personales innecesarios
 - [x] Constructos iniciales separados.
 - [x] Dimensiones e indicadores candidatos.
 - [x] Hipótesis y falsadores preliminares.
-- [ ] Seleccionar sector y justificación.
-- [ ] Seleccionar periodo y unidad de análisis.
-- [ ] Seleccionar capas y proveedores según evidencia disponible.
-- [ ] Definir muestra/casos y estrategia de acceso.
-- [ ] Fijar estándares de calidad y tareas críticas.
-- [ ] Probar viabilidad de cada indicador con un caso piloto.
-- [ ] Preregistrar protocolo antes de análisis confirmatorio.
+- [x] Seleccionar sector piloto y justificación provisional.
+- [x] Especificar ventana de elegibilidad y unidad de análisis.
+- [x] Delimitar capas iniciales.
+- [x] Especificar muestreo intencional, meta inicial de seis organizaciones y registro de selección.
+- [x] Crear protocolo piloto v0.1-draft.
+- [x] Crear fichas de medición para diez indicadores.
+- [ ] Reclutar organizaciones y validar acceso.
+- [ ] Fijar tareas y rúbricas específicas por caso.
+- [ ] Probar viabilidad y confiabilidad de los indicadores.
+- [ ] Revisar matriz y preregistrar antes de cualquier análisis confirmatorio.
 
 **Dictamen:** matriz de diseño inicial; todavía no es un instrumento validado ni una autorización para recolectar datos confirmatorios.
