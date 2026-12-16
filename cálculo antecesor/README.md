@@ -1,6 +1,6 @@
 # Cálculo antecesor
 
-**Estado:** APERTURA DE EXPEDIENTE / INVESTIGACIÓN NO INICIADA FORMALMENTE  
+**Estado:** DISEÑO PILOTO ESPECIFICADO / NO EJECUTADO / NO VALIDADO  
 **Rama:** `research/calculo-antecesor`  
 **Base:** `main` en `64f32808683305aa2342411f810a71ec04d01252`
 
