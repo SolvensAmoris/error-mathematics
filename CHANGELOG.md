@@ -1,3 +1,10 @@
+## 2026-12-17 — MIOD-001: export durable del artifact de reproducibilidad (issue #7, parte A)
+- Se exportó el artifact `miod-001-replication-results` del run 48825557587 (artifact ID 16544746899) antes de su expiración (2027-01-10).
+- Se añadió `SYNTHETIC/REPLICATION-001/ARCHIVE-001/` con `diff_report.md`, `results/summary.json`, `results/replicate_results.csv`, `results/README.md` y `SHA256SUMS.txt`.
+- Se documentó la cadena de procedencia (commits de run y referencia, seed 20261125, digest de imagen base) en `ARCHIVE-001/README.md`.
+- Queda pendiente el depósito en Zenodo con DOI y su registro en `REPORT.md` y `STATUS.md` (requiere token de acceso; no se realizó en este cambio).
+- El estado del rerun sigue siendo `REPRODUCIBLE`; este cambio no transiciona ningún estado del registry.
+
 ## 2026-12-12 — ORGANIZACIÓN DE AUDITORÍAS
 - Se creó `auditorías/` como directorio central e índice para los expedientes de auditoría.
 - Se trasladó CHANDRASEKARAN-001 desde `docs/` a `auditorías/`, conservando su contenido y estado PARCIAL.

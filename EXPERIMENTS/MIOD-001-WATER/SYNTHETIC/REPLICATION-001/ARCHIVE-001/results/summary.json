@@ -1,0 +1,464 @@
+{
+  "status": "SOLO_EVALUACION_DE_INDICADORES_SINTETICOS",
+  "program_version": "0.1.0",
+  "parameters": {
+    "n": 250,
+    "evaluation_replicates": 200,
+    "calibration_replicates": 200,
+    "seed": 20261125,
+    "calibration_seed_streams": [
+      86683157,
+      193992790,
+      3768708464,
+      1327245372
+    ],
+    "evaluation_seed_streams": [
+      367197305,
+      1603324329,
+      4193060078,
+      3158216585,
+      348341701,
+      2857827164
+    ],
+    "tolerance_exact_controls": 1e-10,
+    "calibration_quantile": 0.95
+  },
+  "environment": {
+    "python": "3.11.11",
+    "numpy": "1.26.4"
+  },
+  "thresholds": {
+    "C3": {
+      "pearson": 0.0423393993443294,
+      "dcor": 0.0496989963642277
+    },
+    "C4": {
+      "pearson": 0.037961719320937615,
+      "dcor": 0.04759446685338253
+    },
+    "C5": {
+      "pearson": 0.04009794099076358,
+      "dcor": 0.04704752078340091
+    },
+    "C6": {
+      "pearson": 0.20747644359422782,
+      "dcor": 0.06314870290987684
+    }
+  },
+  "results": {
+    "C0_replica": {
+      "n": 200,
+      "pearson": {
+        "delta_median": 0.0,
+        "delta_p05": 0.0,
+        "delta_p95": 0.0,
+        "detections": 0,
+        "detection_rate": 0.0,
+        "threshold": null,
+        "truth_change": false,
+        "TP": 0,
+        "FN": 0,
+        "FP": 0,
+        "TN": 200,
+        "FPR": 0.0,
+        "FNR": null,
+        "FDR": null
+      },
+      "dcor": {
+        "delta_median": 0.0,
+        "delta_p05": 0.0,
+        "delta_p95": 0.0,
+        "detections": 0,
+        "detection_rate": 0.0,
+        "threshold": null,
+        "truth_change": false,
+        "TP": 0,
+        "FN": 0,
+        "FP": 0,
+        "TN": 200,
+        "FPR": 0.0,
+        "FNR": null,
+        "FDR": null
+      }
+    },
+    "C1_shift": {
+      "n": 200,
+      "pearson": {
+        "delta_median": 1.1102230246251565e-16,
+        "delta_p05": 0.0,
+        "delta_p95": 3.3306690738754696e-16,
+        "detections": 0,
+        "detection_rate": 0.0,
+        "threshold": null,
+        "truth_change": false,
+        "TP": 0,
+        "FN": 0,
+        "FP": 0,
+        "TN": 200,
+        "FPR": 0.0,
+        "FNR": null,
+        "FDR": null
+      },
+      "dcor": {
+        "delta_median": 1.1102230246251565e-16,
+        "delta_p05": 0.0,
+        "delta_p95": 2.220446049250313e-16,
+        "detections": 0,
+        "detection_rate": 0.0,
+        "threshold": null,
+        "truth_change": false,
+        "TP": 0,
+        "FN": 0,
+        "FP": 0,
+        "TN": 200,
+        "FPR": 0.0,
+        "FNR": null,
+        "FDR": null
+      }
+    },
+    "C2_positive_scale": {
+      "n": 200,
+      "pearson": {
+        "delta_median": 1.1102230246251565e-16,
+        "delta_p05": 0.0,
+        "delta_p95": 3.3306690738754696e-16,
+        "detections": 0,
+        "detection_rate": 0.0,
+        "threshold": null,
+        "truth_change": false,
+        "TP": 0,
+        "FN": 0,
+        "FP": 0,
+        "TN": 200,
+        "FPR": 0.0,
+        "FNR": null,
+        "FDR": null
+      },
+      "dcor": {
+        "delta_median": 0.0,
+        "delta_p05": 0.0,
+        "delta_p95": 1.1657341758563954e-16,
+        "detections": 0,
+        "detection_rate": 0.0,
+        "threshold": null,
+        "truth_change": false,
+        "TP": 0,
+        "FN": 0,
+        "FP": 0,
+        "TN": 200,
+        "FPR": 0.0,
+        "FNR": null,
+        "FDR": null
+      }
+    },
+    "C3_noise_0.05": {
+      "n": 200,
+      "pearson": {
+        "delta_median": 0.0059033210667756575,
+        "delta_p05": 0.001023050322043684,
+        "delta_p95": 0.011620120011672341,
+        "detections": 0,
+        "detection_rate": 0.0,
+        "threshold": 0.0423393993443294,
+        "truth_change": null,
+        "TP": null,
+        "FN": null,
+        "FP": null,
+        "TN": null,
+        "FPR": null,
+        "FNR": null,
+        "FDR": null
+      },
+      "dcor": {
+        "delta_median": 0.005522381894207062,
+        "delta_p05": 0.0006346253872044017,
+        "delta_p95": 0.012238794254835832,
+        "detections": 0,
+        "detection_rate": 0.0,
+        "threshold": 0.0496989963642277,
+        "truth_change": null,
+        "TP": null,
+        "FN": null,
+        "FP": null,
+        "TN": null,
+        "FPR": null,
+        "FNR": null,
+        "FDR": null
+      }
+    },
+    "C3_noise_0.10": {
+      "n": 200,
+      "pearson": {
+        "delta_median": 0.020070000973795465,
+        "delta_p05": 0.008846491937786949,
+        "delta_p95": 0.03414824115899141,
+        "detections": 0,
+        "detection_rate": 0.0,
+        "threshold": 0.0423393993443294,
+        "truth_change": null,
+        "TP": null,
+        "FN": null,
+        "FP": null,
+        "TN": null,
+        "FPR": null,
+        "FNR": null,
+        "FDR": null
+      },
+      "dcor": {
+        "delta_median": 0.020997468317210166,
+        "delta_p05": 0.007907793044878564,
+        "delta_p95": 0.0339599714874239,
+        "detections": 0,
+        "detection_rate": 0.0,
+        "threshold": 0.0496989963642277,
+        "truth_change": null,
+        "TP": null,
+        "FN": null,
+        "FP": null,
+        "TN": null,
+        "FPR": null,
+        "FNR": null,
+        "FDR": null
+      }
+    },
+    "C3_noise_0.25": {
+      "n": 200,
+      "pearson": {
+        "delta_median": 0.12182617651432986,
+        "delta_p05": 0.08897348745830953,
+        "delta_p95": 0.15525491742018965,
+        "detections": 200,
+        "detection_rate": 1.0,
+        "threshold": 0.0423393993443294,
+        "truth_change": null,
+        "TP": null,
+        "FN": null,
+        "FP": null,
+        "TN": null,
+        "FPR": null,
+        "FNR": null,
+        "FDR": null
+      },
+      "dcor": {
+        "delta_median": 0.11540558729190237,
+        "delta_p05": 0.08632954614968776,
+        "delta_p95": 0.15449468213143033,
+        "detections": 200,
+        "detection_rate": 1.0,
+        "threshold": 0.0496989963642277,
+        "truth_change": null,
+        "TP": null,
+        "FN": null,
+        "FP": null,
+        "TN": null,
+        "FPR": null,
+        "FNR": null,
+        "FDR": null
+      }
+    },
+    "C3_noise_0.50": {
+      "n": 200,
+      "pearson": {
+        "delta_median": 0.33546865411310506,
+        "delta_p05": 0.27573266444463196,
+        "delta_p95": 0.4128109505175976,
+        "detections": 200,
+        "detection_rate": 1.0,
+        "threshold": 0.0423393993443294,
+        "truth_change": null,
+        "TP": null,
+        "FN": null,
+        "FP": null,
+        "TN": null,
+        "FPR": null,
+        "FNR": null,
+        "FDR": null
+      },
+      "dcor": {
+        "delta_median": 0.3359847499619939,
+        "delta_p05": 0.26203502422833624,
+        "delta_p95": 0.4097181940766084,
+        "detections": 200,
+        "detection_rate": 1.0,
+        "threshold": 0.0496989963642277,
+        "truth_change": null,
+        "TP": null,
+        "FN": null,
+        "FP": null,
+        "TN": null,
+        "FPR": null,
+        "FNR": null,
+        "FDR": null
+      }
+    },
+    "C4_linear_to_quadratic": {
+      "n": 200,
+      "pearson": {
+        "delta_median": 0.8443472196387248,
+        "delta_p05": 0.7406383823768518,
+        "delta_p95": 0.9491718390355703,
+        "detections": 200,
+        "detection_rate": 1.0,
+        "threshold": 0.037961719320937615,
+        "truth_change": true,
+        "TP": 200,
+        "FN": 0,
+        "FP": 0,
+        "TN": 0,
+        "FPR": null,
+        "FNR": 0.0,
+        "FDR": 0.0
+      },
+      "dcor": {
+        "delta_median": 0.5241124907909882,
+        "delta_p05": 0.48013279783478,
+        "delta_p95": 0.5661490443466461,
+        "detections": 200,
+        "detection_rate": 1.0,
+        "threshold": 0.04759446685338253,
+        "truth_change": true,
+        "TP": 200,
+        "FN": 0,
+        "FP": 0,
+        "TN": 0,
+        "FPR": null,
+        "FNR": 0.0,
+        "FDR": 0.0
+      }
+    },
+    "C5_dependence_to_independence": {
+      "n": 200,
+      "pearson": {
+        "delta_median": 0.8637545767571644,
+        "delta_p05": 0.7539823095916566,
+        "delta_p95": 0.9625166870364794,
+        "detections": 200,
+        "detection_rate": 1.0,
+        "threshold": 0.04009794099076358,
+        "truth_change": true,
+        "TP": 200,
+        "FN": 0,
+        "FP": 0,
+        "TN": 0,
+        "FPR": null,
+        "FNR": 0.0,
+        "FDR": 0.0
+      },
+      "dcor": {
+        "delta_median": 0.7423900610622118,
+        "delta_p05": 0.6849709141977474,
+        "delta_p95": 0.7792731762315344,
+        "detections": 200,
+        "detection_rate": 1.0,
+        "threshold": 0.04704752078340091,
+        "truth_change": true,
+        "TP": 200,
+        "FN": 0,
+        "FP": 0,
+        "TN": 0,
+        "FPR": null,
+        "FNR": 0.0,
+        "FDR": 0.0
+      }
+    },
+    "C6_quadratic_to_quartic": {
+      "n": 200,
+      "pearson": {
+        "delta_median": 0.07132599299045847,
+        "delta_p05": 0.006625086273541257,
+        "delta_p95": 0.20473330125395256,
+        "detections": 8,
+        "detection_rate": 0.04,
+        "threshold": 0.20747644359422782,
+        "truth_change": true,
+        "TP": 8,
+        "FN": 192,
+        "FP": 0,
+        "TN": 0,
+        "FPR": null,
+        "FNR": 0.96,
+        "FDR": 0.0
+      },
+      "dcor": {
+        "delta_median": 0.04697915884339576,
+        "delta_p05": 0.005698313263576603,
+        "delta_p95": 0.1046753125995397,
+        "detections": 62,
+        "detection_rate": 0.31,
+        "threshold": 0.06314870290987684,
+        "truth_change": true,
+        "TP": 62,
+        "FN": 138,
+        "FP": 0,
+        "TN": 0,
+        "FPR": null,
+        "FNR": 0.69,
+        "FDR": 0.0
+      }
+    },
+    "Cnull_independent_same_DGP": {
+      "n": 200,
+      "pearson": {
+        "delta_median": 0.01294789337074942,
+        "delta_p05": 0.0016113257456234153,
+        "delta_p95": 0.0390648531513893,
+        "detections": 8,
+        "detection_rate": 0.04,
+        "threshold": 0.0423393993443294,
+        "truth_change": false,
+        "TP": 0,
+        "FN": 0,
+        "FP": 8,
+        "TN": 192,
+        "FPR": 0.04,
+        "FNR": null,
+        "FDR": 1.0
+      },
+      "dcor": {
+        "delta_median": 0.016917335837367875,
+        "delta_p05": 0.0018392260675271113,
+        "delta_p95": 0.04905263909496048,
+        "detections": 8,
+        "detection_rate": 0.04,
+        "threshold": 0.0496989963642277,
+        "truth_change": false,
+        "TP": 0,
+        "FN": 0,
+        "FP": 8,
+        "TN": 192,
+        "FPR": 0.04,
+        "FNR": null,
+        "FDR": 1.0
+      }
+    }
+  },
+  "global_confusion_metrics": {
+    "pearson": {
+      "TP": 408,
+      "FN": 192,
+      "FP": 8,
+      "TN": 192,
+      "FPR": 0.04,
+      "FNR": 0.32,
+      "FDR": 0.019230769230769232,
+      "warning": "La FDR depende de la prevalencia sint\u00e9tica; no es una estimaci\u00f3n de campo."
+    },
+    "dcor": {
+      "TP": 462,
+      "FN": 138,
+      "FP": 8,
+      "TN": 192,
+      "FPR": 0.04,
+      "FNR": 0.23,
+      "FDR": 0.01702127659574468,
+      "warning": "La FDR depende de la prevalencia sint\u00e9tica; no es una estimaci\u00f3n de campo."
+    }
+  },
+  "interpretation": [
+    "Pearson detecta \u00fanicamente asociaci\u00f3n lineal.",
+    "La dCor muestral sesgada detecta dependencia amplia, no la identidad de la dependencia.",
+    "C6 prueba si la dCor escalar cambia entre dos mecanismos no lineales pares.",
+    "Los controles de transformaci\u00f3n exacta y remuestreo independiente responden preguntas distintas.",
+    "Ning\u00fan resultado constituye evidencia de reorganizaci\u00f3n f\u00edsica del agua."
+  ]
+}
