@@ -26,6 +26,10 @@ A synthetic computation is not a physical execution. A reported result is not a 
 | MIOD-001 synthetic pilot | Synthetic indicator simulation | `REPORTADO` | `EXPERIMENTS/MIOD-001-WATER/SYNTHETIC/pilot_summary.json`; source `miod_synthetic.py` | Reported synthetic results; the original pilot runtime and raw replicate output were not preserved in the baseline repository. |
 | MIOD-001 synthetic rerun 001 | Synthetic indicator simulation | `REPRODUCIBLE` | [Coverage-aware CI run 48825557587](https://github.com/SolvensAmoris/error-mathematics/actions/runs/48825557587); `REPLICATION-001/REPORT.md`; 51/51 checks passed; 44/45 reference leaves mapped, one explicit narrative exclusion, zero unclassified | Same source code and declared seed in a pinned container. The original pilot runtime was not recorded. This is not independent replication and does not validate physical MIOD-001 or H1/H2. |
 
+## Export records
+
+- **2026-12-17** — The run-48825557587 artifact (`miod-001-replication-results`, ID 16544746899) was durably exported to `SYNTHETIC/REPLICATION-001/ARCHIVE-001/` with `SHA256SUMS.txt` (issue #7, part A). No status transition. Zenodo deposit with DOI remains pending.
+
 ## Change control
 
 - Do not overwrite historical summaries or source artifacts to make them match a rerun.
