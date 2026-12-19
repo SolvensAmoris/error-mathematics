@@ -1,0 +1,117 @@
+{
+  "experiment_id": "ACFI-001",
+  "artifact_id": "ACFI-001-SYNTHETIC-PILOT-001",
+  "protocol_version": "0.1",
+  "classification": "EXPLORATORY_SYNTHETIC_RUN",
+  "execution_status": "EJECUTADO_SYNTHETIC",
+  "physical_execution": false,
+  "execution_provenance": {
+    "workflow": "ACFI-001 synthetic model tests",
+    "workflow_run_id": 50437787893,
+    "workflow_run_url": "https://github.com/SolvensAmoris/error-mathematics/actions/runs/50437787893",
+    "job_id": 155626518634,
+    "repository_commit": "d3b6f19a91eadd115ca6cffa0ddd976fca18cb7c",
+    "simulator_source_commit": "53b32b3ca6be032b9d68b599581e9dcc8fa8530a",
+    "python": "3.12",
+    "command": "python EXPERIMENTS/ACFI-001-PHASE-TRANSITIONS/src/acfi001_sim.py"
+  },
+  "model_parameters": {
+    "ambient": 0,
+    "heat_capacity": 10,
+    "thermal_conductance": 0.5,
+    "latent_coefficient": 1,
+    "crystallization_low": 1.5,
+    "melt_threshold": 5,
+    "crystallization_rate": 0.8,
+    "melt_rate": 1,
+    "dt": 0.02
+  },
+  "comparison": {
+    "initial_state": {
+      "temperature": 0,
+      "order": 0
+    },
+    "reference": {
+      "schedule": [
+        {
+          "phase": "single_pulse",
+          "duration": 2,
+          "power": 20
+        }
+      ],
+      "final_temperature": 3.86878786588917,
+      "final_order": 0.6261468843909112,
+      "input_energy": 39.99999999999992,
+      "exported_heat_signed": 1.9382682254992145,
+      "elapsed_time": 2.0000000000000013,
+      "peak_temperature": 3.86878786588917,
+      "energy_balance_residual": -7.815970093361102e-14
+    },
+    "phased": {
+      "schedule": [
+        {
+          "phase": "heat",
+          "duration": 0.8,
+          "power": 20
+        },
+        {
+          "phase": "relax",
+          "duration": 0.4,
+          "power": 0
+        },
+        {
+          "phase": "anneal",
+          "duration": 1.2,
+          "power": 20
+        }
+      ],
+      "phase_events": [
+        {
+          "phase": "heat",
+          "order_before": 0,
+          "order_after": 0.016,
+          "temperature_before": 0,
+          "temperature_after": 1.5707915705675277
+        },
+        {
+          "phase": "relax",
+          "order_before": 0.016,
+          "order_after": 0.2873159044736839,
+          "temperature_before": 1.5707915705675277,
+          "temperature_after": 1.5665333928347542
+        },
+        {
+          "phase": "anneal",
+          "order_before": 0.2873159044736839,
+          "order_after": 0.7292284862219933,
+          "temperature_before": 1.5665333928347542,
+          "temperature_after": 3.8485189669547286
+        }
+      ],
+      "final_temperature": 3.8485189669547286,
+      "final_order": 0.7292284862219933,
+      "input_energy": 39.99999999999992,
+      "exported_heat_signed": 2.244038816674708,
+      "elapsed_time": 2.4000000000000017,
+      "peak_temperature": 3.8485189669547286,
+      "energy_balance_residual": -8.526512829121202e-14
+    }
+  },
+  "interpretation": {
+    "equal_input_energy_within_floating_point_tolerance": true,
+    "both_arms_order_above_0_60": true,
+    "phased_elapsed_time_is_longer": true,
+    "phased_peak_temperature_proxy_is_lower": true,
+    "phased_order_proxy_is_higher": true,
+    "energy_savings_demonstrated": false,
+    "physical_material_behavior_established": false,
+    "confirmatory_hypothesis_test": false
+  },
+  "limitations": [
+    "All parameters are dimensionless illustrative values, not fitted to a PCM material.",
+    "The order parameter is phenomenological and not a measured crystallinity fraction.",
+    "The energy-balance residual is a numerical identity check within the declared surrogate, not an independent physical validation.",
+    "The schedules were selected during exploration and were not preregistered; this pilot cannot confirm H1.",
+    "No physical samples, chips, instruments, laboratory measurements, or hardware were used."
+  ]
+}
