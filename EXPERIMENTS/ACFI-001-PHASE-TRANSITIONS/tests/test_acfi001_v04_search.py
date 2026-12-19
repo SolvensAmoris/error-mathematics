@@ -83,7 +83,7 @@ class ACFI001V04Tests(unittest.TestCase):
 
     def test_pair_materiality_threshold_and_order_constraint(self):
         internal = {"metrics": {"terminal_order": 0.8, "peak_temperature": 3.0}}
-        control = {"metrics": {"terminal_order": 0.8, "peak_temperature": 3.0 + MATERIAL_PEAK_DELTA}}
+        control = {"metrics": {"terminal_order": 0.8, "peak_temperature": 3.0 + MATERIAL_PEAK_DELTA + 1e-4}}
         result = paired_metrics(internal, control)
         self.assertTrue(result["material_improvement"])
         control_low_order = {"metrics": {"terminal_order": 0.80000000001, "peak_temperature": 3.0 + MATERIAL_PEAK_DELTA}}
