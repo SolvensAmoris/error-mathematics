@@ -26,3 +26,5 @@ jobs:
           python-version: "3.12"
       - name: Run ACFI-001 tests
         run: python -m unittest discover -s EXPERIMENTS/ACFI-001-PHASE-TRANSITIONS/tests -v
+      - name: Run exploratory synthetic pilot
+        run: python EXPERIMENTS/ACFI-001-PHASE-TRANSITIONS/src/acfi001_sim.py
