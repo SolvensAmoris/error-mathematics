@@ -20,6 +20,7 @@ A synthetic computation is not a physical execution. A reported result is not a 
 
 ## Registry
 
+| ACFI-001 v0.4 paired rest-position ablation | Synthetic paired schedule comparison / rest-position effect | `ESPECIFICADO` | `EXPERIMENTS/ACFI-001-PHASE-TRANSITIONS/PREREGISTRATION-v0.4.md`; SHA-256 `59d72d7f141e4607a322d0c94e229b98aa39ad73d1f2fa0d99ca3962d75476b7`; branch `research/acfi-001-v0.4-paired-rest-ablation` | Preregistered synthetic computation only; execution not yet verified. Model parameters remain illustrative and uncalibrated. |
 | Experiment / artifact | Domain | Current status | Evidence / provenance | Limitation |
 |---|---|---|---|---|
 | ACFI-001 v0.3 pause ablation and stepped schedule controls | Synthetic schedule optimization / latent-term ablation | `EJECUTADO` | `EXPERIMENTS/ACFI-001-PHASE-TRANSITIONS/SYNTHETIC/PILOT-003/RESULTS.json` and `REPORT.md`; [CI run 50440466289](https://github.com/SolvensAmoris/error-mathematics/actions/runs/50440466289); source revision `fd0967f00f97c264d82c0d662d2607ae61b1bf1c`; preregistration SHA-256 `adbb8d0a165d9b465305b21ff167ad2b0d9917557bff3e7ac5c68047648a78b9`; raw artifact SHA-256 `f656a061ff0b8ec37e28e24cfe5b3f0daa2d9276aee5c07600c786c1ebb1f01a` | Synthetic execution only. The pause-family advantage is not universal across the L1 sensitivity grid; parameters remain illustrative and uncalibrated. No physical/material validation. |
