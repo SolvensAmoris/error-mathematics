@@ -40,3 +40,20 @@ The synthetic pilot has been executed and recorded. The experiment registry stat
 ## Core rule
 
 **Analogy generates; formalization specifies; proof establishes mathematical claims; simulation checks declared models; physical measurement is required for claims about real devices.**
+
+## v0.2 — preregistered finite schedule search
+
+The v0.1 exploratory pilot remains immutable. Version 0.2 uses the v0.1 surrogate equations but freezes the comparison before execution in `PREREGISTRATION-v0.2.md`.
+
+- Shared budget: 40 dimensionless energy units.
+- Shared horizon: 2.4 time units.
+- Maximum input power: 20.
+- Fixed grid: 12 slots of 0.2.
+- Single-pulse search: exactly 6 admissible schedules.
+- Phased search: exactly 613 admissible schedules.
+- Primary comparison: maximize terminal order; among ties minimize peak-temperature proxy.
+- Also report the two-objective Pareto front, without hiding trade-offs in a scalar score.
+- Sensitivity: full factorial 3^4 = 81 scenarios; four kinetic/window parameters varied independently by factors 0.5, 1.0, and 1.5.
+- Convergence: complete search at dt = 0.01, 0.005, and 0.0025.
+
+The preregistration SHA-256 is pinned in `PREREGISTRATION-v0.2.sha256`. CI must verify this digest before running the search. Results are synthetic and conditional on the toy model; no material calibration or physical execution is claimed.
