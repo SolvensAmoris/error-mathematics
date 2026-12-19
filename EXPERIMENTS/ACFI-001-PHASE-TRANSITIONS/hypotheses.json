@@ -1,0 +1,47 @@
+{
+  "experiment_id": "ACFI-001",
+  "version": "0.1",
+  "status": "ESPECIFICADO",
+  "execution_class": "synthetic_computation",
+  "physical_execution": false,
+  "hypotheses": [
+    {
+      "id": "H1",
+      "class": "exploratory",
+      "statement": "At least one preregistered phased schedule may reach the terminal-state criterion with a different energy-time trade-off from the single-pulse reference.",
+      "null": "No tested phased schedule satisfies the terminal criterion with a Pareto improvement over the reference within the declared schedule set.",
+      "falsifier": "All preregistered phased schedules fail the terminal criterion or are dominated by the reference on every reported outcome.",
+      "evidence_required": "Deterministic output records with fixed parameters, schedules, source revision, and comparison rule."
+    },
+    {
+      "id": "H2",
+      "class": "accounting",
+      "statement": "Every run satisfies the discrete energy-balance identity within the declared numerical tolerance.",
+      "falsifier": "Absolute energy-balance residual exceeds tolerance.",
+      "evidence_required": "Per-run ledger and residual."
+    },
+    {
+      "id": "H3",
+      "class": "software_property",
+      "statement": "Every accepted phase transition satisfies explicit preconditions and postconditions.",
+      "falsifier": "A transition is accepted without its precondition or a failed transition is silently omitted.",
+      "evidence_required": "Transition event log and automated tests."
+    }
+  ],
+  "provenance_requirements": [
+    "repository_commit",
+    "python_version",
+    "model_parameters",
+    "control_schedule",
+    "initial_state",
+    "raw_output",
+    "test_results"
+  ],
+  "limitations": [
+    "No physical sample or hardware",
+    "No material-specific parameter calibration",
+    "No claim of real-device energy savings",
+    "No claim of electron-scattering reduction",
+    "No heat-recovery model in version 0.1"
+  ]
+}
