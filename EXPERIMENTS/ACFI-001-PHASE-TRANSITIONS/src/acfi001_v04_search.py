@@ -249,6 +249,7 @@ def run_condition(
     parameters: Parameters,
     dt: float,
     include_diagnostics: bool = False,
+    include_pair_records: bool = False,
 ) -> dict[str, Any]:
     arms: dict[str, list[dict[str, Any]]] = {"I": [], "T": [], "L": []}
     for pair in pairs:
@@ -326,6 +327,11 @@ def run_condition(
         },
         "falsification_rule_triggered": falsified,
     }
+    if include_pair_records:
+        output["pairwise_records"] = {
+            "I_vs_T": paired_it["pairs"],
+            "I_vs_L": paired_il["pairs"],
+        }
     if include_diagnostics and support_joint:
         output["mechanism_diagnostics_L1"] = build_mechanism_diagnostics(
             arms, pairs
@@ -427,7 +433,12 @@ def run_analysis() -> dict[str, Any]:
             )
             runs.append({
                 "dt": dt,
-                **run_condition(pairs, parameters, dt),
+                **run_condition(
+                    pairs,
+                    parameters,
+                    dt,
+                    include_pair_records=(dt == 0.01),
+                ),
             })
         convergence_runs[str(latent)] = runs
         base_by_latent[str(latent)] = runs[0]
