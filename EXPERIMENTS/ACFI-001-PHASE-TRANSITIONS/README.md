@@ -31,10 +31,11 @@ A lower energy value is not presumed. The experiment is designed to permit neutr
 - `hypotheses.json`: machine-readable hypotheses and falsifiers.
 - `src/acfi001_sim.py`: deterministic synthetic thermal/state-transition model.
 - `tests/test_acfi001_sim.py`: invariant and accounting checks.
+- `SYNTHETIC/PILOT-001/`: exploratory CI execution record and structured results.
 
 ## Status discipline
 
-The current status is `ESPECIFICADO` until the protocol, implementation, and test evidence are reviewed. A passing synthetic test can establish only properties of this code and model. It cannot establish physical PCM performance. The experiment must not be marked `EJECUTADO` as a physical experiment.
+The synthetic pilot has been executed and recorded. The experiment registry status is `EJECUTADO` for the synthetic component only; no physical execution is claimed. A passing synthetic test can establish only properties of this code and model. It cannot establish physical PCM performance. The experiment must not be marked `EJECUTADO` as a physical experiment.
 
 ## Core rule
 
