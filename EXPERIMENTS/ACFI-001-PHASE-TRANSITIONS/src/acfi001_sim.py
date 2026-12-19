@@ -165,13 +165,14 @@ def simulate(
 
 
 def demo() -> dict:
+    # Exploratory schedules: equal input energy, unequal elapsed time.
     reference = [
-        Segment("single_pulse", 2.0, 2.2),
+        Segment("single_pulse", 2.0, 20.0),
     ]
     phased = [
-        Segment("heat", 0.8, 2.2),
+        Segment("heat", 0.8, 20.0),
         Segment("relax", 0.4, 0.0),
-        Segment("anneal", 0.8, 2.2),
+        Segment("anneal", 1.2, 20.0),
     ]
     return {
         "notice": "Illustrative schedules only; no material calibration or device claim.",
