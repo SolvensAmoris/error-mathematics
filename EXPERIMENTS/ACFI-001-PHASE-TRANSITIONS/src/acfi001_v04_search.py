@@ -262,6 +262,22 @@ def run_condition(
                 )
             )
 
+    for arm_rows in arms.values():
+        for row in arm_rows:
+            metrics = row["metrics"]
+            if not math.isclose(
+                metrics["input_energy"], ENERGY_BUDGET, rel_tol=0.0, abs_tol=1e-10
+            ):
+                raise AssertionError(f"{row['id']} violates input-energy constraint")
+            if not math.isclose(
+                metrics["elapsed_time"], HORIZON, rel_tol=0.0, abs_tol=1e-10
+            ):
+                raise AssertionError(f"{row['id']} violates horizon constraint")
+            if abs(metrics["energy_balance_residual"]) > RESIDUAL_TOLERANCE:
+                raise AssertionError(f"{row['id']} energy ledger does not close")
+            if not all(math.isfinite(value) for value in metrics.values()):
+                raise AssertionError(f"{row['id']} has non-finite metrics")
+
     paired_it = summarize_pairwise(arms["I"], arms["T"])
     paired_il = summarize_pairwise(arms["I"], arms["L"])
     best = {arm: select_best(rows) for arm, rows in arms.items()}
