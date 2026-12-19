@@ -7,6 +7,7 @@ from __future__ import annotations
 
 from dataclasses import asdict, dataclass
 import json
+from math import isfinite
 from typing import Iterable
 
 
@@ -40,9 +41,21 @@ def _validate(params: Parameters, schedule: Iterable[Segment]) -> list[Segment]:
         raise ValueError("kinetic rates must be nonnegative")
     if params.crystallization_low >= params.melt_threshold:
         raise ValueError("crystallization window must lie below melt threshold")
+    numeric_parameters = (
+        params.ambient, params.heat_capacity, params.thermal_conductance,
+        params.latent_coefficient, params.crystallization_low,
+        params.melt_threshold, params.crystallization_rate,
+        params.melt_rate, params.dt,
+    )
+    if not all(isfinite(value) for value in numeric_parameters):
+        raise ValueError("all model parameters must be finite")
     for segment in segments:
-        if not segment.name or segment.duration <= 0 or segment.power < 0:
-            raise ValueError("segments need a name, positive duration, and nonnegative power")
+        if (
+            not segment.name or not isfinite(segment.duration)
+            or not isfinite(segment.power) or segment.duration <= 0
+            or segment.power < 0
+        ):
+            raise ValueError("segments need a name, finite positive duration, and finite nonnegative power")
     return segments
 
 
@@ -54,6 +67,8 @@ def simulate(
 ) -> dict:
     """Run explicit Euler updates and return a complete synthetic ledger."""
     segments = _validate(params, schedule)
+    if not isfinite(initial_temperature) or not isfinite(initial_order):
+        raise ValueError("initial state must be finite")
     if not 0.0 <= initial_order <= 1.0:
         raise ValueError("initial_order must be in [0, 1]")
 
@@ -71,6 +86,13 @@ def simulate(
         n_steps = max(1, round(segment.duration / params.dt))
         step = segment.duration / n_steps
         t_start, x_start = temperature, order
+        preconditions = {
+            "finite_temperature": isfinite(temperature),
+            "order_in_unit_interval": 0.0 <= order <= 1.0,
+            "segment_validated": True,
+        }
+        if not all(preconditions.values()):
+            raise RuntimeError("phase precondition failed")
 
         for _ in range(n_steps):
             old_order = order
@@ -96,6 +118,13 @@ def simulate(
             elapsed += step
             peak_temperature = max(peak_temperature, temperature)
 
+        postconditions = {
+            "finite_temperature": isfinite(temperature),
+            "order_in_unit_interval": 0.0 <= order <= 1.0,
+        }
+        if not all(postconditions.values()):
+            raise RuntimeError("phase postcondition failed")
+
         events.append({
             "phase": segment.name,
             "duration": segment.duration,
@@ -104,8 +133,8 @@ def simulate(
             "temperature_after": temperature,
             "order_before": x_start,
             "order_after": order,
-            "precondition_checked": True,
-            "postcondition_checked": 0.0 <= order <= 1.0,
+            "preconditions": preconditions,
+            "postconditions": postconditions,
         })
 
     residual = (
