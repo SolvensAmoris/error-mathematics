@@ -3,7 +3,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
-from acfi001_sim import Parameters, Segment, simulate
+from acfi001_sim import Parameters, Segment, demo, simulate
 
 
 class ACFI001ModelTests(unittest.TestCase):
@@ -33,6 +33,26 @@ class ACFI001ModelTests(unittest.TestCase):
         event = result["events"][0]
         self.assertTrue(all(event["preconditions"].values()))
         self.assertTrue(all(event["postconditions"].values()))
+
+    def test_exploratory_demo_uses_equal_input_energy(self):
+        result = demo()
+        reference = result["reference"]
+        phased = result["phased"]
+        self.assertAlmostEqual(
+            reference["ledger"]["input_energy"],
+            phased["ledger"]["input_energy"],
+            places=10,
+        )
+        self.assertGreater(reference["final_state"]["order"], 0.60)
+        self.assertGreater(phased["final_state"]["order"], 0.60)
+        self.assertGreater(
+            phased["ledger"]["elapsed_time"],
+            reference["ledger"]["elapsed_time"],
+        )
+        self.assertLess(
+            phased["ledger"]["peak_temperature"],
+            reference["ledger"]["peak_temperature"],
+        )
 
     def test_model_marks_output_as_synthetic(self):
         result = simulate([Segment("idle", 0.2, 0.0)])
