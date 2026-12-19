@@ -2,7 +2,7 @@
 
 ## 1. Status and scope
 
-**Status:** `ESPECIFICADO`  
+**Status:** `ESPECIFICADO` (pilot exploratorio añadido; confirmación aún no preregistrada)  
 **Execution class:** deterministic synthetic computation.  
 **Physical status:** no physical execution, measurement, sample, or hardware.
 
@@ -20,6 +20,12 @@ Given a fixed phenomenological thermal/state model, does a phased control schedu
 - **H3 (phase auditability):** Each phase transition can be checked locally against explicit preconditions and postconditions; a failed transition is retained as a failure, not silently repaired.
 
 H1 is not directional proof that phasing improves real devices. H0 is bounded by the tested schedules and parameter set.
+
+## 3A. Exploratory pilot boundary
+
+The schedules returned by `demo()` are an exploratory pilot selected while checking whether the model enters its active state-transition window. They were not preregistered before the initial exploratory inspection and therefore do **not** constitute a confirmatory test of H1.
+
+The pilot uses equal nominal input energy in both arms, but the phased arm has a longer elapsed time. Its target proxy (x_f>0.60) is descriptive for this pilot only. Any confirmatory test must freeze the schedule set, terminal criterion, parameter values, comparison rule, and exclusions in a new protocol version before running the comparison.
 
 ## 4. Synthetic system
 
