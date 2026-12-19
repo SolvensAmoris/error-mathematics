@@ -57,3 +57,17 @@ The v0.1 exploratory pilot remains immutable. Version 0.2 uses the v0.1 surrogat
 - Convergence: complete search at dt = 0.01, 0.005, and 0.0025.
 
 The preregistration SHA-256 is pinned in `PREREGISTRATION-v0.2.sha256`. CI must verify this digest before running the search. Results are synthetic and conditional on the toy model; no material calibration or physical execution is claimed.
+
+
+## v0.3 — pause ablation and matched stepped controls
+
+Version 0.3 preserves the v0.2 artifacts and introduces a new preregistered comparison. The decisive contrast is not rectangular pulse versus phased schedules, but stepped schedules with an internal zero-power interval versus stepped schedules with no internal zero-power interval.
+
+- Both stepped families use the same 12-slot horizon, energy budget, maximum power, and slot alphabet {0, 10, 20}.
+- The schedule generator partitions all 1,221 admissible stepped vectors into 608 no-pause schedules and 613 with-pause schedules.
+- The six rectangular single-pulse schedules remain a secondary historical reference.
+- Latent-term ablation: L=0 and L=1. The latter is the illustrative v0.2 baseline, not a calibrated material value.
+- Sensitivity: 81 parameter scenarios at each latent condition, with all three families re-optimized in every scenario.
+- Convergence: dt = 0.01, 0.005, and 0.0025 for all families and both latent conditions.
+
+The exact protocol and digest are pinned in `PREREGISTRATION-v0.3.md` and `PREREGISTRATION-v0.3.sha256`. CI verifies the digest before executing the search. Results remain synthetic and conditional on the uncalibrated v0.1 surrogate.
