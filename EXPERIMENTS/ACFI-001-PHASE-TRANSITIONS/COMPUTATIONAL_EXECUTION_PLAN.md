@@ -139,7 +139,7 @@ After the initial pilot:
 - If the lower 95% uncertainty bound exceeds 72 hours, stop: the campaign is projected to exceed the assigned budget.
 - If uncertainty remains decision-changing after census or the pilot budget is exhausted, mark **UNRESOLVED / STOP**. Do not proceed by choosing a favorable point estimate.
 
-The pilot has its own cumulative execution ceiling of **5.5 hours**, included within (not added to) the 72-hour total cap. If the pilot reaches that ceiling before the decision is resolved, stop and report the result as unresolved. No sample reduction, universe truncation, or time-grid change is permitted.
+The pilot has its own cumulative execution ceiling of **5.5 hours**, included within (not added to) the 72-hour total cap. If the pilot reaches that ceiling before the decision is resolved, stop and report the result as unresolved. No sample reduction, universe truncation, or time-grid change is permitted. Pilot outputs may count as completed campaign work only if they were produced with the exact preregistered commit, parameters, resolution, and runtime configuration and are retained with full provenance. Otherwise, the full-campaign estimate must add the pilot cost rather than silently treating pilot runs as reusable.
 
 ## 8. Execution budget and retries
 
