@@ -25,6 +25,12 @@ class ACFI001ModelTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             simulate([Segment("invalid", 0.0, 1.0)])
 
+    def test_phase_guards_are_recorded(self):
+        result = simulate([Segment("heat", 0.8, 2.2)])
+        event = result["events"][0]
+        self.assertTrue(all(event["preconditions"].values()))
+        self.assertTrue(all(event["postconditions"].values()))
+
     def test_model_marks_output_as_synthetic(self):
         result = simulate([Segment("idle", 0.2, 0.0)])
         self.assertFalse(result["physical_execution"])
