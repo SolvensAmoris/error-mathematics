@@ -71,3 +71,17 @@ Version 0.3 preserves the v0.2 artifacts and introduces a new preregistered comp
 - Convergence: dt = 0.01, 0.005, and 0.0025 for all families and both latent conditions.
 
 The exact protocol and digest are pinned in `PREREGISTRATION-v0.3.md` and `PREREGISTRATION-v0.3.sha256`. CI verifies the digest before executing the search. Results remain synthetic and conditional on the uncalibrated v0.1 surrogate.
+
+## v0.4 — paired rest-position ablation
+
+Version 0.4 pairs every one of the 613 internal-rest schedules from v0.3 with two controls: all rest slots moved to the tail (T) and all rest slots moved to the head (L). The order and values of active power slots are preserved. No pair is deduplicated.
+
+- 613 I/T pairs and 613 I/L pairs.
+- Each pair preserves energy, horizon, power multiset, rest-slot count, and active-slot relative order.
+- Pair-level material improvement requires a peak reduction of at least 1e-3 without a terminal-order loss beyond 1e-12.
+- Support thresholds: 75% for each paired contrast; falsification threshold: below 50%.
+- Sensitivity: 81 full re-optimized scenarios independently at L0 and L1.
+- Convergence: dt = 0.01, 0.005, and 0.0025.
+- Optional per-step ledger instrumentation reports signed heat export during rest/active slots and order change during rest without changing model equations.
+
+The preregistration and digest are pinned in `PREREGISTRATION-v0.4.md` and `PREREGISTRATION-v0.4.sha256`. CI verifies the digest before tests and execution. This tests rest position within the synthetic surrogate only; it does not compare rest against no rest or establish a physical mechanism.
