@@ -14,12 +14,12 @@ Given a fixed phenomenological thermal/state model, does a phased control schedu
 
 ## 3. Hypotheses
 
-- **H1 (exploratory):** At least one phased schedule may satisfy the declared terminal-state criterion with a different energy/time profile from the single-pulse reference.
-- **H0:** Under the declared parameter set and search space, no tested phased schedule satisfies the terminal criterion with a Pareto improvement over the reference.
+- **H1 (confirmatory candidate):** At least one phased schedule fixed before its confirmatory run reaches the pilot-defined target (x_f \geq 0.60) and produces a lower peak-temperature proxy than the single-pulse reference at equal input energy. Elapsed time is reported as a separate trade-off.
+- **H0:** No tested phased schedule satisfies both the terminal-state target and the lower-peak-temperature criterion at equal input energy.
 - **H2 (accounting):** Every simulated run satisfies the discrete energy-balance identity within a numerical tolerance determined by the integration step.
 - **H3 (phase auditability):** Each phase transition can be checked locally against explicit preconditions and postconditions; a failed transition is retained as a failure, not silently repaired.
 
-H1 is not directional proof that phasing improves real devices. H0 is bounded by the tested schedules and parameter set.
+H1 is not proof that phasing improves real devices. H0 is bounded by the preregistered schedule set and parameter set.
 
 ## 3A. Exploratory pilot boundary
 
