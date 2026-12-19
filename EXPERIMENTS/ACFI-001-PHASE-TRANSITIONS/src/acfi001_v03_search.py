@@ -194,16 +194,15 @@ def run_family_search(
     schedules: dict[str, list[tuple[str, list[float]]]],
     parameters: Parameters,
     dt: float,
+    include_fronts: bool = True,
 ) -> dict[str, Any]:
     evaluated = {
         family: evaluate_arm(items, parameters, dt)
         for family, items in schedules.items()
     }
     selected = {family: select_best(rows) for family, rows in evaluated.items()}
-    fronts = {family: pareto_front(rows) for family, rows in evaluated.items()}
-    return {
+    result = {
         "selected": selected,
-        "pareto_fronts": fronts,
         "comparisons": {
             "pause_vs_no_pause": classify(
                 selected["stepped_with_pause"], selected["stepped_no_pause"]
@@ -215,15 +214,19 @@ def run_family_search(
                 selected["stepped_no_pause"], selected["single_pulse"]
             ),
         },
-        "front_relations": {
+    }
+    if include_fronts:
+        fronts = {family: pareto_front(rows) for family, rows in evaluated.items()}
+        result["pareto_fronts"] = fronts
+        result["front_relations"] = {
             "pause_vs_no_pause": front_relation(
                 fronts["stepped_with_pause"], fronts["stepped_no_pause"]
             ),
             "no_pause_vs_pause": front_relation(
                 fronts["stepped_no_pause"], fronts["stepped_with_pause"]
             ),
-        },
-    }
+        }
+    return result
 
 
 def _validate_schedule_spaces(
@@ -269,7 +272,7 @@ def run_sensitivity(
             latent_coefficient=latent_coefficient,
             **overrides,
         )
-        result = run_family_search(schedules, parameters, BASE_PARAMETERS.dt)
+        result = run_family_search(schedules, parameters, BASE_PARAMETERS.dt, include_fronts=False)
         classification = result["comparisons"]["pause_vs_no_pause"]
         counts[classification] = counts.get(classification, 0) + 1
         scenarios.append({
