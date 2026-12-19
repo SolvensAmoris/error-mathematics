@@ -64,6 +64,7 @@ def simulate(
     params: Parameters = Parameters(),
     initial_temperature: float = 0.0,
     initial_order: float = 0.0,
+    include_step_ledger: bool = False,
 ) -> dict:
     """Run explicit Euler updates and return a complete synthetic ledger."""
     segments = _validate(params, schedule)
@@ -81,8 +82,9 @@ def simulate(
     elapsed = 0.0
     peak_temperature = temperature
     events = []
+    step_ledger = []
 
-    for segment in segments:
+    for segment_index, segment in enumerate(segments):
         n_steps = max(1, round(segment.duration / params.dt))
         step = segment.duration / n_steps
         t_start, x_start = temperature, order
@@ -94,7 +96,9 @@ def simulate(
         if not all(preconditions.values()):
             raise RuntimeError("phase precondition failed")
 
-        for _ in range(n_steps):
+        for step_index in range(n_steps):
+            time_before = elapsed
+            temperature_before = temperature
             old_order = order
             if temperature >= params.melt_threshold:
                 dx_rate = -params.melt_rate * order
@@ -108,7 +112,8 @@ def simulate(
                 temperature - params.ambient
             )
             input_energy += segment.power * step
-            exported_heat += heat_flow_out * step
+            exported_increment = heat_flow_out * step
+            exported_heat += exported_increment
 
             temperature += (step / params.heat_capacity) * (
                 segment.power
@@ -117,6 +122,21 @@ def simulate(
             )
             elapsed += step
             peak_temperature = max(peak_temperature, temperature)
+            if include_step_ledger:
+                step_ledger.append({
+                    "segment_index": segment_index,
+                    "segment_name": segment.name,
+                    "step_index": step_index,
+                    "time_start": time_before,
+                    "time_end": elapsed,
+                    "power": segment.power,
+                    "temperature_before": temperature_before,
+                    "temperature_after": temperature,
+                    "order_before": old_order,
+                    "order_after": order,
+                    "exported_heat_signed": exported_increment,
+                    "peak_temperature_after": peak_temperature,
+                })
 
         postconditions = {
             "finite_temperature": isfinite(temperature),
@@ -144,7 +164,7 @@ def simulate(
         - params.heat_capacity * (temperature - initial_temperature_value)
     )
 
-    return {
+    output = {
         "model": "ACFI-001 dimensionless phenomenological surrogate v0.1",
         "parameters": asdict(params),
         "initial_state": {
@@ -162,6 +182,9 @@ def simulate(
         "events": events,
         "physical_execution": False,
     }
+    if include_step_ledger:
+        output["step_ledger"] = step_ledger
+    return output
 
 
 def demo() -> dict:
