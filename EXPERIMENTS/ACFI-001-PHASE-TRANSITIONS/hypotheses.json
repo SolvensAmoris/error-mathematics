@@ -8,10 +8,11 @@
     {
       "id": "H1",
       "class": "exploratory",
-      "statement": "At least one preregistered phased schedule may reach the terminal-state criterion with a different energy-time trade-off from the single-pulse reference.",
-      "null": "No tested phased schedule satisfies the terminal criterion with a Pareto improvement over the reference within the declared schedule set.",
-      "falsifier": "All preregistered phased schedules fail the terminal criterion or are dominated by the reference on every reported outcome.",
-      "evidence_required": "Deterministic output records with fixed parameters, schedules, source revision, and comparison rule."
+      "statement": "At least one phased schedule fixed before its confirmatory run reaches x_f >= 0.60 and produces a lower peak-temperature proxy than the single-pulse reference at equal input energy; elapsed time is reported separately.",
+      "null": "No tested phased schedule satisfies both the terminal-state target and lower-peak-temperature criterion at equal input energy.",
+      "falsifier": "Every preregistered phased schedule either fails x_f >= 0.60 or does not lower peak temperature relative to the single-pulse reference at equal input energy.",
+      "evidence_required": "Frozen schedule set, fixed parameters, identical initial conditions, equal input energy, terminal-state result, peak-temperature result, elapsed time, source revision, and raw output.",
+      "notes": "The current demo is exploratory and is not a confirmatory test of H1."
     },
     {
       "id": "H2",
