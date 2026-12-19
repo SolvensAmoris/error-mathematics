@@ -86,6 +86,15 @@ def validate_paired_schedules(pairs: list[dict[str, Any]]) -> None:
         lead = pair["L"][1]
         if not has_internal_zero(internal):
             raise AssertionError(f"{pair['source_id']} is not an internal-rest schedule")
+        if not math.isclose(
+            sum(internal) * SLOT_DURATION,
+            ENERGY_BUDGET,
+            rel_tol=0.0,
+            abs_tol=ENERGY_TOLERANCE,
+        ):
+            raise AssertionError(f"{pair['source_id']} violates the energy budget")
+        if len(internal) != SLOT_COUNT:
+            raise AssertionError(f"{pair['source_id']} changed slot count")
         for label, transformed in (("T", tail), ("L", lead)):
             if len(transformed) != SLOT_COUNT:
                 raise AssertionError(f"{label} changed slot count")
