@@ -1,0 +1,106 @@
+{
+  "experiment_id": "ACFI-001",
+  "artifact_id": "ACFI-001-V02-PREREGISTERED-SEARCH-001",
+  "protocol_version": "0.2",
+  "classification": "PREREGISTERED_SYNTHETIC_COMPUTATION",
+  "physical_execution": false,
+  "preregistration": {
+    "path": "EXPERIMENTS/ACFI-001-PHASE-TRANSITIONS/PREREGISTRATION-v0.2.md",
+    "sha256": "52545cf625639cb21d17738b8e34fa1712464419a2383e925114bb990b0954ba",
+    "verified_by_ci": true
+  },
+  "execution": {
+    "workflow_run_id": 50438926660,
+    "workflow_run_url": "https://github.com/SolvensAmoris/error-mathematics/actions/runs/50438926660",
+    "job_id": 155630227099,
+    "repository_commit": "c9a3009446bc3491e71ea157ae70ed21e5e487e7",
+    "python": "3.12.16",
+    "tests": "10/10 passed",
+    "raw_artifact_id": 17288664371,
+    "raw_artifact_url": "https://github.com/SolvensAmoris/error-mathematics/actions/runs/50438926660/artifacts/17288664371",
+    "raw_artifact_zip_sha256": "073da55c5a07d4f45df8c11e4f3a5b952331ed84e947c1494beba661e33e6690"
+  },
+  "frozen_search_space": {
+    "horizon": 2.4,
+    "energy_budget": 40,
+    "maximum_power": 20,
+    "slot_duration": 0.2,
+    "slot_count": 12,
+    "single_pulse_schedules": 6,
+    "phased_schedules": 613
+  },
+  "base_result": {
+    "comparison": "PHASED_DOMINATES",
+    "single_pulse": {
+      "schedule_id": "single_n10_start0",
+      "terminal_order": 0.7299758789235922,
+      "peak_temperature": 3.8679952788289937,
+      "final_temperature": 3.801511581341788,
+      "input_energy": 40.00000000000003,
+      "exported_heat_signed": 2.7148600655057193,
+      "elapsed_time": 2.399999999999993,
+      "energy_balance_residual": 2.1316282072803006e-14
+    },
+    "phased": {
+      "schedule_id": "phased_20-20-20-20-20-20-20-20-20-10-0-10",
+      "terminal_order": 0.7299758789235922,
+      "peak_temperature": 3.8054540676136654,
+      "final_temperature": 3.8054540676136654,
+      "input_energy": 40.00000000000003,
+      "exported_heat_signed": 2.6754352027869572,
+      "elapsed_time": 2.399999999999993,
+      "energy_balance_residual": 7.105427357601002e-15
+    },
+    "peak_temperature_proxy_difference_phased_minus_single": -0.0625412112153283,
+    "terminal_order_difference_phased_minus_single": 0,
+    "input_energy_difference": 0,
+    "elapsed_time_difference": 0,
+    "pareto_front_sizes": {
+      "single_pulse": 3,
+      "phased": 1
+    }
+  },
+  "convergence": {
+    "tested_dt": [
+      0.01,
+      0.005,
+      0.0025
+    ],
+    "selected_schedule_ids_stable": true,
+    "maximum_finest_step_change": 0.00035435323175159184,
+    "threshold": 0.001,
+    "passed": true
+  },
+  "sensitivity": {
+    "independently_varied_parameters": [
+      "crystallization_rate",
+      "melt_rate",
+      "crystallization_low",
+      "melt_threshold"
+    ],
+    "factors": [
+      0.5,
+      1,
+      1.5
+    ],
+    "scenarios": 81,
+    "phased_dominates": 73,
+    "trade_off": 8,
+    "single_pulse_dominates": 0,
+    "tie": 0
+  },
+  "interpretation": {
+    "model_level_hypothesis_supported_within_frozen_search": true,
+    "real_material_behavior_established": false,
+    "energy_savings_demonstrated": false,
+    "physical_heat_recovery_demonstrated": false,
+    "hardware_feasibility_established": false
+  },
+  "limitations": [
+    "Dimensionless illustrative parameters; no material calibration.",
+    "The order parameter is phenomenological, not measured crystallinity.",
+    "Exhaustive only over the preregistered finite schedule spaces.",
+    "Results are conditional on the v0.1 surrogate equations.",
+    "No physical material, device, electrical resistance, or electron-scattering claim."
+  ]
+}

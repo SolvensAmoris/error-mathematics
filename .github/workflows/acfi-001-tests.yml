@@ -24,7 +24,16 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Run ACFI-001 tests
+      - name: Verify preregistration digest before execution
+        run: sha256sum --check EXPERIMENTS/ACFI-001-PHASE-TRANSITIONS/PREREGISTRATION-v0.2.sha256
+      - name: Run ACFI-001 unit tests
         run: python -m unittest discover -s EXPERIMENTS/ACFI-001-PHASE-TRANSITIONS/tests -v
-      - name: Run exploratory synthetic pilot
-        run: python EXPERIMENTS/ACFI-001-PHASE-TRANSITIONS/src/acfi001_sim.py
+      - name: Run preregistered v0.2 search, sensitivity, and convergence
+        run: python EXPERIMENTS/ACFI-001-PHASE-TRANSITIONS/src/acfi001_v02_search.py > /tmp/acfi001-v02-results.json
+      - name: Preserve raw synthetic results
+        uses: actions/upload-artifact@v4
+        with:
+          name: acfi-001-v0.2-results
+          path: /tmp/acfi001-v02-results.json
+          if-no-files-found: error
+          retention-days: 90
