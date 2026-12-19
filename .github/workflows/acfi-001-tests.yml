@@ -24,16 +24,22 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Verify preregistration digest before execution
+      - name: Verify v0.2 preregistration digest
         run: sha256sum --check EXPERIMENTS/ACFI-001-PHASE-TRANSITIONS/PREREGISTRATION-v0.2.sha256
+      - name: Verify v0.3 preregistration digest before execution
+        run: sha256sum --check EXPERIMENTS/ACFI-001-PHASE-TRANSITIONS/PREREGISTRATION-v0.3.sha256
       - name: Run ACFI-001 unit tests
         run: python -m unittest discover -s EXPERIMENTS/ACFI-001-PHASE-TRANSITIONS/tests -v
       - name: Run preregistered v0.2 search, sensitivity, and convergence
         run: python EXPERIMENTS/ACFI-001-PHASE-TRANSITIONS/src/acfi001_v02_search.py > /tmp/acfi001-v02-results.json
+      - name: Run preregistered v0.3 pause ablation, sensitivity, and convergence
+        run: python EXPERIMENTS/ACFI-001-PHASE-TRANSITIONS/src/acfi001_v03_search.py > /tmp/acfi001-v03-results.json
       - name: Preserve raw synthetic results
         uses: actions/upload-artifact@v4
         with:
-          name: acfi-001-v0.2-results
-          path: /tmp/acfi001-v02-results.json
+          name: acfi-001-v0.3-results
+          path: |
+            /tmp/acfi001-v02-results.json
+            /tmp/acfi001-v03-results.json
           if-no-files-found: error
           retention-days: 90
