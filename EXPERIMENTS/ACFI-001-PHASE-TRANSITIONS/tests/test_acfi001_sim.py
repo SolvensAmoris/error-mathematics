@@ -1,6 +1,9 @@
 import unittest
+import sys
+from pathlib import Path
 
-from src.acfi001_sim import Parameters, Segment, simulate
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+from acfi001_sim import Parameters, Segment, simulate
 
 
 class ACFI001ModelTests(unittest.TestCase):
